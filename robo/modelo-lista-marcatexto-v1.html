@@ -1,0 +1,162 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Oswald;font-weight:600;src:url(node_modules/@fontsource/oswald/files/oswald-latin-600-normal.woff2)}
+@font-face{font-family:Oswald;font-weight:700;src:url(node_modules/@fontsource/oswald/files/oswald-latin-700-normal.woff2)}
+@font-face{font-family:Serif4;font-weight:600;src:url(node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-600-normal.woff2)}
+@font-face{font-family:Serif4;font-weight:500;font-style:italic;src:url(node_modules/@fontsource/source-serif-4/files/source-serif-4-latin-500-italic.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#070707}
+:root{--red:#E0483A;--paper:#F0ECE4;--ink:#141416;--soft:#A89F95;--white:#F3EDE4}
+#bg{position:absolute;inset:0;background:radial-gradient(120% 80% at 75% 18%,#4A1410 0%,#1A0B0A 45%,#070707 100%)}
+#grid{position:absolute;left:-200px;top:-200px;width:1480px;height:2320px;
+ background-image:linear-gradient(rgba(243,237,228,.06) 2px,transparent 2px),linear-gradient(90deg,rgba(243,237,228,.06) 2px,transparent 2px);
+ background-size:90px 90px}
+#vig{position:absolute;inset:0;background:radial-gradient(100% 70% at 50% 50%,transparent 55%,rgba(0,0,0,.7) 100%)}
+.oz{font-family:Oswald,sans-serif;text-transform:uppercase}
+#top{position:absolute;top:150px;left:90px;right:90px;display:flex;justify-content:space-between;align-items:center;color:var(--white);font-size:34px;letter-spacing:.08em;font-weight:600}
+#top span{color:var(--soft)}
+#counter{position:absolute;top:250px;left:0;right:0;text-align:center;color:var(--white)}
+#counter .lab{font-size:54px;font-weight:700;letter-spacing:.04em}
+#counter .lab b{color:var(--red)}
+#boxes{display:flex;gap:18px;justify-content:center;margin-top:18px}
+.bx{width:74px;height:74px;border-radius:12px;border:3px solid rgba(243,237,228,.35);color:rgba(243,237,228,.4);font-size:42px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.bx.on{background:var(--red);border-color:var(--red);color:#fff}
+.bx.done{background:var(--white);border-color:var(--white);color:var(--ink)}
+/* abertura */
+#hook{position:absolute;left:90px;right:90px;top:560px;color:var(--white)}
+#hook .pre{font-family:Serif4;font-style:italic;font-weight:500;font-size:64px;color:var(--soft);margin-bottom:24px}
+#hook .ln{font-size:124px;font-weight:700;line-height:1.02}
+#hook .ln.red{color:var(--red)}
+/* cartão de página */
+.card{position:absolute;left:110px;width:860px;top:520px;background:var(--paper);color:var(--ink);border-radius:10px;padding:56px 62px 60px;
+ box-shadow:0 40px 90px rgba(0,0,0,.65),0 0 0 2px rgba(224,72,58,.0);transform-origin:50% 50%}
+.card .hd{display:flex;justify-content:space-between;font-family:Oswald;font-weight:600;font-size:26px;letter-spacing:.08em;text-transform:uppercase;color:#5D5C58;border-bottom:2px solid var(--ink);padding-bottom:18px;margin-bottom:38px}
+.card .q{font-family:Serif4;font-weight:600;font-size:70px;line-height:1.24;letter-spacing:-.005em}
+.mk{background-image:linear-gradient(transparent 10%,rgba(224,72,58,.88) 10%,rgba(224,72,58,.88) 96%,transparent 96%);background-repeat:no-repeat;background-size:0% 100%;}
+.card .src{margin-top:34px;font-family:Serif4;font-style:italic;font-weight:500;font-size:30px;color:#5D5C58}
+/* legenda */
+.cap{position:absolute;left:100px;right:100px;top:1200px;text-align:center;color:var(--white);font-size:64px;font-weight:700;line-height:1.25}
+.cap .w{display:inline-block;margin:0 9px;opacity:0}
+.cap .w.hl{background:var(--red);color:#fff;padding:0 16px;border-radius:10px}
+/* CTA */
+#cta{position:absolute;left:0;right:0;top:470px;text-align:center;color:var(--white)}
+#cta .q{font-family:Serif4;font-style:italic;font-weight:500;font-size:52px;line-height:1.3;padding:0 80px;color:var(--white)}
+#cta .q em{color:var(--red);font-style:italic}
+#cta .nexo{font-family:Oswald;font-weight:700;font-size:290px;line-height:1;margin-top:70px;letter-spacing:.02em}
+#cta .tag{font-family:Serif4;font-style:italic;font-weight:500;font-size:40px;color:var(--soft);margin-top:10px}
+#cta .band{margin:60px 100px 0;background:var(--red);color:#0B0B0B;font-family:Oswald;font-weight:700;font-size:50px;letter-spacing:.05em;padding:28px 0;border-radius:8px}
+#cta .search{margin:44px auto 0;width:640px;height:96px;border-radius:48px;border:3px solid var(--white);display:flex;align-items:center;gap:24px;padding:0 36px;font-family:Oswald;font-weight:600;font-size:46px;letter-spacing:.03em;text-transform:none}
+#cta .search svg{flex:none}
+#cta .by{margin-top:44px;font-family:Oswald;font-weight:600;font-size:32px;letter-spacing:.12em;color:var(--soft)}
+</style></head>
+<body>
+<div id="bg"></div><div id="grid"></div><div id="vig"></div>
+
+<div id="top" class="oz"><div>NEXO <span>· Capítulo 1</span></div><div><span>Peres d'Souza</span></div></div>
+
+<div id="counter" class="oz">
+  <div class="lab">Pista Nº <b id="num">1</b></div>
+  <div id="boxes"><div class="bx" id="b1">1</div><div class="bx" id="b2">2</div><div class="bx" id="b3">3</div></div>
+</div>
+
+<div id="hook" class="oz">
+  <div class="pre">No meu livro,</div>
+  <div class="ln red">3 frases</div>
+  <div class="ln">avisam tudo</div>
+  <div class="ln">no capítulo 1.</div>
+</div>
+
+<div class="card" id="c1">
+  <div class="hd"><span>NEXO · Cap. 1</span><span>O Dia Que Não Terminou</span></div>
+  <div class="q">“Se eu demorar, <span class="mk">não </span><span class="mk">confia </span><span class="mk">em </span><span class="mk">ninguém.”</span></div>
+  <div class="src">— mensagem de Cláudio para Helena</div>
+</div>
+<div class="cap oz" id="k1">A mensagem tinha seis meses. Ela respondeu com um <span class="hl">emoji.</span></div>
+
+<div class="card" id="c2">
+  <div class="hd"><span>NEXO · Cap. 1</span><span>O Dia Que Não Terminou</span></div>
+  <div class="q">“Um saldo bancário que existia às 23h46 de uma quinta-feira comum e <span class="mk">deixou </span><span class="mk">de </span><span class="mk">existir </span><span class="mk">às </span><span class="mk">23h47.”</span></div>
+</div>
+<div class="cap oz" id="k2">Sem erro de sistema. Sem <span class="hl">explicação.</span></div>
+
+<div class="card" id="c3">
+  <div class="hd"><span>NEXO · Cap. 1</span><span>O Dia Que Não Terminou</span></div>
+  <div class="q">“— A senha do chip — disse Cláudio. Respirou fundo. — <span class="mk">É&nbsp;ela.</span> Você vai entender.”</div>
+</div>
+<div class="cap oz" id="k3">Rafael levou o chip. Era prova… ou <span class="hl">isca?</span></div>
+
+<div id="cta">
+  <div class="q">Se estava carregando uma prova.<br><em>Ou se estava carregando uma isca.</em></div>
+  <div class="nexo">NEXO</div>
+  <div class="tag">O sistema não tem lado. Ele tem um dono.</div>
+  <div class="band">CAPÍTULO 1 GRÁTIS · LINK NA BIO</div>
+  <div class="search"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#F3EDE4" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>@nexolivros</div>
+  <div class="by">PERES D'SOUZA</div>
+</div>
+
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+<script>
+// legendas: quebra em palavras
+document.querySelectorAll('.cap').forEach(c=>{
+  const out=[];
+  c.childNodes.forEach(n=>{
+    if(n.nodeType===3){n.textContent.split(/\s+/).filter(Boolean).forEach(w=>out.push(`<span class="w">${w}</span>`))}
+    else out.push(`<span class="w hl">${n.textContent}</span>`);
+  });
+  c.innerHTML=out.join(' ');
+});
+const D=41;
+const tl=gsap.timeline({paused:true});
+// fundo sempre em movimento
+tl.fromTo('#grid',{x:0,y:0},{x:-90,y:-180,duration:D,ease:'none'},0);
+// estado inicial
+gsap.set(['.card','.cap','#cta','#counter'],{autoAlpha:0});
+gsap.set('#hook .pre,#hook .ln',{autoAlpha:0,y:60});
+// ABERTURA 0–3.8
+tl.to('#hook .pre',{autoAlpha:1,y:0,duration:.35,ease:'power3.out'},0.15)
+  .to('#hook .ln',{autoAlpha:1,y:0,duration:.4,stagger:.38,ease:'back.out(1.6)'},0.45)
+  .fromTo('#hook',{scale:1},{scale:1.06,duration:3.6,ease:'none'},0)
+  .to('#hook',{autoAlpha:0,y:-120,filter:'blur(10px)',duration:.4,ease:'power2.in'},3.4)
+  .to('#counter',{autoAlpha:1,duration:.3},3.6);
+
+function pista(i,t0){
+  const card='#c'+i, cap='#k'+i;
+  // contador
+  tl.call(()=>{},null,t0);
+  tl.set('#num',{textContent:i},t0);
+  for(let j=1;j<=3;j++){
+    tl.set('#b'+j,{className:'bx'+(j<i?' done':(j===i?' on':''))},t0);
+  }
+  tl.fromTo('#b'+i,{scale:.6},{scale:1,duration:.45,ease:'back.out(3)'},t0);
+  // cartão entra
+  tl.fromTo(card,{autoAlpha:0,y:420,rotation:i%2?-6:6,scale:.9},
+                 {autoAlpha:1,y:0,rotation:i%2?-1.4:1.4,scale:1,duration:.7,ease:'back.out(1.4)'},t0+.1);
+  tl.to(card,{scale:1.05,duration:9,ease:'none'},t0+.8);
+  // marca-texto palavra por palavra
+  tl.to(card+' .mk',{backgroundSize:'100% 100%',duration:.32,stagger:.22,ease:'power1.inOut'},t0+1.9);
+  // legenda palavra a palavra
+  tl.fromTo(cap,{autoAlpha:1},{autoAlpha:1,duration:.01},t0+3.4);
+  tl.fromTo(cap+' .w',{autoAlpha:0,y:40,scale:.8},{autoAlpha:1,y:0,scale:1,duration:.22,stagger:.2,ease:'back.out(2)'},t0+3.5);
+  tl.fromTo(cap+' .hl',{scale:1},{scale:1.12,duration:.25,yoyo:true,repeat:1,ease:'power1.inOut'},'>' );
+  // saída
+  const out=t0+9.6;
+  tl.to(card,{autoAlpha:0,y:-500,rotation:i%2?4:-4,filter:'blur(8px)',duration:.45,ease:'power2.in'},out);
+  tl.to(cap,{autoAlpha:0,duration:.3},out);
+}
+pista(1,3.8); pista(2,14.0); pista(3,24.2);
+// CTA 34.4–41
+tl.to('#counter',{autoAlpha:0,duration:.3},34.2);
+tl.set('#cta',{autoAlpha:1},34.4);
+tl.from('#cta .q',{autoAlpha:0,y:50,duration:.5,ease:'power3.out'},34.4)
+  .from('#cta .nexo',{autoAlpha:0,scale:1.6,duration:.6,ease:'expo.out'},35.6)
+  .from('#cta .tag',{autoAlpha:0,y:30,duration:.4},36.1)
+  .from('#cta .band',{autoAlpha:0,scaleX:0,duration:.5,ease:'power3.out'},36.6)
+  .from('#cta .search',{autoAlpha:0,y:40,duration:.45,ease:'back.out(2)'},37.2)
+  .from('#cta .by',{autoAlpha:0,duration:.4},37.6)
+  .fromTo('#cta .band',{scale:1},{scale:1.04,duration:.5,yoyo:true,repeat:3,ease:'sine.inOut'},38.2);
+tl.to({},{duration:D-tl.duration()>0?D-tl.duration():0});
+window.seek=t=>{tl.seek(t,false);return 0};
+window.DUR=D;
+</script>
+</body></html>
