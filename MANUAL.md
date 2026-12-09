@@ -85,13 +85,13 @@ Cada turno grava um arquivo novo nos Registros do Drive (`AAAA-MM-DD manha.md`, 
 | `versao/publicador-v1` | 14/11/2026 | Publicador na Nuvem V1: carrossel gerado na nuvem e agendado no Metricool |
 | `versao/video-v1` | 15/11/2026 | Vídeo V1: vídeo diário com trilhas compostas por código |
 | `versao/video-v2` | 15/11/2026 | Vídeo V2: trechos das músicas do Peres em rodízio (45 trechos) + este manual |
-| `versao/video-v3` | 08/12/2026 | Vídeo V3: 3 modelos (lista, mensagem, documento), semana de 10 a 17/12 refazendo pautas antigas |
+| `versao/video-v4` | 08/12/2026 | Vídeo V3: 3 modelos (lista, mensagem, documento), semana de 10 a 17/12 refazendo pautas antigas |
 
 Cada versão fica salva num ramo (branch) próprio, que não muda mais. O robô roda sempre no ramo `main`.
 Para ver uma versão: no GitHub, clique no seletor de branch (onde está escrito `main`) e escolha a versão. Para voltar: peça ao Claude "volte o robô para a versão versao/X".
 A cada versão nova, criar o ramo `versao/<nome>-vN` apontando para o commit dela.
 
-## 8. Vídeo V3 — 3 modelos novos (08/12/2026)
+## 8. Vídeo V4 — 3 modelos novos (08/12/2026)
 
 Aprovado por Peres em 08/12/2026 ("gostei muito dessas levadas"). Inspirado nos vídeos curtos feitos com Claude: gancho com número, contador na tela, marca-texto, legenda palavra a palavra e CTA visual no fim.
 
@@ -101,16 +101,16 @@ Aprovado por Peres em 08/12/2026 ("gostei muito dessas levadas"). Inspirado nos 
 | `mensagem` | Gancho em 1ª pessoa + tela de conversa com "digitando…" + mensagem com marca-texto + 2 legendas + CTA | ~23 s |
 | `documento` | Gancho + papel (jornal, caderno, registro) datilografado letra por letra + marca-texto + carimbo "FICÇÃO · NEXO" + legenda + CTA | ~18–24 s |
 
-**Arquivos (`robo/video-v3/`):**
+**Arquivos (`robo/video-v4/`):**
 - `modelos.html`: desenha os 3 modelos (GSAP + fontes Oswald e Source Serif 4 em `assets/`, sem internet). Texto entre `[[ ]]` recebe marca-texto.
-- `pautas-v3.json`: uma pauta por vídeo (modelo, data, hora, trechos, legendas, trilha, legenda do post, título do TikTok, `refaz` = pauta antiga que o vídeo refaz).
-- `gerar-video-v3.py`: `python3 robo/video-v3/gerar-video-v3.py <id>` ou `todos`. Gera `AAAA-MM/v3-<id>/video.mp4` (1080×1920, 30 fps, música do Peres em −18 LUFS) e `capa.jpg`.
+- `pautas-v4.json`: uma pauta por vídeo (modelo, data, hora, trechos, legendas, trilha, legenda do post, título do TikTok, `refaz` = pauta antiga que o vídeo refaz).
+- `gerar-video-v4.py`: `python3 robo/video-v4/gerar-video-v4.py <id>` ou `todos`. Gera `AAAA-MM/v4-<id>/video.mp4` (1080×1920, 30 fps, música do Peres em −18 LUFS) e `capa.jpg`.
 
-**Fluxo:** o Claude escreve as pautas em conversa (trechos sempre copiados do livro, nunca inventados), gera os vídeos, sobe no GitHub e acrescenta os itens no `robo/estoque.json` (tipo `video`, `formato` "V3 …"). O Vigia da Noite agenda no Buffer como sempre.
+**Fluxo:** o Claude escreve as pautas em conversa (trechos sempre copiados do livro, nunca inventados), gera os vídeos, sobe no GitHub e acrescenta os itens no `robo/estoque.json` (tipo `video`, `formato` "V4 …"). O Vigia da Noite agenda no Buffer como sempre.
 
 **Fila do Buffer:** o plano grátis aceita 10 posts por canal. Em 08/12 a "Sexta do NEXO" ocupava os 10 lugares até fevereiro e travava os vídeos diários. Foram tirados da fila os posts das sextas 06 a 13 (25/12 em diante); eles continuam no estoque e o Vigia volta a agendá-los conforme a fila libera.
 
-**Versão salva:** ramo `versao/video-v3`.
+**Versão salva:** ramo `versao/video-v4`.
 
 ## 9. Pendências (15/11/2026)
 

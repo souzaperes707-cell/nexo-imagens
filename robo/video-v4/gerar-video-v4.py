@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Vídeo V3 do NEXO (08/12/2026) — gera vídeos nos 3 modelos novos (lista, mensagem, documento).
+"""Vídeo V4 do NEXO (08/12/2026) — gera vídeos nos 3 modelos novos (lista, mensagem, documento).
 
-Uso:  python3 robo/video-v3/gerar-video-v3.py <id> [<id> ...]     (ou "todos")
-Lê robo/video-v3/pautas-v3.json, desenha cada quadro no Chromium (Playwright) com o modelos.html,
+Uso:  python3 robo/video-v4/gerar-video-v4.py <id> [<id> ...]     (ou "todos")
+Lê robo/video-v4/pautas-v4.json, desenha cada quadro no Chromium (Playwright) com o modelos.html,
 junta 2 ou 3 trechos de música do Peres (robo/musicas) e grava:
-  AAAA-MM/v3-<id>/video.mp4  (1080x1920, 30 fps, H.264, áudio AAC em -18 LUFS)
-  AAAA-MM/v3-<id>/capa.jpg
+  AAAA-MM/v4-<id>/video.mp4  (1080x1920, 30 fps, H.264, áudio AAC em -18 LUFS)
+  AAAA-MM/v4-<id>/capa.jpg
 Precisa: python3 + playwright (chromium), ffmpeg. Não precisa de internet.
 Regra: todo texto entre aspas nas pautas é citação idêntica ao livro (conferida antes de entrar no arquivo).
 """
@@ -34,7 +34,7 @@ def trilha(trechos, dur, saida):
                     "-c:a", "aac", "-b:a", "128k", saida], check=True)
 
 def gerar(p, page):
-    pasta = os.path.join(RAIZ, p["data"][:7], "v3-" + p["id"])
+    pasta = os.path.join(RAIZ, p["data"][:7], "v4-" + p["id"])
     os.makedirs(pasta, exist_ok=True)
     page.add_init_script(f"window.DADOS = {json.dumps(p, ensure_ascii=False)};")
     page.goto("file://" + os.path.join(AQUI, "modelos.html"))
@@ -62,7 +62,7 @@ def gerar(p, page):
 
 if __name__ == "__main__":
     from playwright.sync_api import sync_playwright
-    pautas = json.load(open(os.path.join(AQUI, "pautas-v3.json"), encoding="utf8"))
+    pautas = json.load(open(os.path.join(AQUI, "pautas-v4.json"), encoding="utf8"))
     ids = sys.argv[1:]
     alvo = [p for p in pautas if p["modelo"] != "pronto" and (ids == ["todos"] or p["id"] in ids)]
     with sync_playwright() as pw:
