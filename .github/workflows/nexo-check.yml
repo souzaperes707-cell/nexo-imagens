@@ -1,0 +1,21 @@
+name: nexo-check
+on:
+  push:
+    branches: [serie-nexo]
+    paths: ['scripts/nexo_check.py']
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q openai-whisper
+      - run: python scripts/nexo_check.py
+      - run: |
+          git config user.name "serie-nexo"; git config user.email "actions@github.com"
+          git add serie-nexo/check.json && git commit -m "transcricao ep1 [skip ci]" && git push origin HEAD:serie-nexo || echo nada
