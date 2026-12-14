@@ -1,0 +1,22 @@
+name: gancho
+on:
+  push:
+    branches: [serie-nexo]
+    paths: ['scripts/gancho*.py','.github/workflows/gancho.yml']
+permissions:
+  contents: write
+jobs:
+  falas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q git+https://github.com/resemble-ai/chatterbox.git && pip install -q openai-whisper
+      - run: python scripts/gancho01.py
+      - run: |
+          git config user.name "serie-nexo"; git config user.email "actions@github.com"
+          git pull -q origin serie-nexo || true
+          git add serie-nexo && git commit -m "narracao gancho01 [skip ci]" && git push origin HEAD:serie-nexo || echo nada
