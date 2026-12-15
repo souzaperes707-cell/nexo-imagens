@@ -11,7 +11,7 @@ U=("Escreva o roteiro do Formato A, Parte 2 do Capitulo 1.\n"
 def call(url,key,model):
     b=json.dumps({"model":model,"temperature":0.7,"max_tokens":4000,
       "messages":[{"role":"system","content":D},{"role":"user","content":U}]}).encode()
-    r=urllib.request.Request(url,b,{"Content-Type":"application/json","Authorization":"Bearer "+key})
+    r=urllib.request.Request(url,b,{"Content-Type":"application/json","Accept":"application/json","User-Agent":"nexo-roteiro/1.0","X-GitHub-Api-Version":"2022-11-28","Authorization":"Bearer "+key})
     try: raw=urllib.request.urlopen(r,timeout=180).read().decode()
     except urllib.error.HTTPError as e: raw="HTTP %s %s"%(e.code,e.read().decode()[:800])
     try: return json.loads(raw)["choices"][0]["message"]["content"]
@@ -25,11 +25,11 @@ if g:
 else: out["groq"]="SEM CHAVE GROQ_API_KEY NO REPO"
 t=os.environ.get("GITHUB_TOKEN","")
 try:
-    cat=json.load(urllib.request.urlopen(urllib.request.Request("https://models.github.ai/catalog/models",headers={"Authorization":"Bearer "+t}),timeout=60))
+    cat=json.load(urllib.request.urlopen(urllib.request.Request("https://models.github.ai/catalog/models",headers={"User-Agent":"nexo","Accept":"application/json","Authorization":"Bearer "+t}),timeout=60))
     out["catalogo"]=", ".join(x.get("id","") for x in cat)
 except Exception as e: out["catalogo"]="ERRO "+str(e)
-for m in ["meta/Llama-3.3-70B-Instruct","openai/gpt-4.1-mini"]:
-    try: out["ghmodels:"+m]=call("https://models.github.ai/inference/chat/completions",t,m)
-    except Exception as e: out["ghmodels:"+m]="ERRO "+str(e)
+for u,m in [("https://models.github.ai/inference/chat/completions","meta/Llama-3.3-70B-Instruct"),("https://models.inference.ai.azure.com/chat/completions","Llama-3.3-70B-Instruct")]:
+    try: out["ghmodels:"+u[8:30]+":"+m]=call(u,t,m)
+    except Exception as e: out["ghmodels:"+u[8:30]+m]="ERRO "+str(e)
 json.dump(out,open("serie-nexo/roteiro/teste-parte2.json","w"),ensure_ascii=False,indent=1)
 print(json.dumps({k:v[:200] for k,v in out.items()},ensure_ascii=False,indent=1))
