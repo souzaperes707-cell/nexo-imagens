@@ -1,0 +1,312 @@
+{
+ "n0_t0.wav": {
+  "text": " Tudo começa com uma mensagem.",
+  "words": [
+   [
+    " Tudo",
+    0.0,
+    0.26
+   ],
+   [
+    " começa",
+    0.26,
+    0.74
+   ],
+   [
+    " com",
+    0.74,
+    1.04
+   ],
+   [
+    " uma",
+    1.04,
+    1.26
+   ],
+   [
+    " mensagem.",
+    1.26,
+    1.8
+   ]
+  ]
+ },
+ "n0_t1.wav": {
+  "text": " Tudo começa com uma mensagem.",
+  "words": [
+   [
+    " Tudo",
+    0.0,
+    0.32
+   ],
+   [
+    " começa",
+    0.32,
+    0.84
+   ],
+   [
+    " com",
+    0.84,
+    1.16
+   ],
+   [
+    " uma",
+    1.16,
+    1.38
+   ],
+   [
+    " mensagem.",
+    1.38,
+    1.98
+   ]
+  ]
+ },
+ "n1_t0.wav": {
+  "text": " No centro antigo, um senhor aposentado batia com a palma da mão num caixa eletrônico desligado.",
+  "words": [
+   [
+    " No",
+    0.0,
+    0.24
+   ],
+   [
+    " centro",
+    0.24,
+    0.58
+   ],
+   [
+    " antigo,",
+    0.58,
+    1.14
+   ],
+   [
+    " um",
+    1.5,
+    1.76
+   ],
+   [
+    " senhor",
+    1.76,
+    2.08
+   ],
+   [
+    " aposentado",
+    2.08,
+    2.9
+   ],
+   [
+    " batia",
+    2.9,
+    3.36
+   ],
+   [
+    " com",
+    3.36,
+    3.52
+   ],
+   [
+    " a",
+    3.52,
+    3.66
+   ],
+   [
+    " palma",
+    3.66,
+    3.96
+   ],
+   [
+    " da",
+    3.96,
+    4.06
+   ],
+   [
+    " mão",
+    4.06,
+    4.38
+   ],
+   [
+    " num",
+    4.38,
+    4.86
+   ],
+   [
+    " caixa",
+    4.86,
+    5.28
+   ],
+   [
+    " eletrônico",
+    5.28,
+    5.92
+   ],
+   [
+    " desligado.",
+    5.92,
+    6.64
+   ]
+  ]
+ },
+ "n1_t1.wav": {
+  "text": " No Centro Antigo, um senhor aposentado batia com a palma da mão num caixa eletrônico desligado.",
+  "words": [
+   [
+    " No",
+    0.0,
+    0.24
+   ],
+   [
+    " Centro",
+    0.24,
+    0.72
+   ],
+   [
+    " Antigo,",
+    0.72,
+    1.22
+   ],
+   [
+    " um",
+    1.62,
+    1.86
+   ],
+   [
+    " senhor",
+    1.86,
+    2.18
+   ],
+   [
+    " aposentado",
+    2.18,
+    3.0
+   ],
+   [
+    " batia",
+    3.0,
+    3.52
+   ],
+   [
+    " com",
+    3.52,
+    3.68
+   ],
+   [
+    " a",
+    3.68,
+    3.82
+   ],
+   [
+    " palma",
+    3.82,
+    4.16
+   ],
+   [
+    " da",
+    4.16,
+    4.28
+   ],
+   [
+    " mão",
+    4.28,
+    4.58
+   ],
+   [
+    " num",
+    4.58,
+    4.94
+   ],
+   [
+    " caixa",
+    4.94,
+    5.38
+   ],
+   [
+    " eletrônico",
+    5.38,
+    6.0
+   ],
+   [
+    " desligado.",
+    6.0,
+    6.7
+   ]
+  ]
+ },
+ "n2_t0.wav": {
+  "text": " Eu trabalhei 40 anos.",
+  "words": [
+   [
+    " Eu",
+    0.0,
+    0.22
+   ],
+   [
+    " trabalhei",
+    0.22,
+    0.7
+   ],
+   [
+    " 40",
+    0.7,
+    1.12
+   ],
+   [
+    " anos.",
+    1.12,
+    1.52
+   ]
+  ]
+ },
+ "n2_t1.wav": {
+  "text": " Eu trabalhei 40 anos.",
+  "words": [
+   [
+    " Eu",
+    0.0,
+    0.26
+   ],
+   [
+    " trabalhei",
+    0.26,
+    0.8
+   ],
+   [
+    " 40",
+    0.8,
+    1.24
+   ],
+   [
+    " anos.",
+    1.24,
+    1.62
+   ]
+  ]
+ },
+ "n3_t0.wav": {
+  "text": " Ninguém respondeu.",
+  "words": [
+   [
+    " Ninguém",
+    0.0,
+    0.5
+   ],
+   [
+    " respondeu.",
+    0.5,
+    1.16
+   ]
+  ]
+ },
+ "n3_t1.wav": {
+  "text": " Ninguém respondeu.",
+  "words": [
+   [
+    " Ninguém",
+    0.0,
+    0.46
+   ],
+   [
+    " respondeu.",
+    0.46,
+    1.16
+   ]
+  ]
+ }
+}
