@@ -6,20 +6,7 @@ on:
 permissions:
   contents: write
 jobs:
-  ref:
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: {python-version: '3.12'}
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq sox libsox-dev ffmpeg
-      - run: pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q qwen-tts soundfile numpy
-      - run: python scripts/hist01_ref.py
-      - uses: actions/upload-artifact@v4
-        with: {name: refm, path: serie-nexo/ref}
   falas:
-    needs: ref
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
@@ -28,10 +15,8 @@ jobs:
         with: {python-version: '3.11'}
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -q git+https://github.com/resemble-ai/chatterbox.git && pip install -q openai-whisper
-      - uses: actions/download-artifact@v4
-        with: {name: refm, path: serie-nexo/ref}
-      - run: python scripts/hist01.py
+      - run: python scripts/hist02.py
       - run: |
           git config user.name "serie-nexo"; git config user.email "actions@github.com"
           git pull -q origin serie-nexo || true
-          git add serie-nexo && git commit -m "narracao hist01 [skip ci]" && git push origin HEAD:serie-nexo || echo nada
+          git add serie-nexo && git commit -m "narracao hist02 [skip ci]" && git push origin HEAD:serie-nexo || echo nada
