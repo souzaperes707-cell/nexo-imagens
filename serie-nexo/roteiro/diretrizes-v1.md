@@ -123,6 +123,7 @@ cartao (tela de título).
 
 ## 11. FORMATO DA RESPOSTA (JSON, sem nada fora dele)
 
+```json
 {
   "formato": "A",
   "parte": 2,
@@ -149,6 +150,7 @@ cartao (tela de título).
     "palavras_narracao": 0, "duracao_total_s": 0, "termina_em_continua": true
   }
 }
+```
 
 ## 12. AUTOCONFERÊNCIA (faça antes de responder)
 
