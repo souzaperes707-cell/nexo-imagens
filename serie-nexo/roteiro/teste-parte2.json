@@ -1,4 +1,6 @@
 {
  "groq": "SEM CHAVE GROQ_API_KEY NO REPO",
- "ghmodels:meta/Llama-3.3-70B-Instruct": "ERRO Expecting value: line 1 column 1 (char 0)"
+ "catalogo": "ERRO Expecting value: line 1 column 1 (char 0)",
+ "ghmodels:meta/Llama-3.3-70B-Instruct": "RAW OK\r\n",
+ "ghmodels:openai/gpt-4.1-mini": "RAW OK\r\n"
 }
