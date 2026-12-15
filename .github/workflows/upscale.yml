@@ -1,0 +1,22 @@
+name: upscale
+on:
+  push:
+    branches: [serie-nexo]
+    paths: ['scripts/upscale.py','serie-nexo/personagens/raw/**']
+permissions:
+  contents: write
+jobs:
+  up:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q spandrel opencv-python-headless numpy
+      - run: curl -sSL -o anime6B.pth https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.2.4/RealESRGAN_x4plus_anime_6B.pth
+      - run: python scripts/upscale.py
+      - run: |
+          git config user.name "serie-nexo"; git config user.email "actions@github.com"
+          git pull -q origin serie-nexo || true
+          git add serie-nexo/personagens && git commit -m "personagens ampliados [skip ci]" && git push origin HEAD:serie-nexo || echo nada
