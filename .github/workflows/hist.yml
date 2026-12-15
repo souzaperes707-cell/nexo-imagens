@@ -15,8 +15,8 @@ jobs:
         with: {python-version: '3.11'}
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -q git+https://github.com/resemble-ai/chatterbox.git && pip install -q openai-whisper
-      - run: python scripts/hist03.py
+      - run: python scripts/hist04.py
       - run: |
           git config user.name "serie-nexo"; git config user.email "actions@github.com"
           git pull -q origin serie-nexo || true
-          git add serie-nexo && git commit -m "narracao hist03 [skip ci]" && git push origin HEAD:serie-nexo || echo nada
+          git add serie-nexo && git commit -m "narracao hist04 [skip ci]" && git push origin HEAD:serie-nexo || echo nada
