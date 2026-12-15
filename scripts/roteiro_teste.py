@@ -1,5 +1,5 @@
 # Teste: roteirista automatico (Groq / Llama 3.3 70B) com as Diretrizes V1
-import os, json, urllib.request
+import os, json, urllib.request, urllib.error
 D=open("serie-nexo/roteiro/diretrizes-v1.md",encoding="utf-8").read()
 T=open("serie-nexo/roteiro/trecho-parte2.txt",encoding="utf-8").read()
 U=("Escreva o roteiro do Formato A, Parte 2 do Capitulo 1.\n"
@@ -12,7 +12,10 @@ def call(url,key,model):
     b=json.dumps({"model":model,"temperature":0.7,"max_tokens":4000,
       "messages":[{"role":"system","content":D},{"role":"user","content":U}]}).encode()
     r=urllib.request.Request(url,b,{"Content-Type":"application/json","Authorization":"Bearer "+key})
-    return json.load(urllib.request.urlopen(r,timeout=180))["choices"][0]["message"]["content"]
+    try: raw=urllib.request.urlopen(r,timeout=180).read().decode()
+    except urllib.error.HTTPError as e: raw="HTTP %s %s"%(e.code,e.read().decode()[:800])
+    try: return json.loads(raw)["choices"][0]["message"]["content"]
+    except Exception: return "RAW "+raw[:1500]
 out={}
 g=os.environ.get("GROQ_API_KEY","")
 if g:
@@ -21,7 +24,11 @@ if g:
         except Exception as e: out["groq:"+m]="ERRO "+str(e)
 else: out["groq"]="SEM CHAVE GROQ_API_KEY NO REPO"
 t=os.environ.get("GITHUB_TOKEN","")
-for m in ["meta/Llama-3.3-70B-Instruct"]:
+try:
+    cat=json.load(urllib.request.urlopen(urllib.request.Request("https://models.github.ai/catalog/models",headers={"Authorization":"Bearer "+t}),timeout=60))
+    out["catalogo"]=", ".join(x.get("id","") for x in cat)
+except Exception as e: out["catalogo"]="ERRO "+str(e)
+for m in ["meta/Llama-3.3-70B-Instruct","openai/gpt-4.1-mini"]:
     try: out["ghmodels:"+m]=call("https://models.github.ai/inference/chat/completions",t,m)
     except Exception as e: out["ghmodels:"+m]="ERRO "+str(e)
 json.dump(out,open("serie-nexo/roteiro/teste-parte2.json","w"),ensure_ascii=False,indent=1)
