@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0B0B0B">
-<title>Meu Play V3</title>
+<title>Meu Play V4</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -970,6 +970,8 @@ function graph(){if(ctx)return;try{
  wetG=ctx.createGain();dryG=ctx.createGain();an=ctx.createAnalyser();an.fftSize=64;
  src.connect(preG);let n=preG;filters.forEach(f=>{n.connect(f);n=f});
  n.connect(comp);comp.connect(wetG);wetG.connect(an);n.connect(dryG);dryG.connect(an);an.connect(ctx.destination);applyEq()}catch(e){ctx=null;console.warn(e)}}
+function needGraph(){return EQ.on&&(EQ.gains.some(g=>g!==0)||EQ.pre!==0||EQ.cmp)}
+function ensureGraph(){if(!ctx&&!needGraph())return;graph();if(ctx&&ctx.state!=='running')ctx.resume().catch(()=>{})}
 function applyEq(){
  $('eqPanel').classList.toggle('off',!EQ.on);$('eqOn').classList.toggle('on',EQ.on);$('eqOn').setAttribute('aria-pressed',EQ.on);
  if(!ctx)return;const t=ctx.currentTime;
@@ -984,11 +986,11 @@ function fillPresets(){const s=$('eqPre');const all=Object.keys(PRESETS).concat(
  s.innerHTML=all.map(n=>'<option>'+esc(n)+'</option>').join('')+(all.includes(EQ.preset)?'':'<option>'+esc(EQ.preset)+'</option>');s.value=EQ.preset}
 function syncEqUI(){$('eqs').querySelectorAll('input').forEach(inp=>{const i=+inp.dataset.b;inp.value=EQ.gains[i];inp.style.setProperty('--v',(EQ.gains[i]+12)/24*100+'%');$('eqv'+i).textContent=(EQ.gains[i]>0?'+':'')+EQ.gains[i]});
  $('eqPa').value=EQ.pre;$('eqPa').style.setProperty('--v',(EQ.pre+12)/24*100+'%');$('eqPaO').textContent=(EQ.pre>0?'+':'')+EQ.pre+' dB';$('eqCmp').checked=EQ.cmp;applyEq()}
-$('eqs').oninput=e=>{const i=+e.target.dataset.b;if(isNaN(i))return;EQ.gains[i]=+e.target.value;if(!EQ.preset.endsWith('(editado)'))EQ.preset=EQ.preset.replace(/^★ /,'')+' (editado)';fillPresets();syncEqUI();saveEq()};
-$('eqPre').onchange=e=>{const n=e.target.value;const g=n.startsWith('★ ')?EQ.custom[n.slice(2)]:PRESETS[n];if(!g)return;EQ.gains=g.slice();EQ.preset=n;syncEqUI();saveEq()};
-$('eqPa').oninput=e=>{EQ.pre=+e.target.value;syncEqUI();saveEq()};
-$('eqCmp').onchange=e=>{EQ.cmp=e.target.checked;applyEq();saveEq();say(EQ.cmp?'Nivelador ligado: volumes mais parecidos entre as músicas.':'Nivelador desligado.')};
-$('eqOn').onclick=()=>{EQ.on=!EQ.on;applyEq();saveEq();say(EQ.on?'Equalizador ligado.':'Equalizador desligado (som original).')};
+$('eqs').oninput=e=>{setTimeout(ensureGraph,0);const i=+e.target.dataset.b;if(isNaN(i))return;EQ.gains[i]=+e.target.value;if(!EQ.preset.endsWith('(editado)'))EQ.preset=EQ.preset.replace(/^★ /,'')+' (editado)';fillPresets();syncEqUI();saveEq()};
+$('eqPre').onchange=e=>{setTimeout(ensureGraph,0);const n=e.target.value;const g=n.startsWith('★ ')?EQ.custom[n.slice(2)]:PRESETS[n];if(!g)return;EQ.gains=g.slice();EQ.preset=n;syncEqUI();saveEq()};
+$('eqPa').oninput=e=>{setTimeout(ensureGraph,0);EQ.pre=+e.target.value;syncEqUI();saveEq()};
+$('eqCmp').onchange=e=>{setTimeout(ensureGraph,0);EQ.cmp=e.target.checked;applyEq();saveEq();say(EQ.cmp?'Nivelador ligado: volumes mais parecidos entre as músicas.':'Nivelador desligado.')};
+$('eqOn').onclick=()=>{setTimeout(ensureGraph,0);EQ.on=!EQ.on;applyEq();saveEq();say(EQ.on?'Equalizador ligado.':'Equalizador desligado (som original).')};
 $('eqZero').onclick=()=>{EQ.gains=PRESETS['Plano'].slice();EQ.pre=0;EQ.preset='Plano';fillPresets();syncEqUI();saveEq()};
 $('eqSave').onclick=()=>{const n=(prompt('Nome da sua predefinição:',EQ.preset.replace(' (editado)','').replace(/^★ /,''))||'').trim();if(!n)return;EQ.custom[n]=EQ.gains.slice();EQ.preset='★ '+n;fillPresets();saveEq();say('Predefinição "'+n+'" salva.')};
 
@@ -1019,7 +1021,7 @@ async function start(){
   if(!pl.items.length){say(lib.size?'Toque em “Usar” numa pasta ou clique nas músicas da biblioteca.':'Abra a pasta das suas músicas.');return}
   if(sources.some(s=>!s.granted))await scanAll(true);
   return load(sel>=0?sel:Math.max(cur,0),true)}
- graph();if(ctx&&ctx.state==='suspended')ctx.resume();
+ if(needGraph())graph();if(ctx&&ctx.state!=='running'){try{await ctx.resume()}catch(_){}}
  try{await audio.play()}catch(e){say('Não foi possível tocar este arquivo.')}render()}
 function stopAll(){audio.pause();stopRadio()}
 $('bPlay').onclick=()=>{const el=mode==='radio'?radioEl:audio;if(!el.paused){el.pause();render()}else start()};
@@ -1028,7 +1030,7 @@ $('bStop').onclick=()=>{if(mode==='radio'){stopRadio(true);return}audio.pause();
 $('bNext').onclick=()=>{if(mode==='radio'){radioStep(1);return}if(!pl.items.length)return;let n=nextIdx(false);if(n<0)n=0;skipGuard=0;load(n,true,1)};
 $('bPrev').onclick=()=>{if(mode==='radio'){radioStep(-1);return}if(!pl.items.length)return;if(audio.currentTime>3){audio.currentTime=0;return}skipGuard=0;load(cur>0?cur-1:pl.items.length-1,true,-1)};
 audio.onended=()=>{const n=nextIdx(true);if(auto&&n>=0)load(n,true);else render()};
-audio.onplay=audio.onpause=()=>{render();media()};
+audio.onplay=audio.onpause=()=>{if(!audio.paused&&ctx&&ctx.state!=='running')ctx.resume().catch(()=>{});render();media()};
 audio.onerror=()=>{if(!audio.src||audio.src===location.href)return;const t=lib.get(pl.items[cur]);if(t){t.ok=false;say('Erro ao ler o arquivo.');render()}};
 audio.onloadedmetadata=()=>{const t=lib.get(pl.items[cur]);if(t&&audio.duration){t.dur=audio.duration;durs[t.path]=t.dur}render()};
 let lastSave=0;
