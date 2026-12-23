@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0B0B0B">
-<title>Meu Play V4</title>
+<title>Meu Play V5</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -42,7 +42,7 @@ main{padding-bottom:150px}
 .b2{height:46px;padding:0 18px;border:2px solid var(--tx);background:none;font-weight:700;letter-spacing:1px}
 .b1 svg,.b2 svg{width:14px}
 /* tiles */
-.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
 .tile{height:96px;padding:12px;border:2px solid var(--red);background:var(--bg);display:flex;flex-direction:column;justify-content:space-between;text-align:left}
 .tile.g{background:var(--gold);color:var(--bg);border-color:var(--gold)}
 .tile b{font-family:"Archivo Black",sans-serif;font-weight:400;font-size:19px;letter-spacing:-.3px}
@@ -135,7 +135,7 @@ main{padding-bottom:150px}
 .vbar b{font-size:15px}
 .vbar a{font-size:13px;font-weight:700}
 @media(min-width:901px){.bnav{display:none}.mini{bottom:20px}main{padding-bottom:110px}}
-@media(max-width:900px){.tnav{display:none}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.tnav{display:none}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tiles .tile.g{grid-column:1/-1}.cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.wrap{padding:0 14px}.hero{min-height:420px}.hero .img{width:100%;opacity:.55}.hero .img::after{background:linear-gradient(0deg,var(--red) 20%,#B3121E99 60%,#B3121E44)}.det{grid-template-columns:1fr}.det .im{width:60%;margin:0 auto}.tvg{grid-template-columns:1fr}.pst,.pst .im{width:128px}.pst .im{height:183px}.sk{width:128px;height:183px}.sheet{padding:0}.sbox{min-height:100%}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -159,7 +159,7 @@ main{padding-bottom:150px}
 <header class="top"><div class="wrap">
 <div class="logo h">meu<span>play</span></div>
 <nav class="tnav" aria-label="Seções">
-<button data-go="inicio" class="on">INÍCIO</button><button data-go="filmes">FILMES E SÉRIES</button><button data-go="tv">TV ABERTA</button><button data-go="radios">RÁDIOS</button><button data-go="tocador">MEU TOCADOR</button><button data-go="lista">MINHA LISTA</button>
+<button data-go="inicio" class="on">INÍCIO</button><button data-go="filmes">FILMES E SÉRIES</button><button data-go="radios">RÁDIOS</button><button data-go="tocador">MEU TOCADOR</button><button data-go="lista">MINHA LISTA</button>
 </nav>
 <button class="ib" data-go="buscar" aria-label="Buscar filmes"><svg><use href="#i-search"/></svg></button>
 </div></header>
@@ -177,7 +177,6 @@ main{padding-bottom:150px}
 <div class="tiles">
 <button class="tile g" data-go="tocador"><svg><use href="#i-music"/></svg><span><small>SUAS MÚSICAS</small><br><b>MEU TOCADOR</b></span></button>
 <button class="tile" data-go="radios"><svg><use href="#i-radio"/></svg><span><small>● AO VIVO</small><br><b>RÁDIOS</b></span></button>
-<button class="tile" data-go="tv"><svg><use href="#i-tv"/></svg><span><small>OFICIAIS E GRÁTIS</small><br><b>TV ABERTA</b></span></button>
 <button class="tile" data-go="filmes"><svg><use href="#i-film"/></svg><span><small>CLÁSSICOS</small><br><b>FILMES</b></span></button>
 </div>
 <div id="homeRows"></div>
@@ -201,19 +200,6 @@ main{padding-bottom:150px}
 <section class="scr" id="scr-lista" hidden><div class="wrap">
 <div class="sec"><div class="sh"><h2 class="h">Minha lista</h2></div><div class="grid" id="gLista"></div></div>
 <div class="sec"><div class="sh"><h2 class="h">Vistos recentemente</h2></div><div class="grid" id="gRec"></div></div>
-</div></section>
-
-<!-- TV -->
-<section class="scr" id="scr-tv" hidden><div class="wrap">
-<div class="sec"><div class="sh"><h2 class="h">TV aberta e grátis</h2></div>
-<p class="note">Serviços oficiais e gratuitos. Eles abrem no site ou app da própria emissora, que é quem libera o sinal.</p>
-<div class="tvg">
-<a class="tv r" href="https://globoplay.globo.com/" target="_blank" rel="noopener"><b>GLOBO AO VIVO</b><span>Sinal da Globo da sua região, grátis com Conta Globo (cadastro gratuito). A afiliada é escolhida pela sua localização.</span><em>ABRIR GLOBOPLAY ↗</em></a>
-<a class="tv" href="https://pluto.tv/" target="_blank" rel="noopener"><b>PLUTO TV</b><span>Canais ao vivo de filmes de ação, comédia, drama, terror, séries retrô e infantis, em português. Grátis.</span><em>ABRIR PLUTO TV ↗</em></a>
-<a class="tv" href="https://tvcultura.com.br/" target="_blank" rel="noopener"><b>TV CULTURA</b><span>Emissora pública, com programação educativa e cultural.</span><em>ABRIR TV CULTURA ↗</em></a>
-<a class="tv" href="https://libreflix.org/" target="_blank" rel="noopener"><b>LIBREFLIX</b><span>Filmes e séries nacionais e independentes, só com obras liberadas.</span><em>ABRIR LIBREFLIX ↗</em></a>
-<a class="tv" href="https://vix.com/" target="_blank" rel="noopener"><b>VIX</b><span>Filmes e séries grátis com anúncios, incluindo clássicos do cinema brasileiro.</span><em>ABRIR VIX ↗</em></a>
-</div></div>
 </div></section>
 
 <!-- RÁDIOS -->
