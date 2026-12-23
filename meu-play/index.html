@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0B0B0B">
-<title>Meu Play V6</title>
+<title>Meu Play V7</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -115,7 +115,7 @@ main{padding-bottom:150px}
 .mini button.x{background:none;color:var(--bg)}
 .mini svg{width:14px}
 /* bottom nav */
-.bnav{position:fixed;left:0;right:0;bottom:0;z-index:36;height:74px;background:#0B0B0B;border-top:2px solid var(--red);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding-bottom:env(safe-area-inset-bottom,0)}
+.bnav{position:fixed;left:0;right:0;bottom:0;z-index:36;height:74px;background:#0B0B0B;border-top:2px solid var(--red);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding-bottom:env(safe-area-inset-bottom,0)}
 .bnav button{background:none;border:0;color:var(--tx);font-size:11px;font-weight:700;letter-spacing:.8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
 .bnav button svg{width:22px}
 .bnav button.on{color:var(--gold)}
@@ -159,49 +159,11 @@ main{padding-bottom:150px}
 <header class="top"><div class="wrap">
 <div class="logo h">meu<span>play</span></div>
 <nav class="tnav" aria-label="Seções">
-<button data-go="inicio" class="on">INÍCIO</button><button data-go="filmes">FILMES E SÉRIES</button><button data-go="radios">RÁDIOS</button><button data-go="tocador">MEU TOCADOR</button><button data-go="lista">MINHA LISTA</button>
+<button data-go="tocador" class="on">MEU TOCADOR</button><button data-go="radios">RÁDIOS</button>
 </nav>
-<button class="ib" data-go="buscar" aria-label="Buscar filmes"><svg><use href="#i-search"/></svg></button>
 </div></header>
 
 <main>
-<!-- INÍCIO -->
-<section class="scr" id="scr-inicio"><div class="wrap">
-<div class="hero" id="hero"><div class="img" id="heroImg"></div><div class="tx">
-<div class="kick">FILME DA NOITE · DOMÍNIO PÚBLICO</div>
-<h1 class="h" id="heroT">Carregando…</h1>
-<div class="meta" id="heroM"></div>
-<p id="heroD"></p>
-<div class="acts"><button class="b1" id="heroPlay"><svg><use href="#i-play"/></svg>ASSISTIR</button><button class="b2" id="heroAdd">+ MINHA LISTA</button></div>
-</div></div>
-<div class="tiles">
-<button class="tile g" data-go="tocador"><svg><use href="#i-music"/></svg><span><small>SUAS MÚSICAS</small><br><b>MEU TOCADOR</b></span></button>
-<button class="tile" data-go="radios"><svg><use href="#i-radio"/></svg><span><small>● AO VIVO</small><br><b>RÁDIOS</b></span></button>
-<button class="tile" data-go="filmes"><svg><use href="#i-film"/></svg><span><small>CLÁSSICOS</small><br><b>FILMES</b></span></button>
-</div>
-<div id="homeRows"></div>
-</div></section>
-
-<!-- FILMES -->
-<section class="scr" id="scr-filmes" hidden><div class="wrap">
-<div class="sec"><div class="sh"><h2 class="h">Categorias</h2></div><div class="cats" id="cats"></div></div>
-<div class="sec" id="catView" hidden><div class="sh"><h2 class="h" id="catT"></h2><span class="note" id="catN"></span></div><div class="grid" id="catGrid"></div><button class="more" id="catMore" hidden>CARREGAR MAIS</button></div>
-<p class="note" style="margin-top:24px">Filmes e séries em domínio público ou liberados pelos autores, do acervo do Internet Archive (archive.org). A maioria é antiga e em inglês; use “Em português” para achar os que têm áudio ou legenda em português.</p>
-</div></section>
-
-<!-- BUSCAR -->
-<section class="scr" id="scr-buscar" hidden><div class="wrap">
-<form class="srow" id="fBusca"><input id="qBusca" type="search" placeholder="Buscar filme ou série…" aria-label="Buscar filme ou série"><button class="b1" type="submit">BUSCAR</button></form>
-<div class="st" id="stBusca"></div>
-<div class="grid" id="gBusca" style="margin-top:12px"></div>
-</div></section>
-
-<!-- LISTA -->
-<section class="scr" id="scr-lista" hidden><div class="wrap">
-<div class="sec"><div class="sh"><h2 class="h">Minha lista</h2></div><div class="grid" id="gLista"></div></div>
-<div class="sec"><div class="sh"><h2 class="h">Vistos recentemente</h2></div><div class="grid" id="gRec"></div></div>
-</div></section>
-
 <!-- RÁDIOS -->
 <section class="scr" id="scr-radios" hidden><div class="wrap">
 <form class="srow" id="fRadio"><input id="qRadio" type="search" placeholder="Nome da rádio, cidade ou estilo…" aria-label="Buscar rádio"><button class="b1" type="submit">BUSCAR</button></form>
@@ -214,24 +176,15 @@ main{padding-bottom:150px}
 </div></section>
 
 <!-- TOCADOR -->
-<section class="scr" id="scr-tocador" hidden><div id="tocHost"></div></section>
+<section class="scr" id="scr-tocador"><div id="tocHost"></div></section>
 </main>
 
 <div class="mini" id="mini" hidden><div class="eq" aria-hidden="true"><i style="height:50%"></i><i style="height:90%"></i><i style="height:60%"></i><i style="height:40%"></i></div><div class="tx"><small>RÁDIO AO VIVO</small><b id="miniT"></b></div><button id="miniP" aria-label="Pausar"><svg><use href="#i-pause"/></svg></button><button class="x" id="miniX" aria-label="Fechar rádio"><svg><use href="#i-x"/></svg></button></div>
 
 <nav class="bnav" aria-label="Navegação principal">
-<button data-go="inicio" class="on"><svg><use href="#i-home"/></svg>INÍCIO</button>
-<button data-go="filmes"><svg><use href="#i-film"/></svg>FILMES</button>
+<button data-go="tocador" class="on"><svg><use href="#i-music"/></svg>MEU TOCADOR</button>
 <button data-go="radios"><svg><use href="#i-radio"/></svg>RÁDIOS</button>
-<button data-go="tocador"><svg><use href="#i-music"/></svg>TOCADOR</button>
-<button data-go="lista"><svg><use href="#i-list"/></svg>LISTA</button>
 </nav>
-
-<div class="sheet" id="shDet" hidden><div class="sbox" role="dialog" aria-label="Detalhes do filme"><button class="x" data-close aria-label="Fechar"><svg><use href="#i-x"/></svg></button>
-<div class="det"><div class="im" id="dIm"></div><div><div class="kick" id="dK"></div><h3 class="h" id="dT"></h3><div class="meta" id="dM" style="color:#A3A3A3"></div>
-<div class="acts"><button class="b1" id="dPlay" style="background:#B3121E;color:#fff"><svg><use href="#i-play"/></svg>ASSISTIR</button><button class="b2" id="dAdd">+ MINHA LISTA</button></div><p id="dD"></p></div></div></div></div>
-
-<div class="sheet" id="shVid" hidden><div class="sbox" role="dialog" aria-label="Assistindo"><div class="vid" id="vBox"></div><div class="vbar"><b id="vT"></b><span style="display:flex;gap:14px;align-items:center"><a id="vLink" target="_blank" rel="noopener">Abrir no archive.org ↗</a><button class="b2" data-close style="height:40px">FECHAR</button></span></div></div></div>
 
 <template id="tocTpl"><style>:host{color-scheme:dark;--bg:#171719;--p1:#292b2e;--p2:#222226;--tx:#f2f1f0;--tx2:#77777d;--w1:#722d43;--w2:#a45d70;--ln:#3a3a40;--ok:#35d46a;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -628,14 +581,12 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ico=n=>'<svg><use href="#i-'+n+'"/></svg>';
 const LS={get(k,d){try{const v=localStorage.getItem('mp.'+k);return v==null?d:JSON.parse(v)}catch(_){return d}},set(k,v){try{localStorage.setItem('mp.'+k,JSON.stringify(v))}catch(_){}}};
-let lista=LS.get('lista',[]),recent=LS.get('recent',[]);
-const pick=d=>({identifier:d.identifier,title:Array.isArray(d.title)?d.title[0]:d.title,year:d.year||'',description:d.description||''});
 
 /* ---------- navegação ---------- */
-let cur='inicio';
+let cur='tocador';
 function go(s){if(!$('scr-'+s))return;cur=s;document.querySelectorAll('.scr').forEach(x=>x.hidden=x.id!=='scr-'+s);
  document.querySelectorAll('[data-go]').forEach(b=>b.classList.toggle('on',b.dataset.go===s));
- if(s==='filmes'&&!$('cats').children.length)buildCats();if(s==='lista')renderLista();if(s==='radios')renderRadio();if(s==='buscar')setTimeout(()=>$('qBusca').focus(),50);
+ if(s==='radios')renderRadio();
  window.scrollTo(0,0);try{history.replaceState(null,'','#'+s)}catch(_){}}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){e.preventDefault();go(b.dataset.go)}});
 
@@ -643,94 +594,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b
 function pauseAll(except){
  if(except!=='radio'&&!radioEl.paused)radioEl.pause();
  if(except!=='tocador'&&window.__tocPause){try{window.__tocPause()}catch(_){}}
- if(except!=='video')closeVideo()}
+}
 window.addEventListener('mp-toc-play',()=>pauseAll('tocador'));
-
-/* ---------- Internet Archive ---------- */
-const BASE='collection:(feature_films) AND mediatype:(movies)';
-const CATS=[
- {k:'pt',t:'Em português',q:'mediatype:(movies) AND (language:(Portuguese OR por OR pt OR "Português") OR subject:(brasil OR brazilian OR "cinema brasileiro"))'},
- {k:'terror',t:'Terror',q:BASE+' AND subject:(horror OR terror)'},
- {k:'acao',t:'Ação',q:BASE+' AND subject:(action)'},
- {k:'aventura',t:'Aventura',q:BASE+' AND subject:(adventure)'},
- {k:'faroeste',t:'Faroeste',q:BASE+' AND subject:(western OR westerns)'},
- {k:'comedia',t:'Comédia',q:BASE+' AND subject:(comedy)'},
- {k:'ficcao',t:'Ficção científica',q:BASE+' AND subject:("science fiction" OR sci-fi)'},
- {k:'drama',t:'Drama',q:BASE+' AND subject:(drama)'},
- {k:'suspense',t:'Suspense',q:BASE+' AND subject:(thriller OR mystery OR noir)'},
- {k:'animacao',t:'Animação',q:'mediatype:(movies) AND collection:(animationandcartoons)'},
- {k:'series',t:'Séries clássicas',q:'mediatype:(movies) AND collection:(classic_tv)'},
- {k:'esporte',t:'Esporte',q:'mediatype:(movies) AND subject:(sports OR esporte OR futebol OR boxing)'}];
-let jp=0;
-function jsonp(url){return new Promise((res,rej)=>{const cb='__mpcb'+(++jp);const s=document.createElement('script');const t=setTimeout(()=>{clean();rej(new Error('tempo esgotado'))},15000);
- function clean(){clearTimeout(t);delete window[cb];s.remove()}window[cb]=d=>{clean();res(d)};s.onerror=()=>{clean();rej(new Error('sem conexão'))};s.src=url+'&callback='+cb;document.head.appendChild(s)})}
-async function ia(q,rows,page,sort){
- const u='https://archive.org/advancedsearch.php?q='+encodeURIComponent(q)+'&fl[]=identifier&fl[]=title&fl[]=year&fl[]=description&sort[]='+encodeURIComponent(sort||'downloads desc')+'&rows='+rows+'&page='+(page||1)+'&output=json';
- try{const c=new AbortController();const to=setTimeout(()=>c.abort(),15000);const r=await fetch(u,{signal:c.signal});clearTimeout(to);if(!r.ok)throw new Error('HTTP '+r.status);return (await r.json()).response}
- catch(e){return (await jsonp(u)).response}}
-const thumb=id=>'https://archive.org/services/img/'+encodeURIComponent(id);
-const short=s=>{const t=String(Array.isArray(s)?s[0]:s||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();return t.length>420?t.slice(0,420)+'…':t};
-const cache={};
-function poster(f,inGrid){return '<button class="pst" data-id="'+esc(f.identifier)+'" title="'+esc(f.title)+'"><div class="im" style="background-image:url(\''+thumb(f.identifier)+'\')">'+(f.year?'<i>'+esc(String(f.year).slice(0,4))+'</i>':'')+'</div><b>'+esc(f.title)+'</b></button>'}
-document.addEventListener('click',e=>{const p=e.target.closest('.pst[data-id]');if(p)openDet(p.dataset.id)});
-const known=new Map();function remember(list){list.forEach(f=>known.set(f.identifier,f));return list}
-
-/* ---------- início ---------- */
-const HOME=['pt','terror','faroeste','comedia','ficcao','series'];
-let heroF=null;
-async function buildHome(){
- const H=$('homeRows');
- H.innerHTML=(recent.length?'<div class="sec"><div class="sh"><h2 class="h">Vistos recentemente</h2></div><div class="row" id="rowRec"></div></div>':'')+HOME.map(k=>{const c=CATS.find(x=>x.k===k);return '<div class="sec"><div class="sh"><h2 class="h">'+esc(c.t)+'</h2><button data-cat="'+k+'">VER TUDO ›</button></div><div class="row" id="row-'+k+'">'+'<div class="sk"></div>'.repeat(6)+'</div></div>'}).join('');
- if(recent.length)$('rowRec').innerHTML=recent.slice(0,15).map(f=>poster(f)).join('');
- try{const r=await ia(BASE,12,1);const d=remember(r.docs.map(pick));heroF=d[Math.floor(Math.random()*Math.min(d.length,10))];setHero(heroF)}
- catch(e){$('heroT').textContent='Sem conexão';$('heroM').textContent='Não consegui falar com o acervo de filmes ('+e.message+'). Verifique a internet. Rádios favoritas e Meu Tocador continuam funcionando.';$('heroPlay').hidden=true;$('heroAdd').hidden=true}
- for(const k of HOME){const c=CATS.find(x=>x.k===k);const R=$('row-'+k);
-  try{const r=await ia(c.q,16,1);cache[k]=r;const d=remember(r.docs.map(pick));R.innerHTML=d.length?d.map(f=>poster(f)).join(''):'<div class="empty">Nada encontrado nesta categoria.</div>'}
-  catch(e){R.innerHTML='<div class="empty">Não carregou ('+esc(e.message)+').</div>'}}}
-function setHero(f){if(!f)return;$('heroImg').style.backgroundImage="url('"+thumb(f.identifier)+"')";$('heroT').textContent=f.title;$('heroM').textContent=[String(f.year).slice(0,4),'Domínio público'].filter(Boolean).join(' · ');$('heroD').textContent=short(f.description);syncAdd()}
-$('heroPlay').onclick=()=>heroF&&play(heroF);
-$('heroAdd').onclick=()=>heroF&&toggleList(heroF);
-document.addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(b){go('filmes');openCat(b.dataset.cat)}});
-
-/* ---------- categorias ---------- */
-function buildCats(){$('cats').innerHTML=CATS.map(c=>'<button class="cat" data-c="'+c.k+'">'+esc(c.t.toUpperCase())+'<em id="n-'+c.k+'">…</em></button>').join('');
- CATS.forEach(async c=>{try{const r=cache[c.k]||await ia(c.q,0,1);$('n-'+c.k).textContent=Number(r.numFound).toLocaleString('pt-BR')}catch(_){$('n-'+c.k).textContent='—'}})}
-$('cats').onclick=e=>{const b=e.target.closest('.cat');if(b)openCat(b.dataset.c)};
-let catK=null,catP=1;
-async function openCat(k,more){const c=CATS.find(x=>x.k===k);if(!c)return;if(!$('cats').children.length)buildCats();
- if(!more){catK=k;catP=1;$('catView').hidden=false;$('catT').textContent=c.t;$('catGrid').innerHTML='<div class="sk"></div>'.repeat(8);$('catN').textContent='';setTimeout(()=>$('catView').scrollIntoView({behavior:'smooth'}),60)}
- try{const r=await ia(c.q,36,catP);const d=remember(r.docs.map(pick));const html=d.map(f=>poster(f)).join('');
-  if(more)$('catGrid').insertAdjacentHTML('beforeend',html);else $('catGrid').innerHTML=html||'<div class="empty">Nada encontrado nesta categoria.</div>';
-  $('catN').textContent=Number(r.numFound).toLocaleString('pt-BR')+' títulos';$('catMore').hidden=catP*36>=r.numFound}
- catch(e){$('catGrid').innerHTML='<div class="empty">Não carregou ('+esc(e.message)+'). Verifique a internet.</div>'}}
-$('catMore').onclick=()=>{catP++;openCat(catK,true)};
-
-/* ---------- busca ---------- */
-$('fBusca').onsubmit=async e=>{e.preventDefault();const q=$('qBusca').value.trim();if(!q){$('stBusca').textContent='Digite o nome de um filme ou série.';return}
- $('stBusca').textContent='Buscando…';$('gBusca').innerHTML='';
- const safe=q.replace(/[^\p{L}\p{N} ]/gu,' ').trim();
- try{const r=await ia('mediatype:(movies) AND (title:('+safe+') OR subject:('+safe+'))',48,1);const d=remember(r.docs.map(pick));
-  $('stBusca').textContent=d.length?Number(r.numFound).toLocaleString('pt-BR')+' resultado(s)':'Nada encontrado. Tente o nome em inglês ou outra palavra.';$('gBusca').innerHTML=d.map(f=>poster(f)).join('')}
- catch(err){$('stBusca').textContent='Não consegui buscar ('+err.message+'). Verifique a internet.'}};
-
-/* ---------- detalhes, player, lista ---------- */
-let detF=null;
-function openDet(id){const f=known.get(id)||lista.find(x=>x.identifier===id)||recent.find(x=>x.identifier===id);if(!f)return;detF=f;
- $('dIm').style.backgroundImage="url('"+thumb(id)+"')";$('dK').textContent='DOMÍNIO PÚBLICO · INTERNET ARCHIVE';$('dT').textContent=f.title;$('dM').textContent=String(f.year||'').slice(0,4);$('dD').textContent=short(f.description)||'Sem descrição.';syncAdd();$('shDet').hidden=false}
-$('dPlay').onclick=()=>{if(detF){$('shDet').hidden=true;play(detF)}};
-$('dAdd').onclick=()=>detF&&toggleList(detF);
-function inList(f){return f&&lista.some(x=>x.identifier===f.identifier)}
-function syncAdd(){$('dAdd').innerHTML=inList(detF)?ico('check')+' NA LISTA':'+ MINHA LISTA';$('heroAdd').innerHTML=inList(heroF)?ico('check')+' NA LISTA':'+ MINHA LISTA'}
-function toggleList(f){const s={identifier:f.identifier,title:f.title,year:f.year,description:short(f.description)};if(inList(f))lista=lista.filter(x=>x.identifier!==f.identifier);else lista.unshift(s);LS.set('lista',lista);syncAdd();if(cur==='lista')renderLista()}
-function play(f){pauseAll('video');const id=f.identifier;
- $('vBox').innerHTML='<iframe src="https://archive.org/embed/'+encodeURIComponent(id)+'" allow="autoplay; fullscreen" allowfullscreen title="'+esc(f.title)+'"></iframe>';
- $('vT').textContent=f.title;$('vLink').href='https://archive.org/details/'+encodeURIComponent(id);$('shVid').hidden=false;
- recent=[{identifier:id,title:f.title,year:f.year,description:short(f.description)}].concat(recent.filter(x=>x.identifier!==id)).slice(0,30);LS.set('recent',recent)}
-function closeVideo(){if(!$('shVid').hidden){$('vBox').innerHTML='';$('shVid').hidden=true}}
-document.querySelectorAll('.sheet').forEach(s=>s.addEventListener('click',e=>{if(e.target===s||e.target.closest('[data-close]')){if(s.id==='shVid')closeVideo();else s.hidden=true}}));
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeVideo();$('shDet').hidden=true}});
-function renderLista(){$('gLista').innerHTML=lista.length?lista.map(f=>poster(f)).join(''):'<div class="empty">Toque em “+ Minha lista” em qualquer filme para guardar aqui.</div>';
- $('gRec').innerHTML=recent.length?recent.map(f=>poster(f)).join(''):'<div class="empty">Os filmes que você abrir aparecem aqui.</div>'}
 
 /* ---------- rádios online ---------- */
 const HOSTS=['https://de2.api.radio-browser.info','https://fi1.api.radio-browser.info','https://de1.api.radio-browser.info','https://all.api.radio-browser.info'];
@@ -771,7 +636,7 @@ function media(){if(!('mediaSession' in navigator)||!rCur)return;try{navigator.m
 
 /* ---------- início ---------- */
 const h=(location.hash||'').slice(1);
-buildHome();
+renderRadio();
 if(h&&$('scr-'+h))go(h);
 })();
 
