@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0B0B0B">
-<title>Meu Play V9</title>
+<title>Meu Play V10</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -468,7 +468,6 @@ nav button[data-tab="Rádios"]{display:none}
       <button data-tab="Biblioteca"><svg><use href="#i-folder"/></svg>Biblioteca</button>
       <button data-tab="Playlists"><svg><use href="#i-list"/></svg>Playlists</button>
       <button data-tab="Rádios"><svg><use href="#i-radio"/></svg>Rádios Online</button>
-      <button data-tab="Vinhetas"><svg><use href="#i-horn"/></svg>Vinhetas</button>
       <button data-tab="Programação"><svg><use href="#i-cal"/></svg>Programação</button>
       <button data-tab="Configurações"><svg><use href="#i-gear"/></svg>Configurações</button>
     </nav>
@@ -493,7 +492,6 @@ nav button[data-tab="Rádios"]{display:none}
     <div class="vol"><svg><use href="#i-vol"/></svg><input type="range" id="vol" min="0" max="100" value="70" aria-label="Volume"><output id="volO">70%</output></div>
     <button class="btn tog mini" id="bRep" aria-pressed="false" title="Repetir"><svg><use href="#i-repeat"/></svg><span id="repTx">Repetir<br><span class="badge2">Desligado</span></span></button>
     <button class="btn tog mini" id="bShuf" aria-pressed="false" title="Aleatório"><svg><use href="#i-shuffle"/></svg><span>Aleatório</span></button>
-    <button class="btn tog vin" disabled title="Disponível em etapa futura"><svg><use href="#i-horn"/></svg><span>Vinhetas<br>Ativas</span></button>
     <button class="btn tog on" id="bAuto" aria-pressed="true"><svg><use href="#i-clock"/></svg><span>Modo<br>Automático</span></button>
   </section>
 
@@ -528,11 +526,6 @@ nav button[data-tab="Rádios"]{display:none}
       <div class="eqrow"><label><input type="checkbox" id="eqCmp">Nivelador de volume</label></div>
       <p class="eqnote" id="eqNote"></p>
     </section>
-    <section class="panel"><div class="ph"><svg><use href="#i-star"/></svg>Vinhetas<span class="badge">Futuro</span><i class="sw"></i></div>
-      <div class="vi"><svg><use href="#i-cal"/></svg>Abertura da Rádio<em>00:15</em></div><div class="vi"><svg><use href="#i-cal"/></svg>Intervalo Comercial<em>00:30</em></div><div class="vi"><svg><use href="#i-cal"/></svg>Encerramento<em>00:20</em></div><p class="note">Exemplo visual. Vinhetas reais chegam em etapa futura.</p>
-      <div class="sact"><button class="btn" disabled><svg><use href="#i-play"/></svg>Reproduzir</button><button class="btn" disabled><svg><use href="#i-gear"/></svg>Gerenciar</button></div></section>
-    <section class="panel"><div class="ph"><svg><use href="#i-cal"/></svg>Eventos Programados<span class="badge">Futuro</span></div>
-      <div class="vi ev"><svg><use href="#i-clock"/></svg><b>22:00</b>Vinheta de Intervalo</div><div class="vi ev"><svg><use href="#i-clock"/></svg><b>23:00</b>Encerramento</div><p class="note" style="margin-top:10px">Exemplo visual. Eventos reais chegam em etapa futura.</p></section>
   </div>
 
   <footer class="panel stt">
