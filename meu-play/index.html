@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0B0B0B">
-<title>Meu Play V5</title>
+<title>Meu Play V6</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -619,6 +619,9 @@ nav button[data-tab="Rádios"]{display:none}
 <input type="file" id="fDir" webkitdirectory multiple hidden>
 </template>
 <script>
+window.__MP_BUILTIN=[{"t": "Amigo da Timidez", "u": "musicas/amigo-da-timidez.webm", "d": 239.4}, {"t": "Cabelinhos Loiros", "u": "musicas/cabelinhos-loiros.webm", "d": 155.0}, {"t": "Deixa Assim", "u": "musicas/deixa-assim.webm", "d": 315.4}, {"t": "Dia e Noite", "u": "musicas/dia-e-noite.webm", "d": 159.4}, {"t": "Eta Nois", "u": "musicas/eta-nois.webm", "d": 220.3}, {"t": "Eu Amo Te Amar", "u": "musicas/eu-amo-te-amar.webm", "d": 224.7}, {"t": "Eu Confeço", "u": "musicas/eu-confeco.webm", "d": 152.0}, {"t": "Faltase em Você", "u": "musicas/faltase-em-voce.webm", "d": 207.3}, {"t": "Fogão de Lenha", "u": "musicas/fogao-de-lenha.webm", "d": 298.4}, {"t": "Milagres", "u": "musicas/milagres.webm", "d": 279.1}, {"t": "Modo Avião", "u": "musicas/modo-aviao.webm", "d": 176.0}, {"t": "O Mapa do Teu Corpo", "u": "musicas/o-mapa-do-teu-corpo.webm", "d": 213.3}, {"t": "Quero Voltar", "u": "musicas/quero-voltar.webm", "d": 196.8}, {"t": "Rainha da Noite", "u": "musicas/rainha-da-noite.webm", "d": 272.6}, {"t": "Saudade de Barra", "u": "musicas/saudade-de-barra.webm", "d": 263.1}, {"t": "Seu Perfume Ficou", "u": "musicas/seu-perfume-ficou.webm", "d": 184.5}, {"t": "Seu Perfume Ficou 2", "u": "musicas/seu-perfume-ficou-2.webm", "d": 169.4}, {"t": "Sobrevivendo", "u": "musicas/sobrevivendo.webm", "d": 173.4}, {"t": "Terra e o Céu", "u": "musicas/terra-e-o-ceu.webm", "d": 284.9}, {"t": "Toda Linda", "u": "musicas/toda-linda.webm", "d": 167.6}, {"t": "Tua Unção", "u": "musicas/tua-uncao.webm", "d": 147.2}, {"t": "Tua Unção 2", "u": "musicas/tua-uncao-2.webm", "d": 154.3}, {"t": "Vamos Que Vamos", "u": "musicas/vamos-que-vamos.webm", "d": 147.2}, {"t": "Virado num Jiraia", "u": "musicas/virado-num-jiraia.webm", "d": 133.7}, {"t": "Áudio do WhatsApp 1", "u": "musicas/audio-do-whatsapp-1.webm", "d": 226.3}, {"t": "Áudio do WhatsApp 2", "u": "musicas/audio-do-whatsapp-2.webm", "d": 208.0}];
+</script>
+<script>
 (function(){
 'use strict';
 const $=id=>document.getElementById(id);
@@ -841,11 +844,12 @@ async function scanSource(s){
   const before=new Set(lib.keys());await scanDir(s.handle,s.name);lib.forEach((t,p)=>{if(!before.has(p))t.src=s.id})}
  else{const t=addTrack('Arquivos avulsos/'+s.name,()=>s.handle.getFile());t.src=s.id}}
 
+function addBuiltins(){(window.__MP_BUILTIN||[]).forEach(m=>{const p='Minhas Músicas/'+m.t+'.webm';if(lib.has(p))return;const t=addTrack(p,()=>fetch(m.u).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.blob()}));t.dur=m.d;t.src='builtin';t.title=m.t;t.label=m.t;t.artist='Minhas Músicas'})}
 async function scanAll(ask){
  let need=0;
  for(const s of sources){if(!s.granted)s.granted=await perm(s.handle,ask);if(!s.granted){need++;continue}
   try{await scanSource(s)}catch(e){s.granted=false;need++}}
- rebuildFolders();permBar(need);render();queueDurs();return need}
+ addBuiltins();rebuildFolders();permBar(need);render();queueDurs();return need}
 
 function permBar(need){const b=$('perm');
  if(need){b.hidden=false;b.innerHTML='<span>Suas pastas de música estão salvas. Toque para liberar o acesso de novo.</span><button class="btn" id="bPerm">'+ico('folder')+'Liberar acesso</button>';$('bPerm').onclick=()=>scanAll(true).then(n=>say(n?'Algumas pastas não foram liberadas.':'Músicas reconectadas.'))}
@@ -1155,6 +1159,8 @@ function draw(){requestAnimationFrame(draw);c2.clearRect(0,0,260,160);
  durs=(await DB.get('durs'))||{};saved=(await DB.get('playlists'))||[];
  const q=LS.get('queue',null);if(q&&Array.isArray(q.items)){pl={id:q.id||null,name:q.name||'Playlist Atual',items:q.items};cur=-1;sel=q.cur>=0?q.cur:-1}
  const st=(await DB.get('sources'))||[];sources=st.map(s=>Object.assign({},s,{granted:false}));
+ addBuiltins();rebuildFolders();
+ if(!pl.items.length&&lib.size){pl={id:null,name:'Minhas Músicas',items:[...lib.values()].filter(t=>t.src==='builtin').map(t=>t.path)};open.add('Minhas Músicas')}
  render();draw();
  if(sources.length){const need=await scanAll(false);if(!need&&q&&q.cur>=0&&avail(pl.items[q.cur])){await load(q.cur,false);if(q.t){const t0=q.t;audio.addEventListener('loadedmetadata',function f(){audio.removeEventListener('loadedmetadata',f);try{audio.currentTime=t0}catch(_){}})}}}
  else permBar(0);
