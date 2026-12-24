@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0B0B0B">
-<title>Meu Play V10</title>
+<title>Meu Play V11</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -810,6 +810,7 @@ const BANDS=[32,64,125,250,500,1000,2000,4000,8000,16000];
 const BL=['32','64','125','250','500','1k','2k','4k','8k','16k'];
 const PRESETS={'Plano':[0,0,0,0,0,0,0,0,0,0],'Rádio FM':[4,3,1,0,-1,0,1,3,4,3],'Pop':[-1,1,3,4,2,0,-1,-1,1,2],'Sertanejo':[3,3,1,0,0,2,3,3,2,1],'Gospel':[2,2,1,0,1,3,3,2,2,1],'Rock':[4,3,2,0,-1,-1,1,3,4,4],'Voz':[-3,-2,-1,1,3,4,4,3,1,0],'Grave Forte':[7,6,4,2,0,0,0,0,0,0],'Noturno':[2,1,0,0,0,-1,-2,-3,-4,-5]};
 const EQ=Object.assign({on:true,preset:'Plano',gains:PRESETS['Plano'].slice(),pre:0,cmp:false,custom:{}},S.eq||{});
+if(!S.eqV11){EQ.on=false;EQ.preset='Plano';EQ.gains=PRESETS['Plano'].slice();EQ.pre=0;EQ.cmp=false;S.eqV11=1;S.eq=EQ;LS.set('settings',S)}
 let ctx=null,src,preG,filters=[],comp,wetG,dryG,an=null;
 function graph(){if(ctx)return;try{
  ctx=new (window.AudioContext||window.webkitAudioContext)();src=ctx.createMediaElementSource(audio);
