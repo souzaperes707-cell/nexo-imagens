@@ -123,6 +123,7 @@ nav{position:fixed;inset:auto 0 0;background:var(--ink);z-index:5}nav .w{display
 </main>
 <nav><div class="w" id="nav"></div></nav>
 <script src="carrefour.js"></script>
+<script src="leituras.js"></script>
 <script id="dados" type="application/json">/*DADOS*/</script>
 <script>
 {
@@ -134,6 +135,8 @@ const dm=d=>d.slice(8)+'/'+d.slice(5,7);
 const CF=(self.CARREFOUR||[]).filter(x=>Array.isArray(x)&&/^\d{4}-\d\d-\d\d$/.test(x[0])&&Array.isArray(x[1]));
 {const I={};D.p.forEach(p=>I[[p.n,p.m,p.u].join('|')]=p);
 CF.forEach(([d,l])=>{F['H'+d]=[dm(d),d];l.forEach(([n,b,u,s,v,c])=>{if(!(v>0))return;const k=[n,b,u].join('|');let p=I[k];if(!p){p=I[k]={n,m:b,u,s,v:[]};D.p.push(p)}p.v.push(['Carrefour','H'+d,+v].concat(c?[c]:[]))})});
+// leituras.js: encartes e pesquisas lidos dia a dia: [data ISO, mercado, rótulo da fonte, [[produto, marca, peso, setor, preco, condicao], ...]]
+(self.LEITURAS||[]).forEach((x,i)=>{if(!Array.isArray(x)||!/^\d{4}-\d\d-\d\d$/.test(x[0])||!Array.isArray(x[3]))return;const c='E_'+i;F[c]=[String(x[2]),x[0]];x[3].forEach(([n,b,u,s,v,cd])=>{if(!(v>0))return;const k=[n,b,u].join('|');let p=I[k];if(!p){p=I[k]={n,m:b,u,s,v:[]};D.p.push(p)}p.v.push([x[1],c,+v].concat(cd?[cd]:[]))})});
 D.p.forEach(p=>p.v.forEach(v=>{if(v[1][0]==='H'&&!F[v[1]]){const d=v[1].slice(1);F[v[1]]=[dm(d),d]}}))}
 const ULT=Object.values(F).map(x=>x[1]).sort().at(-1),dias=(a,b)=>(Date.parse(b)-Date.parse(a))/864e5,velho=v=>dias(F[v[1]][1],ULT)>30;
 const SET=['Padaria','Açougue','FLV','Peixaria','Cesta','Bebidas','Frios','Limpeza','Higiene'];
@@ -237,7 +240,7 @@ function ranking(){
  $('dsub').textContent=res.length?`Atacadão e Carrefour, lidos no mesmo dia${S.rs?', em '+S.rs:''}: Atacadão ganhou ${wa} ${wa===1?'dia':'dias'}, Carrefour ${wc}, em ${res.length} ${res.length===1?'dia contado':'dias contados'}. Cada quadro mostra quem ganhou e em quantos itens.`:`Ainda sem dia contado${S.rs?' em '+S.rs:''}.`;
  $('dias').innerHTML=res.slice(-7).map(x=>`<div class="${x.a>x.c?'on':''}">${dm(x.d)}<b>${x.a===x.c?'=':x.a>x.c?'At':'Ca'}</b>${Math.max(x.a,x.c)} de ${x.n}</div>`).join('');
 }
-const OBS={'Atacadão':'Loja Coronel Antonino, lida todo dia de manhã.','Carrefour':'Entrega na Afonso Pena. Ainda não está no robô diário.','Comper':'Encarte de bebidas valendo até 03/01.','Fort':'Encartes por dia: quinta de FLV, sexta da carne.','Rede Econômica':'Santo Antônio, Pag Poko, Camila, Compre Bem, Gaúcho e outros.','Nunes':'A loja online bloqueia leitura. Ofertas saem no Instagram.','Pires':'Encarte lido: 07/12.','Mister Júnior':'Site fora do ar. Ofertas saem no Instagram.','Duarte':'Não achei encarte nem loja online.'};
+const OBS={'Atacadão':'Loja Coronel Antonino, lida todo dia de manhã.','Carrefour':'Entrega na Afonso Pena. Lida pelo Claude de manhã.','Comper':'Encarte de bebidas valendo até 03/01.','Fort':'Encartes por dia: quinta de FLV, sexta da carne.','Rede Econômica':'Santo Antônio, Pag Poko, Camila, Compre Bem, Gaúcho e outros.','Nunes':'A loja online bloqueia leitura. Ofertas saem no Instagram.','Pires':'Encarte lido: 07/12.','Mister Júnior':'Site fora do ar. Ofertas saem no Instagram.','Duarte':'Não achei encarte nem loja online.'};
 function mercados(){
  const I={};D.p.forEach(p=>p.v.forEach(v=>{const x=I[v[0]]||(I[v[0]]={n:0,d:'',j:0});if(v[1]==='P')x.j++;if(v[1][0]==='H')x.o=1;if(v[1]!=='P'&&F[v[1]][1]>=(x.d||'')){x.d=F[v[1]][1];x.q=F[v[1]][0]}}));
  D.p.forEach(p=>vs(p,'T').forEach(v=>I[v[0]].n++));
