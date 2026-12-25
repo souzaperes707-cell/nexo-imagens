@@ -21,19 +21,28 @@ def lista(a):
         o[n]=[pr[0],f"R$ {pr[-1]:.2f} a partir de {c[1]}".replace('.',',') if c and len(pr)>1 else '']
     return o
 with sync_playwright() as p:
-    b=p.chromium.launch();c=b.new_context(locale='pt-BR',timezone_id='America/Campo_Grande',viewport={'width':1280,'height':900});pg=c.new_page();pg.set_default_timeout(15000)
-    arv=[]
-    pg.on('response',lambda r:arv.append(r.text()) if 'categoryTreeQuery' in r.url else None)
+    b=p.chromium.launch();arv=[];ok=False
     U='https://www.atacadao.com.br/'
-    pg.goto(U+CAT[0][0],wait_until='domcontentloaded',timeout=60000);pg.wait_for_timeout(6000)
-    D=pg.locator('[role=dialog]:visible,dialog:visible').last
-    pg.locator('button:visible',has_text=re.compile('informar localiza',re.I)).first.click();pg.wait_for_timeout(2500)
-    D.locator('button',has_text='Retirada na Loja').click();pg.wait_for_timeout(2500)
-    i=D.locator('input:visible').first;i.click();i.press_sequentially('79016000',delay=90);pg.wait_for_timeout(4000)
-    D.get_by_text(re.compile('Coronel Antonino',re.I)).first.click();pg.wait_for_timeout(2500)
-    D.locator('button:visible',has_text='Confirmar').click();pg.wait_for_timeout(7000)
-    if 'Campo Grande - Coronel Antonino' not in pg.inner_text('body'):sys.exit('loja de Campo Grande nao confirmada: nada gravado')
-    base=pg.url.split('/padaria')[0]+'/'
+    for t in range(6):
+        c=b.new_context(locale='pt-BR',timezone_id='America/Campo_Grande',viewport={'width':1280,'height':900});pg=c.new_page();pg.set_default_timeout(12000)
+        pg.on('response',lambda r:arv.append(r.text()) if 'categoryTreeQuery' in r.url else None)
+        V=lambda s,x:pg.locator(s+':visible',has_text=re.compile(x,re.I)).last
+        try:
+            pg.goto(U+CAT[0][0],wait_until='domcontentloaded',timeout=60000);pg.wait_for_timeout(6000)
+            V('button','informar localiza').click();pg.wait_for_timeout(2500)
+            V('button','retirada na loja').click();pg.wait_for_timeout(3000)
+            i=pg.locator('#atc-region-pickup-search')
+            if not i.count():i=pg.locator('[role=dialog] input:visible,dialog input:visible')
+            i.last.click();i.last.press_sequentially('79016000',delay=90);pg.wait_for_timeout(5000)
+            V('button','coronel antonino').click();pg.wait_for_timeout(2500)
+            V('button','^\\s*confirmar').click();pg.wait_for_timeout(8000)
+            if 'Campo Grande - Coronel Antonino' in pg.inner_text('body'):ok=True;break
+            print('tentativa',t,'sem confirmar',pg.url)
+        except Exception as e:print('tentativa',t,pg.url,repr(e)[:260])
+        d=pg.query_selector('[role=dialog]:last-of-type');print('  tela:',re.sub(r'\s+',' ',d.inner_text())[:400] if d else '-')
+        c.close()
+    if not ok:sys.exit('loja de Campo Grande nao confirmada: nada gravado')
+    base=pg.url.split('/padaria')[0]+'/';print('entrou em',base,'na tentativa',t)
     slugs=sorted({m for t in arv for m in re.findall(r'"(?:slug|url|href|Url)"\s*:\s*"(?:https?://[^/"]+)?/?([a-z0-9-]+/[a-z0-9-]+)/?"',t)})
     print('arvore',len(arv),len(slugs),slugs[:200])
     if arv and not slugs:print(arv[0][:1500])
