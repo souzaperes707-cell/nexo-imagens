@@ -2,20 +2,20 @@ name: priceon-teste
 on:
   push:
     branches: [priceon]
-    paths: ['priceon/teste.py', '.github/workflows/priceon-teste.yml']
+    paths: ['priceon/robo.py', '.github/workflows/priceon-teste.yml']
 permissions:
   contents: write
 jobs:
   t:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
         with:
           ref: priceon
           sparse-checkout: priceon
       - run: pip install -q playwright && playwright install --with-deps chromium >/dev/null
-      - run: python priceon/teste.py > priceon/teste.log 2>&1 || true
+      - run: python priceon/robo.py > priceon/robo.log 2>&1 || true
       - run: |
           git config user.name priceon-robo; git config user.email priceon@users.noreply.github.com
           git add priceon; git commit -qm "PriceOn: resultado do teste" && git push -q || true
