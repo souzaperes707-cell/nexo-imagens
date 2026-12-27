@@ -1,0 +1,48 @@
+name: Anime render
+on:
+  workflow_dispatch:
+  push:
+    branches: [anime-render]
+    paths: ['teaser1/lote.txt']
+permissions:
+  contents: write
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs: {m: '${{ steps.l.outputs.m }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: python3 -c "
+          import json;L=[l.split() for l in open('teaser1/lote.txt') if l.strip()];print('m='+json.dumps([dict(i=int(l[0])+i,f=int(l[1]),p=int(l[2]),w=l[4],s=l[5],r=l[3]) for l in L for i in range(int(l[2]))]))" >> $GITHUB_OUTPUT
+  quadros:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix: {q: '${{ fromJSON(needs.lista.outputs.m) }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-dejavu-core libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libxkbcommon0 libsm6 libice6
+      - run: pip install -q bpy==5.3.1 numpy
+      - run: python teaser1/cena2.py ${{ matrix.q.w }} ${{ matrix.q.s }} ${{ matrix.q.i }} ${{ matrix.q.f }} ${{ matrix.q.p }} quadros 2>&1 | grep -E "Error|Saved|line [0-9]+, in"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: 'q${{ matrix.q.i }}', path: quadros, retention-days: 1}
+  guardar:
+    needs: [lista, quadros]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: /tmp/s, pattern: 'q*', merge-multiple: true}
+      - run: |
+          r=$(head -1 teaser1/lote.txt | cut -d' ' -f4); cd /tmp/s && ls | wc -l && git init -q -b $r
+          git config user.name "estudio-anime"; git config user.email "actions@github.com"
+          git add . && git commit -qm "Quadros do teaser 1"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" $r
