@@ -21,11 +21,11 @@ N=int(D['tot']*30);k=os.cpu_count() or 2;c=[N*i//k for i in range(k+1)]
 ps=[subprocess.Popen(['python3','r.py',str(c[i]),str(c[i+1]),f'v{i}.mp4']) for i in range(k)]
 if any([p.wait() for p in ps]):sai('reprovada',['Um pedaco do video falhou ao gerar.'])
 open('l.txt','w').write(''.join(f'file v{i}.mp4\n' for i in range(k)))
-d=f"{RAIZ}/{q['data'][:7]}/historinha-ep1-parte{n}";os.makedirs(d,exist_ok=True);o=d+'/video.mp4';kb=int(9.5*8*1024*1024/D['tot']/1000)-120;vb=min(kb,2600)
+d=f"{RAIZ}/{q['data'][:7]}/historinha-ep1-parte{n}";os.makedirs(d,exist_ok=True);o=d+'/video.mp4';kb=int(8.9*8*1000*1000/D['tot']/1000)-120;vb=min(kb,2600)
 for p in(1,2):R(f"ffmpeg -v error -y -f concat -i l.txt {'-i mix.wav' if p==2 else ''} -c:v libx264 -preset slow -b:v {vb}k -maxrate {vb*2}k -bufsize {vb*4}k -pass {p} -pix_fmt yuv420p "+(f'-c:a aac -b:a 112k -shortest -movflags +faststart {o}' if p==2 else '-an -f null /dev/null'))
 R(f'ffmpeg -v error -y -i {o} -vf "fps=1/2,scale=200:-1,tile=9x5" -frames:v 1 {d}/folha.jpg')
 mb=os.path.getsize(o)/1048576;dur=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',o]));lu=subprocess.run(['ffmpeg','-hide_banner','-i',o,'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr;lufs=float(re.findall(r'I:\s+(-?[\d.]+) LUFS',lu)[-1])
-if mb>10:av.append(f'Arquivo com {mb:.1f} MB')
+if mb>9.4:av.append(f'Arquivo com {mb:.1f} MB')
 if abs(dur-D['tot'])>.6:av.append('Video e som com duracoes diferentes')
 if not -18.5<=lufs<=-14:av.append(f'Volume em {lufs} LUFS')
 if av:sai('reprovada',av)
