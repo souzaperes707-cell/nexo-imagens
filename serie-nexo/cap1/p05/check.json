@@ -1,0 +1,1563 @@
+{
+ "01n_t0.wav": {
+  "alvo": "Ele não respondeu. Mudou de ângulo.",
+  "text": " Ele não respondeu. Mudou o diângulo.",
+  "words": [
+   [
+    " Ele",
+    0.0,
+    0.3
+   ],
+   [
+    " não",
+    0.3,
+    0.52
+   ],
+   [
+    " respondeu.",
+    0.52,
+    1.16
+   ],
+   [
+    " Mudou",
+    1.76,
+    2.34
+   ],
+   [
+    " o",
+    2.34,
+    2.48
+   ],
+   [
+    " diângulo.",
+    2.48,
+    2.86
+   ]
+  ]
+ },
+ "01n_t1.wav": {
+  "alvo": "Ele não respondeu. Mudou de ângulo.",
+  "text": " Ele não respondeu. Mudou de ângulo.",
+  "words": [
+   [
+    " Ele",
+    0.0,
+    0.3
+   ],
+   [
+    " não",
+    0.3,
+    0.58
+   ],
+   [
+    " respondeu.",
+    0.58,
+    1.22
+   ],
+   [
+    " Mudou",
+    1.82,
+    2.26
+   ],
+   [
+    " de",
+    2.26,
+    2.42
+   ],
+   [
+    " ângulo.",
+    2.42,
+    2.82
+   ]
+  ]
+ },
+ "02r_t0.wav": {
+  "alvo": "Se ele sumiu do jeito que sumiu, é porque chegou perto de algo. Perto demais.",
+  "text": " Se ele sumiu do jeito que sumiu, é porque chegou perto de algo, perto demais.",
+  "words": [
+   [
+    " Se",
+    0.0,
+    0.3
+   ],
+   [
+    " ele",
+    0.3,
+    0.42
+   ],
+   [
+    " sumiu",
+    0.42,
+    0.82
+   ],
+   [
+    " do",
+    0.82,
+    0.94
+   ],
+   [
+    " jeito",
+    0.94,
+    1.2
+   ],
+   [
+    " que",
+    1.2,
+    1.42
+   ],
+   [
+    " sumiu,",
+    1.42,
+    2.0
+   ],
+   [
+    " é",
+    2.48,
+    2.66
+   ],
+   [
+    " porque",
+    2.66,
+    2.9
+   ],
+   [
+    " chegou",
+    2.9,
+    3.26
+   ],
+   [
+    " perto",
+    3.26,
+    3.58
+   ],
+   [
+    " de",
+    3.58,
+    3.86
+   ],
+   [
+    " algo,",
+    3.86,
+    4.2
+   ],
+   [
+    " perto",
+    4.8,
+    5.16
+   ],
+   [
+    " demais.",
+    5.16,
+    5.5
+   ]
+  ]
+ },
+ "02r_t1.wav": {
+  "alvo": "Se ele sumiu do jeito que sumiu, é porque chegou perto de algo. Perto demais.",
+  "text": " Se ele sumiu do jeito que sumiu, é porque chegou perto de algo. Pesto demais.",
+  "words": [
+   [
+    " Se",
+    0.0,
+    0.5
+   ],
+   [
+    " ele",
+    0.5,
+    0.68
+   ],
+   [
+    " sumiu",
+    0.68,
+    1.1
+   ],
+   [
+    " do",
+    1.1,
+    1.2
+   ],
+   [
+    " jeito",
+    1.2,
+    1.48
+   ],
+   [
+    " que",
+    1.48,
+    1.68
+   ],
+   [
+    " sumiu,",
+    1.68,
+    2.28
+   ],
+   [
+    " é",
+    2.64,
+    2.92
+   ],
+   [
+    " porque",
+    2.92,
+    3.16
+   ],
+   [
+    " chegou",
+    3.16,
+    3.56
+   ],
+   [
+    " perto",
+    3.56,
+    3.88
+   ],
+   [
+    " de",
+    3.88,
+    4.18
+   ],
+   [
+    " algo.",
+    4.18,
+    4.54
+   ],
+   [
+    " Pesto",
+    5.56,
+    6.2
+   ],
+   [
+    " demais.",
+    6.2,
+    6.46
+   ]
+  ]
+ },
+ "03h_t0.wav": {
+  "alvo": "Perto de quê?",
+  "text": " Beleza?",
+  "words": [
+   [
+    " Beleza?",
+    0.0,
+    0.36
+   ]
+  ]
+ },
+ "03h_t1.wav": {
+  "alvo": "Perto de quê?",
+  "text": " perto de quê?",
+  "words": [
+   [
+    " perto",
+    0.0,
+    0.34
+   ],
+   [
+    " de",
+    0.34,
+    0.6
+   ],
+   [
+    " quê?",
+    0.6,
+    0.88
+   ]
+  ]
+ },
+ "03h_t2.wav": {
+  "alvo": "Perto de quê?",
+  "text": " perto de que?",
+  "words": [
+   [
+    " perto",
+    0.0,
+    0.36
+   ],
+   [
+    " de",
+    0.36,
+    0.6
+   ],
+   [
+    " que?",
+    0.6,
+    0.86
+   ]
+  ]
+ },
+ "03h_t3.wav": {
+  "alvo": "Perto de quê?",
+  "text": " Perto de que?",
+  "words": [
+   [
+    " Perto",
+    0.0,
+    0.44
+   ],
+   [
+    " de",
+    0.44,
+    0.68
+   ],
+   [
+    " que?",
+    0.68,
+    0.92
+   ]
+  ]
+ },
+ "05n_t0.wav": {
+  "alvo": "A televisão atrás do balcão falhou. Uma vez. Duas.",
+  "text": " A televisão atrás do balcão falhou. Uma vez. Duas.",
+  "words": [
+   [
+    " A",
+    0.0,
+    0.18
+   ],
+   [
+    " televisão",
+    0.18,
+    0.82
+   ],
+   [
+    " atrás",
+    0.82,
+    1.1
+   ],
+   [
+    " do",
+    1.1,
+    1.32
+   ],
+   [
+    " balcão",
+    1.32,
+    1.7
+   ],
+   [
+    " falhou.",
+    1.7,
+    2.28
+   ],
+   [
+    " Uma",
+    3.78,
+    4.2
+   ],
+   [
+    " vez.",
+    4.2,
+    4.52
+   ],
+   [
+    " Duas.",
+    5.3,
+    5.76
+   ]
+  ]
+ },
+ "05n_t1.wav": {
+  "alvo": "A televisão atrás do balcão falhou. Uma vez. Duas.",
+  "text": " A televisão atrás do balcão falhou. Uma vez. Duas.",
+  "words": [
+   [
+    " A",
+    0.0,
+    0.2
+   ],
+   [
+    " televisão",
+    0.2,
+    1.0
+   ],
+   [
+    " atrás",
+    1.0,
+    1.4
+   ],
+   [
+    " do",
+    1.4,
+    1.7
+   ],
+   [
+    " balcão",
+    1.7,
+    2.18
+   ],
+   [
+    " falhou.",
+    2.18,
+    2.68
+   ],
+   [
+    " Uma",
+    3.68,
+    4.42
+   ],
+   [
+    " vez.",
+    4.42,
+    4.74
+   ],
+   [
+    " Duas.",
+    5.68,
+    6.24
+   ]
+  ]
+ },
+ "06n_t0.wav": {
+  "alvo": "Um rosto. Uma voz que a Helena reconheceu antes de ver com nitidez.",
+  "text": " Um Rosto. Uma voz que a Helena reconheceu antes de ver com nitidez.",
+  "words": [
+   [
+    " Um",
+    0.0,
+    0.24
+   ],
+   [
+    " Rosto.",
+    0.24,
+    0.74
+   ],
+   [
+    " Uma",
+    1.18,
+    1.54
+   ],
+   [
+    " voz",
+    1.54,
+    1.84
+   ],
+   [
+    " que",
+    1.84,
+    2.06
+   ],
+   [
+    " a",
+    2.06,
+    2.12
+   ],
+   [
+    " Helena",
+    2.12,
+    2.32
+   ],
+   [
+    " reconheceu",
+    2.32,
+    3.06
+   ],
+   [
+    " antes",
+    3.06,
+    3.44
+   ],
+   [
+    " de",
+    3.44,
+    3.66
+   ],
+   [
+    " ver",
+    3.66,
+    3.9
+   ],
+   [
+    " com",
+    3.9,
+    4.06
+   ],
+   [
+    " nitidez.",
+    4.06,
+    4.54
+   ]
+  ]
+ },
+ "06n_t1.wav": {
+  "alvo": "Um rosto. Uma voz que a Helena reconheceu antes de ver com nitidez.",
+  "text": " Um Rosto. Uma voz que a Helena reconheceu antes de ver com nitidez.",
+  "words": [
+   [
+    " Um",
+    0.0,
+    0.22
+   ],
+   [
+    " Rosto.",
+    0.22,
+    0.66
+   ],
+   [
+    " Uma",
+    1.14,
+    1.4
+   ],
+   [
+    " voz",
+    1.4,
+    1.7
+   ],
+   [
+    " que",
+    1.7,
+    1.94
+   ],
+   [
+    " a",
+    1.94,
+    2.0
+   ],
+   [
+    " Helena",
+    2.0,
+    2.3
+   ],
+   [
+    " reconheceu",
+    2.3,
+    3.04
+   ],
+   [
+    " antes",
+    3.04,
+    3.46
+   ],
+   [
+    " de",
+    3.46,
+    3.7
+   ],
+   [
+    " ver",
+    3.7,
+    3.88
+   ],
+   [
+    " com",
+    3.88,
+    4.06
+   ],
+   [
+    " nitidez.",
+    4.06,
+    4.6
+   ]
+  ]
+ },
+ "07c_t0.wav": {
+  "alvo": "Se você está vendo isso… então funcionou.",
+  "text": " Se você está vendo isso, então funcionou?",
+  "words": [
+   [
+    " Se",
+    0.0,
+    0.2
+   ],
+   [
+    " você",
+    0.2,
+    0.5
+   ],
+   [
+    " está",
+    0.5,
+    0.8
+   ],
+   [
+    " vendo",
+    0.8,
+    1.2
+   ],
+   [
+    " isso,",
+    1.2,
+    1.74
+   ],
+   [
+    " então",
+    2.04,
+    2.36
+   ],
+   [
+    " funcionou?",
+    2.36,
+    3.3
+   ]
+  ]
+ },
+ "07c_t1.wav": {
+  "alvo": "Se você está vendo isso… então funcionou.",
+  "text": " Se você está vendo isso, então, funcionou.",
+  "words": [
+   [
+    " Se",
+    0.0,
+    0.18
+   ],
+   [
+    " você",
+    0.18,
+    0.44
+   ],
+   [
+    " está",
+    0.44,
+    0.68
+   ],
+   [
+    " vendo",
+    0.68,
+    0.92
+   ],
+   [
+    " isso,",
+    0.92,
+    1.32
+   ],
+   [
+    " então,",
+    1.46,
+    1.66
+   ],
+   [
+    " funcionou.",
+    1.8,
+    2.36
+   ]
+  ]
+ },
+ "08n_t0.wav": {
+  "alvo": "O Rafael ficou de pé antes de ela piscar. Ele esperava por isso há seis meses.",
+  "text": " O Rafael ficou de pé antes de ela piscar. Ele esperava por isso há seis meses.",
+  "words": [
+   [
+    " O",
+    0.0,
+    0.22
+   ],
+   [
+    " Rafael",
+    0.22,
+    0.7
+   ],
+   [
+    " ficou",
+    0.7,
+    1.14
+   ],
+   [
+    " de",
+    1.14,
+    1.4
+   ],
+   [
+    " pé",
+    1.4,
+    1.66
+   ],
+   [
+    " antes",
+    1.66,
+    2.4
+   ],
+   [
+    " de",
+    2.4,
+    2.68
+   ],
+   [
+    " ela",
+    2.68,
+    2.92
+   ],
+   [
+    " piscar.",
+    2.92,
+    3.58
+   ],
+   [
+    " Ele",
+    4.28,
+    4.62
+   ],
+   [
+    " esperava",
+    4.62,
+    5.32
+   ],
+   [
+    " por",
+    5.32,
+    5.56
+   ],
+   [
+    " isso",
+    5.56,
+    5.8
+   ],
+   [
+    " há",
+    5.8,
+    5.94
+   ],
+   [
+    " seis",
+    5.94,
+    6.28
+   ],
+   [
+    " meses.",
+    6.28,
+    6.7
+   ]
+  ]
+ },
+ "08n_t1.wav": {
+  "alvo": "O Rafael ficou de pé antes de ela piscar. Ele esperava por isso há seis meses.",
+  "text": " O Rafael ficou de pé antes de alap escar. Ele esperava por isso há seis meses.",
+  "words": [
+   [
+    " O",
+    0.0,
+    0.18
+   ],
+   [
+    " Rafael",
+    0.18,
+    0.6
+   ],
+   [
+    " ficou",
+    0.6,
+    1.04
+   ],
+   [
+    " de",
+    1.04,
+    1.3
+   ],
+   [
+    " pé",
+    1.3,
+    1.54
+   ],
+   [
+    " antes",
+    1.54,
+    1.92
+   ],
+   [
+    " de",
+    1.92,
+    2.22
+   ],
+   [
+    " alap",
+    2.22,
+    2.48
+   ],
+   [
+    " escar.",
+    2.48,
+    2.86
+   ],
+   [
+    " Ele",
+    3.58,
+    3.72
+   ],
+   [
+    " esperava",
+    3.72,
+    4.28
+   ],
+   [
+    " por",
+    4.28,
+    4.5
+   ],
+   [
+    " isso",
+    4.5,
+    4.76
+   ],
+   [
+    " há",
+    4.76,
+    4.96
+   ],
+   [
+    " seis",
+    4.96,
+    5.22
+   ],
+   [
+    " meses.",
+    5.22,
+    5.52
+   ]
+  ]
+ },
+ "09c_t0.wav": {
+  "alvo": "Eu não tenho muito tempo. Preciso que você vá. Você sabe onde.",
+  "text": " Eu não tenho muito tempo, preciso que você vá. Você sabe onde?",
+  "words": [
+   [
+    " Eu",
+    0.0,
+    0.2
+   ],
+   [
+    " não",
+    0.2,
+    0.32
+   ],
+   [
+    " tenho",
+    0.32,
+    0.6
+   ],
+   [
+    " muito",
+    0.6,
+    0.84
+   ],
+   [
+    " tempo,",
+    0.84,
+    1.28
+   ],
+   [
+    " preciso",
+    1.52,
+    1.9
+   ],
+   [
+    " que",
+    1.9,
+    2.14
+   ],
+   [
+    " você",
+    2.14,
+    2.4
+   ],
+   [
+    " vá.",
+    2.4,
+    2.68
+   ],
+   [
+    " Você",
+    3.14,
+    3.48
+   ],
+   [
+    " sabe",
+    3.48,
+    3.82
+   ],
+   [
+    " onde?",
+    3.82,
+    4.16
+   ]
+  ]
+ },
+ "09c_t1.wav": {
+  "alvo": "Eu não tenho muito tempo. Preciso que você vá. Você sabe onde.",
+  "text": " Eu não tenho muito tempo. Preciso que você vá. Você sabe onde.",
+  "words": [
+   [
+    " Eu",
+    0.0,
+    0.18
+   ],
+   [
+    " não",
+    0.18,
+    0.3
+   ],
+   [
+    " tenho",
+    0.3,
+    0.52
+   ],
+   [
+    " muito",
+    0.52,
+    0.72
+   ],
+   [
+    " tempo.",
+    0.72,
+    1.14
+   ],
+   [
+    " Preciso",
+    1.4,
+    1.84
+   ],
+   [
+    " que",
+    1.84,
+    1.94
+   ],
+   [
+    " você",
+    1.94,
+    2.16
+   ],
+   [
+    " vá.",
+    2.16,
+    2.4
+   ],
+   [
+    " Você",
+    2.66,
+    2.74
+   ],
+   [
+    " sabe",
+    2.74,
+    3.02
+   ],
+   [
+    " onde.",
+    3.02,
+    3.36
+   ]
+  ]
+ },
+ "10n_t0.wav": {
+  "alvo": "Menos de quinze segundos de vídeo. No décimo quarto, uma palavra.",
+  "text": " menos de 15 segundos de vídeo. No décimo quarto, uma palavra.",
+  "words": [
+   [
+    " menos",
+    0.0,
+    0.36
+   ],
+   [
+    " de",
+    0.36,
+    0.58
+   ],
+   [
+    " 15",
+    0.58,
+    0.82
+   ],
+   [
+    " segundos",
+    0.82,
+    1.26
+   ],
+   [
+    " de",
+    1.26,
+    1.52
+   ],
+   [
+    " vídeo.",
+    1.52,
+    1.86
+   ],
+   [
+    " No",
+    2.6,
+    2.9
+   ],
+   [
+    " décimo",
+    2.9,
+    3.28
+   ],
+   [
+    " quarto,",
+    3.28,
+    3.66
+   ],
+   [
+    " uma",
+    3.94,
+    4.08
+   ],
+   [
+    " palavra.",
+    4.08,
+    4.46
+   ]
+  ]
+ },
+ "10n_t1.wav": {
+  "alvo": "Menos de quinze segundos de vídeo. No décimo quarto, uma palavra.",
+  "text": " menos de 15 segundos de vídeo. No décimo quarto, uma palavra.",
+  "words": [
+   [
+    " menos",
+    0.0,
+    0.38
+   ],
+   [
+    " de",
+    0.38,
+    0.62
+   ],
+   [
+    " 15",
+    0.62,
+    0.94
+   ],
+   [
+    " segundos",
+    0.94,
+    1.5
+   ],
+   [
+    " de",
+    1.5,
+    1.76
+   ],
+   [
+    " vídeo.",
+    1.76,
+    2.1
+   ],
+   [
+    " No",
+    2.88,
+    3.08
+   ],
+   [
+    " décimo",
+    3.08,
+    3.44
+   ],
+   [
+    " quarto,",
+    3.44,
+    3.8
+   ],
+   [
+    " uma",
+    4.18,
+    4.4
+   ],
+   [
+    " palavra.",
+    4.4,
+    4.8
+   ]
+  ]
+ },
+ "11c_t0.wav": {
+  "alvo": "Figueira.",
+  "text": " Figueira.",
+  "words": [
+   [
+    " Figueira.",
+    0.0,
+    0.54
+   ]
+  ]
+ },
+ "11c_t1.wav": {
+  "alvo": "Figueira.",
+  "text": " Figueira!",
+  "words": [
+   [
+    " Figueira!",
+    0.0,
+    0.64
+   ]
+  ]
+ },
+ "11c_t2.wav": {
+  "alvo": "Figueira.",
+  "text": " E queira.",
+  "words": [
+   [
+    " E",
+    0.0,
+    0.14
+   ],
+   [
+    " queira.",
+    0.14,
+    0.52
+   ]
+  ]
+ },
+ "11c_t3.wav": {
+  "alvo": "Figueira.",
+  "text": " Peguei-a.",
+  "words": [
+   [
+    " Peguei",
+    0.0,
+    0.46
+   ],
+   [
+    "-a.",
+    0.46,
+    0.54
+   ]
+  ]
+ },
+ "12n_t0.wav": {
+  "alvo": "E cortou. O barista nem tinha percebido.",
+  "text": " e cortou. O barista nem tinha percebido.",
+  "words": [
+   [
+    " e",
+    0.0,
+    0.24
+   ],
+   [
+    " cortou.",
+    0.24,
+    0.72
+   ],
+   [
+    " O",
+    1.72,
+    1.94
+   ],
+   [
+    " barista",
+    1.94,
+    2.48
+   ],
+   [
+    " nem",
+    2.48,
+    2.72
+   ],
+   [
+    " tinha",
+    2.72,
+    3.04
+   ],
+   [
+    " percebido.",
+    3.04,
+    3.82
+   ]
+  ]
+ },
+ "12n_t1.wav": {
+  "alvo": "E cortou. O barista nem tinha percebido.",
+  "text": " e cortou. O barista nem tinha percebido.",
+  "words": [
+   [
+    " e",
+    0.0,
+    0.2
+   ],
+   [
+    " cortou.",
+    0.2,
+    0.74
+   ],
+   [
+    " O",
+    1.18,
+    1.36
+   ],
+   [
+    " barista",
+    1.36,
+    1.84
+   ],
+   [
+    " nem",
+    1.84,
+    2.1
+   ],
+   [
+    " tinha",
+    2.1,
+    2.38
+   ],
+   [
+    " percebido.",
+    2.38,
+    3.12
+   ]
+  ]
+ },
+ "13n_t0.wav": {
+  "alvo": "Bem-vindo a Pionópolis.",
+  "text": " Bem-vindo a Pionópolis.",
+  "words": [
+   [
+    " Bem",
+    0.0,
+    0.26
+   ],
+   [
+    "-vindo",
+    0.26,
+    0.68
+   ],
+   [
+    " a",
+    0.68,
+    0.8
+   ],
+   [
+    " Pionópolis.",
+    0.8,
+    1.6
+   ]
+  ]
+ },
+ "13n_t1.wav": {
+  "alvo": "Bem-vindo a Pionópolis.",
+  "text": " Bem-vindo a Pionópolis!",
+  "words": [
+   [
+    " Bem",
+    0.0,
+    0.3
+   ],
+   [
+    "-vindo",
+    0.3,
+    0.78
+   ],
+   [
+    " a",
+    0.78,
+    0.92
+   ],
+   [
+    " Pionópolis!",
+    0.92,
+    1.76
+   ]
+  ]
+ },
+ "14h_t0.wav": {
+  "alvo": "Rafael!",
+  "text": " Rafael.",
+  "words": [
+   [
+    " Rafael.",
+    0.0,
+    0.56
+   ]
+  ]
+ },
+ "14h_t1.wav": {
+  "alvo": "Rafael!",
+  "text": " Há faká!",
+  "words": [
+   [
+    " Há",
+    0.0,
+    0.38
+   ],
+   [
+    " faká!",
+    0.38,
+    0.64
+   ]
+  ]
+ },
+ "14h_t2.wav": {
+  "alvo": "Rafael!",
+  "text": " Rafael.",
+  "words": [
+   [
+    " Rafael.",
+    0.0,
+    0.5
+   ]
+  ]
+ },
+ "14h_t3.wav": {
+  "alvo": "Rafael!",
+  "text": " hafael",
+  "words": [
+   [
+    " hafael",
+    0.0,
+    0.78
+   ]
+  ]
+ },
+ "15n_t0.wav": {
+  "alvo": "Ele não parou. Aquilo não era mensagem. Era chamado.",
+  "text": " Ele não parou. Aquilo não era mensagem. Era chamado.",
+  "words": [
+   [
+    " Ele",
+    0.0,
+    0.28
+   ],
+   [
+    " não",
+    0.28,
+    0.48
+   ],
+   [
+    " parou.",
+    0.48,
+    0.96
+   ],
+   [
+    " Aquilo",
+    1.74,
+    2.24
+   ],
+   [
+    " não",
+    2.24,
+    2.5
+   ],
+   [
+    " era",
+    2.5,
+    2.74
+   ],
+   [
+    " mensagem.",
+    2.74,
+    3.34
+   ],
+   [
+    " Era",
+    3.92,
+    4.14
+   ],
+   [
+    " chamado.",
+    4.14,
+    4.44
+   ]
+  ]
+ },
+ "15n_t1.wav": {
+  "alvo": "Ele não parou. Aquilo não era mensagem. Era chamado.",
+  "text": " Ele não parou. Aquilo não era mensagem, era chamado.",
+  "words": [
+   [
+    " Ele",
+    0.0,
+    0.3
+   ],
+   [
+    " não",
+    0.3,
+    0.52
+   ],
+   [
+    " parou.",
+    0.52,
+    0.96
+   ],
+   [
+    " Aquilo",
+    1.46,
+    1.98
+   ],
+   [
+    " não",
+    1.98,
+    2.16
+   ],
+   [
+    " era",
+    2.16,
+    2.46
+   ],
+   [
+    " mensagem,",
+    2.46,
+    3.02
+   ],
+   [
+    " era",
+    3.44,
+    3.7
+   ],
+   [
+    " chamado.",
+    3.7,
+    4.0
+   ]
+  ]
+ },
+ "16n_t0.wav": {
+  "alvo": "Pela janela, a van escura passa devagar. Como se já soubesse para onde todos iriam.",
+  "text": " Pela janela, a van escura passa devagar, como se já soubesse para onde todos iriam.",
+  "words": [
+   [
+    " Pela",
+    0.0,
+    0.28
+   ],
+   [
+    " janela,",
+    0.28,
+    0.82
+   ],
+   [
+    " a",
+    1.22,
+    1.44
+   ],
+   [
+    " van",
+    1.44,
+    1.7
+   ],
+   [
+    " escura",
+    1.7,
+    2.22
+   ],
+   [
+    " passa",
+    2.22,
+    2.6
+   ],
+   [
+    " devagar,",
+    2.6,
+    3.14
+   ],
+   [
+    " como",
+    3.62,
+    3.94
+   ],
+   [
+    " se",
+    3.94,
+    4.12
+   ],
+   [
+    " já",
+    4.12,
+    4.28
+   ],
+   [
+    " soubesse",
+    4.28,
+    4.82
+   ],
+   [
+    " para",
+    4.82,
+    4.98
+   ],
+   [
+    " onde",
+    4.98,
+    5.22
+   ],
+   [
+    " todos",
+    5.22,
+    5.66
+   ],
+   [
+    " iriam.",
+    5.66,
+    6.18
+   ]
+  ]
+ },
+ "16n_t1.wav": {
+  "alvo": "Pela janela, a van escura passa devagar. Como se já soubesse para onde todos iriam.",
+  "text": " Pela janela, a vã escura passa devagar. Como se já soubesse para onde todos iriam.",
+  "words": [
+   [
+    " Pela",
+    0.0,
+    0.3
+   ],
+   [
+    " janela,",
+    0.3,
+    0.84
+   ],
+   [
+    " a",
+    1.28,
+    1.4
+   ],
+   [
+    " vã",
+    1.4,
+    1.56
+   ],
+   [
+    " escura",
+    1.56,
+    2.06
+   ],
+   [
+    " passa",
+    2.06,
+    2.46
+   ],
+   [
+    " devagar.",
+    2.46,
+    3.02
+   ],
+   [
+    " Como",
+    4.06,
+    4.64
+   ],
+   [
+    " se",
+    4.64,
+    4.84
+   ],
+   [
+    " já",
+    4.84,
+    5.02
+   ],
+   [
+    " soubesse",
+    5.02,
+    5.58
+   ],
+   [
+    " para",
+    5.58,
+    5.76
+   ],
+   [
+    " onde",
+    5.76,
+    6.02
+   ],
+   [
+    " todos",
+    6.02,
+    6.34
+   ],
+   [
+    " iriam.",
+    6.34,
+    6.82
+   ]
+  ]
+ }
+}
