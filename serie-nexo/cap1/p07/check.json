@@ -1,0 +1,1913 @@
+{
+ "00n_t0.wav": {
+  "alvo": "A Figueira é um bar. Um bar ruim.",
+  "text": " A figueira é um bar. Um bar ruim.",
+  "words": [
+   [
+    " A",
+    0.0,
+    0.22
+   ],
+   [
+    " figueira",
+    0.22,
+    0.92
+   ],
+   [
+    " é",
+    0.92,
+    1.34
+   ],
+   [
+    " um",
+    1.34,
+    1.46
+   ],
+   [
+    " bar.",
+    1.46,
+    1.74
+   ],
+   [
+    " Um",
+    3.33,
+    3.68
+   ],
+   [
+    " bar",
+    3.68,
+    3.96
+   ],
+   [
+    " ruim.",
+    3.96,
+    4.22
+   ]
+  ]
+ },
+ "00n_t1.wav": {
+  "alvo": "A Figueira é um bar. Um bar ruim.",
+  "text": " A figueira é um bar. Um bar ruim.",
+  "words": [
+   [
+    " A",
+    0.0,
+    0.22
+   ],
+   [
+    " figueira",
+    0.22,
+    0.78
+   ],
+   [
+    " é",
+    0.78,
+    1.02
+   ],
+   [
+    " um",
+    1.02,
+    1.16
+   ],
+   [
+    " bar.",
+    1.16,
+    1.42
+   ],
+   [
+    " Um",
+    2.18,
+    2.72
+   ],
+   [
+    " bar",
+    2.72,
+    3.0
+   ],
+   [
+    " ruim.",
+    3.0,
+    3.32
+   ]
+  ]
+ },
+ "01n_t0.wav": {
+  "alvo": "Volta seis meses. Antes do silêncio. Antes do chip. Antes de o Cláudio desaparecer.",
+  "text": " Volta seis meses, antes do silêncio, antes do chip, antes de o cláudio desaparecer.",
+  "words": [
+   [
+    " Volta",
+    0.0,
+    0.56
+   ],
+   [
+    " seis",
+    0.56,
+    0.84
+   ],
+   [
+    " meses,",
+    0.84,
+    1.32
+   ],
+   [
+    " antes",
+    1.94,
+    2.5
+   ],
+   [
+    " do",
+    2.5,
+    2.74
+   ],
+   [
+    " silêncio,",
+    2.74,
+    3.32
+   ],
+   [
+    " antes",
+    3.92,
+    4.44
+   ],
+   [
+    " do",
+    4.44,
+    4.68
+   ],
+   [
+    " chip,",
+    4.68,
+    4.96
+   ],
+   [
+    " antes",
+    6.12,
+    6.68
+   ],
+   [
+    " de",
+    6.68,
+    6.9
+   ],
+   [
+    " o",
+    6.9,
+    7.02
+   ],
+   [
+    " cláudio",
+    7.02,
+    7.48
+   ],
+   [
+    " desaparecer.",
+    7.48,
+    8.22
+   ]
+  ]
+ },
+ "01n_t1.wav": {
+  "alvo": "Volta seis meses. Antes do silêncio. Antes do chip. Antes de o Cláudio desaparecer.",
+  "text": " Volta seis meses, antes do silêncio, antes do chip, antes de o Claudio desaparecer.",
+  "words": [
+   [
+    " Volta",
+    0.0,
+    0.48
+   ],
+   [
+    " seis",
+    0.48,
+    0.78
+   ],
+   [
+    " meses,",
+    0.78,
+    1.26
+   ],
+   [
+    " antes",
+    1.64,
+    2.0
+   ],
+   [
+    " do",
+    2.0,
+    2.28
+   ],
+   [
+    " silêncio,",
+    2.28,
+    2.8
+   ],
+   [
+    " antes",
+    3.14,
+    3.6
+   ],
+   [
+    " do",
+    3.6,
+    3.82
+   ],
+   [
+    " chip,",
+    3.82,
+    4.08
+   ],
+   [
+    " antes",
+    4.66,
+    5.0
+   ],
+   [
+    " de",
+    5.0,
+    5.2
+   ],
+   [
+    " o",
+    5.2,
+    5.3
+   ],
+   [
+    " Claudio",
+    5.3,
+    5.8
+   ],
+   [
+    " desaparecer.",
+    5.8,
+    6.58
+   ]
+  ]
+ },
+ "02n_t0.wav": {
+  "alvo": "Cerveja derramada, óleo velho, madeira úmida. Ninguém ia lá pela decoração.",
+  "text": " Cerveja derramada, óleo velho, madeira úmida. Ninguém ia lá pela decoração.",
+  "words": [
+   [
+    " Cerveja",
+    0.0,
+    0.72
+   ],
+   [
+    " derramada,",
+    0.72,
+    1.38
+   ],
+   [
+    " óleo",
+    1.72,
+    2.08
+   ],
+   [
+    " velho,",
+    2.08,
+    2.5
+   ],
+   [
+    " madeira",
+    2.8,
+    3.28
+   ],
+   [
+    " úmida.",
+    3.28,
+    3.76
+   ],
+   [
+    " Ninguém",
+    4.8,
+    5.46
+   ],
+   [
+    " ia",
+    5.46,
+    5.72
+   ],
+   [
+    " lá",
+    5.72,
+    5.94
+   ],
+   [
+    " pela",
+    5.94,
+    6.14
+   ],
+   [
+    " decoração.",
+    6.14,
+    6.86
+   ]
+  ]
+ },
+ "02n_t1.wav": {
+  "alvo": "Cerveja derramada, óleo velho, madeira úmida. Ninguém ia lá pela decoração.",
+  "text": " Cerveja derramada, óleo velho, madeira úmida. Ninguém ia lá pela decoração.",
+  "words": [
+   [
+    " Cerveja",
+    0.0,
+    0.8
+   ],
+   [
+    " derramada,",
+    0.8,
+    1.46
+   ],
+   [
+    " óleo",
+    1.74,
+    2.06
+   ],
+   [
+    " velho,",
+    2.06,
+    2.54
+   ],
+   [
+    " madeira",
+    2.7,
+    3.18
+   ],
+   [
+    " úmida.",
+    3.18,
+    3.66
+   ],
+   [
+    " Ninguém",
+    4.5,
+    5.0
+   ],
+   [
+    " ia",
+    5.0,
+    5.26
+   ],
+   [
+    " lá",
+    5.26,
+    5.48
+   ],
+   [
+    " pela",
+    5.48,
+    5.64
+   ],
+   [
+    " decoração.",
+    5.64,
+    6.32
+   ]
+  ]
+ },
+ "03r_t0.wav": {
+  "alvo": "Você nunca relaxa?",
+  "text": " Você nunca relaxa?",
+  "words": [
+   [
+    " Você",
+    0.0,
+    0.28
+   ],
+   [
+    " nunca",
+    0.28,
+    0.48
+   ],
+   [
+    " relaxa?",
+    0.48,
+    1.14
+   ]
+  ]
+ },
+ "03r_t1.wav": {
+  "alvo": "Você nunca relaxa?",
+  "text": " Você nunca relaxa?",
+  "words": [
+   [
+    " Você",
+    0.0,
+    0.34
+   ],
+   [
+    " nunca",
+    0.34,
+    0.62
+   ],
+   [
+    " relaxa?",
+    0.62,
+    1.34
+   ]
+  ]
+ },
+ "03r_t2.wav": {
+  "alvo": "Você nunca relaxa?",
+  "text": " Você nunca relaxa?",
+  "words": [
+   [
+    " Você",
+    0.0,
+    0.28
+   ],
+   [
+    " nunca",
+    0.28,
+    0.48
+   ],
+   [
+    " relaxa?",
+    0.48,
+    1.14
+   ]
+  ]
+ },
+ "03r_t3.wav": {
+  "alvo": "Você nunca relaxa?",
+  "text": " Você nunca relaxa?",
+  "words": [
+   [
+    " Você",
+    0.0,
+    0.28
+   ],
+   [
+    " nunca",
+    0.28,
+    0.48
+   ],
+   [
+    " relaxa?",
+    0.48,
+    1.14
+   ]
+  ]
+ },
+ "04c_t0.wav": {
+  "alvo": "Eu relaxo.",
+  "text": " Eu relaxo.",
+  "words": [
+   [
+    " Eu",
+    0.0,
+    0.22
+   ],
+   [
+    " relaxo.",
+    0.22,
+    0.9
+   ]
+  ]
+ },
+ "04c_t1.wav": {
+  "alvo": "Eu relaxo.",
+  "text": " Eu relaxo.",
+  "words": [
+   [
+    " Eu",
+    0.0,
+    0.32
+   ],
+   [
+    " relaxo.",
+    0.32,
+    1.02
+   ]
+  ]
+ },
+ "04c_t2.wav": {
+  "alvo": "Eu relaxo.",
+  "text": " Eu relaxo.",
+  "words": [
+   [
+    " Eu",
+    0.0,
+    0.2
+   ],
+   [
+    " relaxo.",
+    0.2,
+    0.84
+   ]
+  ]
+ },
+ "04c_t3.wav": {
+  "alvo": "Eu relaxo.",
+  "text": " Deu relax.",
+  "words": [
+   [
+    " Deu",
+    0.0,
+    0.28
+   ],
+   [
+    " relax.",
+    0.28,
+    0.62
+   ]
+  ]
+ },
+ "05r_t0.wav": {
+  "alvo": "Não parece.",
+  "text": " Não parece.",
+  "words": [
+   [
+    " Não",
+    0.0,
+    0.22
+   ],
+   [
+    " parece.",
+    0.22,
+    0.68
+   ]
+  ]
+ },
+ "05r_t1.wav": {
+  "alvo": "Não parece.",
+  "text": " Não parece.",
+  "words": [
+   [
+    " Não",
+    0.0,
+    0.24
+   ],
+   [
+    " parece.",
+    0.24,
+    0.62
+   ]
+  ]
+ },
+ "05r_t2.wav": {
+  "alvo": "Não parece.",
+  "text": " Não parece.",
+  "words": [
+   [
+    " Não",
+    0.0,
+    0.2
+   ],
+   [
+    " parece.",
+    0.2,
+    0.54
+   ]
+  ]
+ },
+ "05r_t3.wav": {
+  "alvo": "Não parece.",
+  "text": " Não parece.",
+  "words": [
+   [
+    " Não",
+    0.0,
+    0.26
+   ],
+   [
+    " parece.",
+    0.26,
+    0.64
+   ]
+  ]
+ },
+ "06c_t0.wav": {
+  "alvo": "É que eu gosto de entender onde eu tô.",
+  "text": " É que eu gosto de entender onde eu estou.",
+  "words": [
+   [
+    " É",
+    0.0,
+    0.18
+   ],
+   [
+    " que",
+    0.18,
+    0.32
+   ],
+   [
+    " eu",
+    0.32,
+    0.42
+   ],
+   [
+    " gosto",
+    0.42,
+    0.68
+   ],
+   [
+    " de",
+    0.68,
+    0.9
+   ],
+   [
+    " entender",
+    0.9,
+    1.22
+   ],
+   [
+    " onde",
+    1.22,
+    1.56
+   ],
+   [
+    " eu",
+    1.56,
+    1.72
+   ],
+   [
+    " estou.",
+    1.72,
+    1.94
+   ]
+  ]
+ },
+ "06c_t1.wav": {
+  "alvo": "É que eu gosto de entender onde eu tô.",
+  "text": " É que eu gosto de entender onde eu estou.",
+  "words": [
+   [
+    " É",
+    0.0,
+    0.16
+   ],
+   [
+    " que",
+    0.16,
+    0.3
+   ],
+   [
+    " eu",
+    0.3,
+    0.38
+   ],
+   [
+    " gosto",
+    0.38,
+    0.66
+   ],
+   [
+    " de",
+    0.66,
+    0.9
+   ],
+   [
+    " entender",
+    0.9,
+    1.34
+   ],
+   [
+    " onde",
+    1.34,
+    1.64
+   ],
+   [
+    " eu",
+    1.64,
+    1.8
+   ],
+   [
+    " estou.",
+    1.8,
+    2.0
+   ]
+  ]
+ },
+ "07n_t0.wav": {
+  "alvo": "O Cláudio nunca entrava num lugar. Ele avaliava o lugar. As saídas. Quem prestava atenção em quê.",
+  "text": " O Claudio nunca entrava num lugar. Ele avaliava o lugar. À saídas. Quem prestava atenção em que?",
+  "words": [
+   [
+    " O",
+    0.0,
+    0.16
+   ],
+   [
+    " Claudio",
+    0.16,
+    0.64
+   ],
+   [
+    " nunca",
+    0.64,
+    0.84
+   ],
+   [
+    " entrava",
+    0.84,
+    1.36
+   ],
+   [
+    " num",
+    1.36,
+    1.48
+   ],
+   [
+    " lugar.",
+    1.48,
+    1.8
+   ],
+   [
+    " Ele",
+    2.28,
+    2.46
+   ],
+   [
+    " avaliava",
+    2.46,
+    3.28
+   ],
+   [
+    " o",
+    3.28,
+    3.42
+   ],
+   [
+    " lugar.",
+    3.42,
+    3.7
+   ],
+   [
+    " À",
+    4.26,
+    4.36
+   ],
+   [
+    " saídas.",
+    4.36,
+    4.96
+   ],
+   [
+    " Quem",
+    5.68,
+    6.0
+   ],
+   [
+    " prestava",
+    6.0,
+    6.5
+   ],
+   [
+    " atenção",
+    6.5,
+    6.86
+   ],
+   [
+    " em",
+    6.86,
+    7.12
+   ],
+   [
+    " que?",
+    7.12,
+    7.3
+   ]
+  ]
+ },
+ "07n_t1.wav": {
+  "alvo": "O Cláudio nunca entrava num lugar. Ele avaliava o lugar. As saídas. Quem prestava atenção em quê.",
+  "text": " O Claudio nunca entrava num lugar. Ele avaliava o lugar. À saídas. Quem prestava atenção em que?",
+  "words": [
+   [
+    " O",
+    0.0,
+    0.18
+   ],
+   [
+    " Claudio",
+    0.18,
+    0.72
+   ],
+   [
+    " nunca",
+    0.72,
+    1.0
+   ],
+   [
+    " entrava",
+    1.0,
+    1.72
+   ],
+   [
+    " num",
+    1.72,
+    1.92
+   ],
+   [
+    " lugar.",
+    1.92,
+    2.3
+   ],
+   [
+    " Ele",
+    3.32,
+    3.58
+   ],
+   [
+    " avaliava",
+    3.58,
+    4.24
+   ],
+   [
+    " o",
+    4.24,
+    4.38
+   ],
+   [
+    " lugar.",
+    4.38,
+    4.68
+   ],
+   [
+    " À",
+    5.7,
+    5.8
+   ],
+   [
+    " saídas.",
+    5.8,
+    6.42
+   ],
+   [
+    " Quem",
+    8.0,
+    8.34
+   ],
+   [
+    " prestava",
+    8.34,
+    8.92
+   ],
+   [
+    " atenção",
+    8.92,
+    9.34
+   ],
+   [
+    " em",
+    9.34,
+    9.58
+   ],
+   [
+    " que?",
+    9.58,
+    9.76
+   ]
+  ]
+ },
+ "08c_t0.wav": {
+  "alvo": "Todo mundo vivendo como se nada tivesse acontecido.",
+  "text": " Todo mundo vivendo como se nada tivesse acontecido?",
+  "words": [
+   [
+    " Todo",
+    0.0,
+    0.22
+   ],
+   [
+    " mundo",
+    0.22,
+    0.56
+   ],
+   [
+    " vivendo",
+    0.56,
+    1.2
+   ],
+   [
+    " como",
+    1.2,
+    1.46
+   ],
+   [
+    " se",
+    1.46,
+    1.66
+   ],
+   [
+    " nada",
+    1.66,
+    1.98
+   ],
+   [
+    " tivesse",
+    1.98,
+    2.46
+   ],
+   [
+    " acontecido?",
+    2.46,
+    3.26
+   ]
+  ]
+ },
+ "08c_t1.wav": {
+  "alvo": "Todo mundo vivendo como se nada tivesse acontecido.",
+  "text": " Todo mundo vivendo como se nada tivesse acontecido.",
+  "words": [
+   [
+    " Todo",
+    0.0,
+    0.22
+   ],
+   [
+    " mundo",
+    0.22,
+    0.6
+   ],
+   [
+    " vivendo",
+    0.6,
+    1.16
+   ],
+   [
+    " como",
+    1.16,
+    1.44
+   ],
+   [
+    " se",
+    1.44,
+    1.66
+   ],
+   [
+    " nada",
+    1.66,
+    1.94
+   ],
+   [
+    " tivesse",
+    1.94,
+    2.4
+   ],
+   [
+    " acontecido.",
+    2.4,
+    3.3
+   ]
+  ]
+ },
+ "09r_t0.wav": {
+  "alvo": "Porque é terça-feira.",
+  "text": " Porque é dessa feira.",
+  "words": [
+   [
+    " Porque",
+    0.0,
+    0.34
+   ],
+   [
+    " é",
+    0.34,
+    0.5
+   ],
+   [
+    " dessa",
+    0.5,
+    0.76
+   ],
+   [
+    " feira.",
+    0.76,
+    1.26
+   ]
+  ]
+ },
+ "09r_t1.wav": {
+  "alvo": "Porque é terça-feira.",
+  "text": " Porque é terça-feira.",
+  "words": [
+   [
+    " Porque",
+    0.0,
+    0.6
+   ],
+   [
+    " é",
+    0.6,
+    0.8
+   ],
+   [
+    " terça",
+    0.8,
+    1.12
+   ],
+   [
+    "-feira.",
+    1.12,
+    1.56
+   ]
+  ]
+ },
+ "09r_t2.wav": {
+  "alvo": "Porque é terça-feira.",
+  "text": " Porque é terça-feira.",
+  "words": [
+   [
+    " Porque",
+    0.0,
+    0.62
+   ],
+   [
+    " é",
+    0.62,
+    0.84
+   ],
+   [
+    " terça",
+    0.84,
+    1.16
+   ],
+   [
+    "-feira.",
+    1.16,
+    1.66
+   ]
+  ]
+ },
+ "09r_t3.wav": {
+  "alvo": "Porque é terça-feira.",
+  "text": " Porque é terça-feira.",
+  "words": [
+   [
+    " Porque",
+    0.0,
+    0.28
+   ],
+   [
+    " é",
+    0.28,
+    0.42
+   ],
+   [
+    " terça",
+    0.42,
+    0.72
+   ],
+   [
+    "-feira.",
+    0.72,
+    1.18
+   ]
+  ]
+ },
+ "10c_t0.wav": {
+  "alvo": "É. E é isso que me incomoda.",
+  "text": " Ei, é isso que me incomoda.",
+  "words": [
+   [
+    " Ei,",
+    0.0,
+    0.4
+   ],
+   [
+    " é",
+    0.62,
+    0.72
+   ],
+   [
+    " isso",
+    0.72,
+    0.98
+   ],
+   [
+    " que",
+    0.98,
+    1.18
+   ],
+   [
+    " me",
+    1.18,
+    1.32
+   ],
+   [
+    " incomoda.",
+    1.32,
+    1.9
+   ]
+  ]
+ },
+ "10c_t1.wav": {
+  "alvo": "É. E é isso que me incomoda.",
+  "text": " É, e é isso que me incomoda.",
+  "words": [
+   [
+    " É,",
+    0.0,
+    0.24
+   ],
+   [
+    " e",
+    0.5,
+    0.66
+   ],
+   [
+    " é",
+    0.66,
+    0.84
+   ],
+   [
+    " isso",
+    0.84,
+    1.12
+   ],
+   [
+    " que",
+    1.12,
+    1.32
+   ],
+   [
+    " me",
+    1.32,
+    1.44
+   ],
+   [
+    " incomoda.",
+    1.44,
+    1.96
+   ]
+  ]
+ },
+ "11c_t0.wav": {
+  "alvo": "O sistema não falha desse jeito. Não de forma tão limpa.",
+  "text": " O sistema não falha desse jeito, não de forma tão limpa.",
+  "words": [
+   [
+    " O",
+    0.0,
+    0.18
+   ],
+   [
+    " sistema",
+    0.18,
+    0.58
+   ],
+   [
+    " não",
+    0.58,
+    0.88
+   ],
+   [
+    " falha",
+    0.88,
+    1.44
+   ],
+   [
+    " desse",
+    1.44,
+    1.72
+   ],
+   [
+    " jeito,",
+    1.72,
+    2.26
+   ],
+   [
+    " não",
+    2.6,
+    2.9
+   ],
+   [
+    " de",
+    2.9,
+    3.06
+   ],
+   [
+    " forma",
+    3.06,
+    3.36
+   ],
+   [
+    " tão",
+    3.36,
+    3.62
+   ],
+   [
+    " limpa.",
+    3.62,
+    4.08
+   ]
+  ]
+ },
+ "11c_t1.wav": {
+  "alvo": "O sistema não falha desse jeito. Não de forma tão limpa.",
+  "text": " O sistema não falha desse jeito. Não de forma tão limpa.",
+  "words": [
+   [
+    " O",
+    0.0,
+    0.18
+   ],
+   [
+    " sistema",
+    0.18,
+    0.52
+   ],
+   [
+    " não",
+    0.52,
+    0.74
+   ],
+   [
+    " falha",
+    0.74,
+    1.18
+   ],
+   [
+    " desse",
+    1.18,
+    1.4
+   ],
+   [
+    " jeito.",
+    1.4,
+    1.82
+   ],
+   [
+    " Não",
+    2.2,
+    2.4
+   ],
+   [
+    " de",
+    2.4,
+    2.56
+   ],
+   [
+    " forma",
+    2.56,
+    2.96
+   ],
+   [
+    " tão",
+    2.96,
+    3.28
+   ],
+   [
+    " limpa.",
+    3.28,
+    3.76
+   ]
+  ]
+ },
+ "12c_t0.wav": {
+  "alvo": "Eu acho que alguém ganhou quando todo mundo perdeu. E que quem ganhou não quer que ninguém faça essa pergunta.",
+  "text": " Eu acho que alguém ganhou quando todo mundo perdeu. E que quem ganhou não quer que ninguém faça essa pergunta.",
+  "words": [
+   [
+    " Eu",
+    0.0,
+    0.2
+   ],
+   [
+    " acho",
+    0.2,
+    0.48
+   ],
+   [
+    " que",
+    0.48,
+    0.68
+   ],
+   [
+    " alguém",
+    0.68,
+    0.96
+   ],
+   [
+    " ganhou",
+    0.96,
+    1.4
+   ],
+   [
+    " quando",
+    1.4,
+    1.68
+   ],
+   [
+    " todo",
+    1.68,
+    2.0
+   ],
+   [
+    " mundo",
+    2.0,
+    2.32
+   ],
+   [
+    " perdeu.",
+    2.32,
+    3.12
+   ],
+   [
+    " E",
+    3.24,
+    3.48
+   ],
+   [
+    " que",
+    3.48,
+    3.6
+   ],
+   [
+    " quem",
+    3.6,
+    3.82
+   ],
+   [
+    " ganhou",
+    3.82,
+    4.26
+   ],
+   [
+    " não",
+    4.26,
+    4.48
+   ],
+   [
+    " quer",
+    4.48,
+    4.76
+   ],
+   [
+    " que",
+    4.76,
+    4.94
+   ],
+   [
+    " ninguém",
+    4.94,
+    5.22
+   ],
+   [
+    " faça",
+    5.22,
+    5.78
+   ],
+   [
+    " essa",
+    5.78,
+    5.98
+   ],
+   [
+    " pergunta.",
+    5.98,
+    6.36
+   ]
+  ]
+ },
+ "12c_t1.wav": {
+  "alvo": "Eu acho que alguém ganhou quando todo mundo perdeu. E que quem ganhou não quer que ninguém faça essa pergunta.",
+  "text": " Eu acho que alguém ganhou quando todo mundo perdeu. E que quem ganhou não quer que ninguém faça essa pergunta.",
+  "words": [
+   [
+    " Eu",
+    0.0,
+    0.22
+   ],
+   [
+    " acho",
+    0.22,
+    0.42
+   ],
+   [
+    " que",
+    0.42,
+    0.56
+   ],
+   [
+    " alguém",
+    0.56,
+    0.8
+   ],
+   [
+    " ganhou",
+    0.8,
+    1.18
+   ],
+   [
+    " quando",
+    1.18,
+    1.36
+   ],
+   [
+    " todo",
+    1.36,
+    1.64
+   ],
+   [
+    " mundo",
+    1.64,
+    1.8
+   ],
+   [
+    " perdeu.",
+    1.8,
+    2.38
+   ],
+   [
+    " E",
+    2.52,
+    2.84
+   ],
+   [
+    " que",
+    2.84,
+    2.96
+   ],
+   [
+    " quem",
+    2.96,
+    3.12
+   ],
+   [
+    " ganhou",
+    3.12,
+    3.46
+   ],
+   [
+    " não",
+    3.46,
+    3.56
+   ],
+   [
+    " quer",
+    3.56,
+    3.76
+   ],
+   [
+    " que",
+    3.76,
+    3.92
+   ],
+   [
+    " ninguém",
+    3.92,
+    4.14
+   ],
+   [
+    " faça",
+    4.14,
+    4.54
+   ],
+   [
+    " essa",
+    4.54,
+    4.66
+   ],
+   [
+    " pergunta.",
+    4.66,
+    5.06
+   ]
+  ]
+ },
+ "13r_t0.wav": {
+  "alvo": "Então a gente faz.",
+  "text": " Então, a gente faz.",
+  "words": [
+   [
+    " Então,",
+    0.0,
+    0.36
+   ],
+   [
+    " a",
+    0.46,
+    0.5
+   ],
+   [
+    " gente",
+    0.5,
+    0.64
+   ],
+   [
+    " faz.",
+    0.64,
+    1.02
+   ]
+  ]
+ },
+ "13r_t1.wav": {
+  "alvo": "Então a gente faz.",
+  "text": " Então, a gente faz.",
+  "words": [
+   [
+    " Então,",
+    0.0,
+    0.6
+   ],
+   [
+    " a",
+    0.7,
+    0.8
+   ],
+   [
+    " gente",
+    0.8,
+    0.98
+   ],
+   [
+    " faz.",
+    0.98,
+    1.34
+   ]
+  ]
+ },
+ "13r_t2.wav": {
+  "alvo": "Então a gente faz.",
+  "text": " Então a gente faz.",
+  "words": [
+   [
+    " Então",
+    0.0,
+    0.34
+   ],
+   [
+    " a",
+    0.34,
+    0.52
+   ],
+   [
+    " gente",
+    0.52,
+    0.64
+   ],
+   [
+    " faz.",
+    0.64,
+    0.98
+   ]
+  ]
+ },
+ "13r_t3.wav": {
+  "alvo": "Então a gente faz.",
+  "text": " Então, a gente faz.",
+  "words": [
+   [
+    " Então,",
+    0.0,
+    0.46
+   ],
+   [
+    " a",
+    0.56,
+    0.68
+   ],
+   [
+    " gente",
+    0.68,
+    0.82
+   ],
+   [
+    " faz.",
+    0.82,
+    1.14
+   ]
+  ]
+ },
+ "14c_t0.wav": {
+  "alvo": "A gente não para.",
+  "text": " A gente não para.",
+  "words": [
+   [
+    " A",
+    0.0,
+    0.18
+   ],
+   [
+    " gente",
+    0.18,
+    0.48
+   ],
+   [
+    " não",
+    0.48,
+    0.76
+   ],
+   [
+    " para.",
+    0.76,
+    1.12
+   ]
+  ]
+ },
+ "14c_t1.wav": {
+  "alvo": "A gente não para.",
+  "text": " A gente não para.",
+  "words": [
+   [
+    " A",
+    0.0,
+    0.22
+   ],
+   [
+    " gente",
+    0.22,
+    0.46
+   ],
+   [
+    " não",
+    0.46,
+    0.72
+   ],
+   [
+    " para.",
+    0.72,
+    1.1
+   ]
+  ]
+ },
+ "14c_t2.wav": {
+  "alvo": "A gente não para.",
+  "text": " A gente não para.",
+  "words": [
+   [
+    " A",
+    0.0,
+    0.14
+   ],
+   [
+    " gente",
+    0.14,
+    0.38
+   ],
+   [
+    " não",
+    0.38,
+    0.68
+   ],
+   [
+    " para.",
+    0.68,
+    1.06
+   ]
+  ]
+ },
+ "14c_t3.wav": {
+  "alvo": "A gente não para.",
+  "text": " A gente não para.",
+  "words": [
+   [
+    " A",
+    0.0,
+    0.2
+   ],
+   [
+    " gente",
+    0.2,
+    0.42
+   ],
+   [
+    " não",
+    0.42,
+    0.66
+   ],
+   [
+    " para.",
+    0.66,
+    0.98
+   ]
+  ]
+ },
+ "15n_t0.wav": {
+  "alvo": "Não foi só amizade. Foi pacto.",
+  "text": " Não foi só amizade. Foi pacto.",
+  "words": [
+   [
+    " Não",
+    0.0,
+    0.24
+   ],
+   [
+    " foi",
+    0.24,
+    0.52
+   ],
+   [
+    " só",
+    0.52,
+    0.8
+   ],
+   [
+    " amizade.",
+    0.8,
+    1.4
+   ],
+   [
+    " Foi",
+    2.04,
+    2.34
+   ],
+   [
+    " pacto.",
+    2.34,
+    2.9
+   ]
+  ]
+ },
+ "15n_t1.wav": {
+  "alvo": "Não foi só amizade. Foi pacto.",
+  "text": " Não foi só amizade. Foi pacto.",
+  "words": [
+   [
+    " Não",
+    0.0,
+    0.28
+   ],
+   [
+    " foi",
+    0.28,
+    0.58
+   ],
+   [
+    " só",
+    0.58,
+    0.86
+   ],
+   [
+    " amizade.",
+    0.86,
+    1.42
+   ],
+   [
+    " Foi",
+    2.04,
+    2.38
+   ],
+   [
+    " pacto.",
+    2.38,
+    2.96
+   ]
+  ]
+ },
+ "16n_t0.wav": {
+  "alvo": "Seis meses depois, o Rafael está atrás de um volante. E o sinal está vermelho.",
+  "text": " Seis meses depois, o Rafael está atrás de um volante. E o sinal está vermelho.",
+  "words": [
+   [
+    " Seis",
+    0.0,
+    0.44
+   ],
+   [
+    " meses",
+    0.44,
+    0.68
+   ],
+   [
+    " depois,",
+    0.68,
+    1.08
+   ],
+   [
+    " o",
+    1.6,
+    1.7
+   ],
+   [
+    " Rafael",
+    1.7,
+    2.1
+   ],
+   [
+    " está",
+    2.1,
+    2.56
+   ],
+   [
+    " atrás",
+    2.56,
+    2.94
+   ],
+   [
+    " de",
+    2.94,
+    3.14
+   ],
+   [
+    " um",
+    3.14,
+    3.2
+   ],
+   [
+    " volante.",
+    3.2,
+    3.62
+   ],
+   [
+    " E",
+    4.8,
+    5.18
+   ],
+   [
+    " o",
+    5.18,
+    5.28
+   ],
+   [
+    " sinal",
+    5.28,
+    5.6
+   ],
+   [
+    " está",
+    5.6,
+    6.02
+   ],
+   [
+    " vermelho.",
+    6.02,
+    6.62
+   ]
+  ]
+ },
+ "16n_t1.wav": {
+  "alvo": "Seis meses depois, o Rafael está atrás de um volante. E o sinal está vermelho.",
+  "text": " Seis meses depois, o Rafael está atrás de um volante. E o sinal está vermelho.",
+  "words": [
+   [
+    " Seis",
+    0.0,
+    0.48
+   ],
+   [
+    " meses",
+    0.48,
+    0.74
+   ],
+   [
+    " depois,",
+    0.74,
+    1.14
+   ],
+   [
+    " o",
+    1.58,
+    1.68
+   ],
+   [
+    " Rafael",
+    1.68,
+    2.08
+   ],
+   [
+    " está",
+    2.08,
+    2.42
+   ],
+   [
+    " atrás",
+    2.42,
+    2.72
+   ],
+   [
+    " de",
+    2.72,
+    2.92
+   ],
+   [
+    " um",
+    2.92,
+    2.98
+   ],
+   [
+    " volante.",
+    2.98,
+    3.42
+   ],
+   [
+    " E",
+    3.72,
+    3.94
+   ],
+   [
+    " o",
+    3.94,
+    4.02
+   ],
+   [
+    " sinal",
+    4.02,
+    4.28
+   ],
+   [
+    " está",
+    4.28,
+    4.52
+   ],
+   [
+    " vermelho.",
+    4.52,
+    5.02
+   ]
+  ]
+ }
+}
