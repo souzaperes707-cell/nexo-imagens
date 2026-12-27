@@ -1,0 +1,1295 @@
+{
+ "00n_t0.wav": {
+  "alvo": "O Rafael respeita até sinal amarelo. Nesta noite, ele está avançando o vermelho.",
+  "text": " O Rafael respeita até sinal amarelo. Nesta noite, ele está avançando vermelho.",
+  "words": [
+   [
+    " O",
+    0.0,
+    0.18
+   ],
+   [
+    " Rafael",
+    0.18,
+    0.56
+   ],
+   [
+    " respeita",
+    0.56,
+    1.28
+   ],
+   [
+    " até",
+    1.28,
+    1.58
+   ],
+   [
+    " sinal",
+    1.58,
+    1.96
+   ],
+   [
+    " amarelo.",
+    1.96,
+    2.46
+   ],
+   [
+    " Nesta",
+    2.86,
+    3.26
+   ],
+   [
+    " noite,",
+    3.26,
+    3.56
+   ],
+   [
+    " ele",
+    3.98,
+    4.14
+   ],
+   [
+    " está",
+    4.14,
+    4.4
+   ],
+   [
+    " avançando",
+    4.4,
+    4.98
+   ],
+   [
+    " vermelho.",
+    4.98,
+    5.52
+   ]
+  ]
+ },
+ "00n_t1.wav": {
+  "alvo": "O Rafael respeita até sinal amarelo. Nesta noite, ele está avançando o vermelho.",
+  "text": " o Rafael respeita até sinal amarelo. Nesta noite, ele está avançando o vermelho.",
+  "words": [
+   [
+    " o",
+    0.0,
+    0.2
+   ],
+   [
+    " Rafael",
+    0.2,
+    0.66
+   ],
+   [
+    " respeita",
+    0.66,
+    1.42
+   ],
+   [
+    " até",
+    1.42,
+    1.78
+   ],
+   [
+    " sinal",
+    1.78,
+    2.24
+   ],
+   [
+    " amarelo.",
+    2.24,
+    2.78
+   ],
+   [
+    " Nesta",
+    3.68,
+    4.32
+   ],
+   [
+    " noite,",
+    4.32,
+    4.68
+   ],
+   [
+    " ele",
+    5.06,
+    5.26
+   ],
+   [
+    " está",
+    5.26,
+    5.54
+   ],
+   [
+    " avançando",
+    5.54,
+    6.1
+   ],
+   [
+    " o",
+    6.1,
+    6.2
+   ],
+   [
+    " vermelho.",
+    6.2,
+    6.7
+   ]
+  ]
+ },
+ "01n_t0.wav": {
+  "alvo": "No retrovisor, um sedã preto. Sem pressa. Sem erro.",
+  "text": " No retrovisor. Um sedão preto. Sem pressa. Sem erro.",
+  "words": [
+   [
+    " No",
+    0.0,
+    0.24
+   ],
+   [
+    " retrovisor.",
+    0.24,
+    0.94
+   ],
+   [
+    " Um",
+    1.64,
+    1.94
+   ],
+   [
+    " sedão",
+    1.94,
+    2.32
+   ],
+   [
+    " preto.",
+    2.32,
+    3.5
+   ],
+   [
+    " Sem",
+    3.5,
+    3.94
+   ],
+   [
+    " pressa.",
+    3.94,
+    4.56
+   ],
+   [
+    " Sem",
+    5.14,
+    5.54
+   ],
+   [
+    " erro.",
+    5.54,
+    5.84
+   ]
+  ]
+ },
+ "01n_t1.wav": {
+  "alvo": "No retrovisor, um sedã preto. Sem pressa. Sem erro.",
+  "text": " No retrovisor. Um sedão preto. Sem pressa. Sem erro.",
+  "words": [
+   [
+    " No",
+    0.0,
+    0.28
+   ],
+   [
+    " retrovisor.",
+    0.28,
+    1.0
+   ],
+   [
+    " Um",
+    1.72,
+    2.06
+   ],
+   [
+    " sedão",
+    2.06,
+    2.46
+   ],
+   [
+    " preto.",
+    2.46,
+    3.04
+   ],
+   [
+    " Sem",
+    3.3,
+    3.7
+   ],
+   [
+    " pressa.",
+    3.7,
+    4.32
+   ],
+   [
+    " Sem",
+    4.92,
+    5.34
+   ],
+   [
+    " erro.",
+    5.34,
+    5.66
+   ]
+  ]
+ },
+ "02n_t0.wav": {
+  "alvo": "Ele não acelera. Acelerar avisaria que ele percebeu.",
+  "text": " Ele não acelera. Acelerar avisaria que ele percebeu.",
+  "words": [
+   [
+    " Ele",
+    0.0,
+    0.32
+   ],
+   [
+    " não",
+    0.32,
+    0.52
+   ],
+   [
+    " acelera.",
+    0.52,
+    1.14
+   ],
+   [
+    " Acelerar",
+    1.66,
+    2.48
+   ],
+   [
+    " avisaria",
+    2.48,
+    3.06
+   ],
+   [
+    " que",
+    3.06,
+    3.3
+   ],
+   [
+    " ele",
+    3.3,
+    3.48
+   ],
+   [
+    " percebeu.",
+    3.48,
+    4.14
+   ]
+  ]
+ },
+ "02n_t1.wav": {
+  "alvo": "Ele não acelera. Acelerar avisaria que ele percebeu.",
+  "text": " Ele não acelera. Acelerar avisaria que ele percebeu.",
+  "words": [
+   [
+    " Ele",
+    0.0,
+    0.32
+   ],
+   [
+    " não",
+    0.32,
+    0.68
+   ],
+   [
+    " acelera.",
+    0.68,
+    1.34
+   ],
+   [
+    " Acelerar",
+    1.9,
+    2.68
+   ],
+   [
+    " avisaria",
+    2.68,
+    3.34
+   ],
+   [
+    " que",
+    3.34,
+    3.62
+   ],
+   [
+    " ele",
+    3.62,
+    3.78
+   ],
+   [
+    " percebeu.",
+    3.78,
+    4.4
+   ]
+  ]
+ },
+ "03n_t0.wav": {
+  "alvo": "Direita. Esquerda. Direita de novo.",
+  "text": " Direita. Esquerda. Direita de novo.",
+  "words": [
+   [
+    " Direita.",
+    0.0,
+    0.66
+   ],
+   [
+    " Esquerda.",
+    1.32,
+    1.88
+   ],
+   [
+    " Direita",
+    2.66,
+    3.34
+   ],
+   [
+    " de",
+    3.34,
+    3.52
+   ],
+   [
+    " novo.",
+    3.52,
+    3.78
+   ]
+  ]
+ },
+ "03n_t1.wav": {
+  "alvo": "Direita. Esquerda. Direita de novo.",
+  "text": " Direita. Esquerda. Direita de novo.",
+  "words": [
+   [
+    " Direita.",
+    0.0,
+    0.78
+   ],
+   [
+    " Esquerda.",
+    1.38,
+    2.1
+   ],
+   [
+    " Direita",
+    2.78,
+    3.38
+   ],
+   [
+    " de",
+    3.38,
+    3.54
+   ],
+   [
+    " novo.",
+    3.54,
+    3.78
+   ]
+  ]
+ },
+ "04n_t0.wav": {
+  "alvo": "Três quarteirões depois, o sedã ainda está lá. Não era coincidência.",
+  "text": " Três quarteirões depois, o sedã ainda está lá. Não era coincidência.",
+  "words": [
+   [
+    " Três",
+    0.0,
+    0.38
+   ],
+   [
+    " quarteirões",
+    0.38,
+    1.0
+   ],
+   [
+    " depois,",
+    1.0,
+    1.38
+   ],
+   [
+    " o",
+    1.98,
+    2.08
+   ],
+   [
+    " sedã",
+    2.08,
+    2.5
+   ],
+   [
+    " ainda",
+    2.5,
+    2.86
+   ],
+   [
+    " está",
+    2.86,
+    3.16
+   ],
+   [
+    " lá.",
+    3.16,
+    3.36
+   ],
+   [
+    " Não",
+    4.86,
+    5.14
+   ],
+   [
+    " era",
+    5.14,
+    5.36
+   ],
+   [
+    " coincidência.",
+    5.36,
+    6.2
+   ]
+  ]
+ },
+ "04n_t1.wav": {
+  "alvo": "Três quarteirões depois, o sedã ainda está lá. Não era coincidência.",
+  "text": " Três quarteirões depois. O sedã ainda está lá. Não era coincidência.",
+  "words": [
+   [
+    " Três",
+    0.0,
+    0.4
+   ],
+   [
+    " quarteirões",
+    0.4,
+    1.02
+   ],
+   [
+    " depois.",
+    1.02,
+    1.34
+   ],
+   [
+    " O",
+    1.98,
+    2.08
+   ],
+   [
+    " sedã",
+    2.08,
+    2.52
+   ],
+   [
+    " ainda",
+    2.52,
+    2.9
+   ],
+   [
+    " está",
+    2.9,
+    3.28
+   ],
+   [
+    " lá.",
+    3.28,
+    3.48
+   ],
+   [
+    " Não",
+    4.58,
+    4.92
+   ],
+   [
+    " era",
+    4.92,
+    5.18
+   ],
+   [
+    " coincidência.",
+    5.18,
+    6.02
+   ]
+  ]
+ },
+ "05n_t0.wav": {
+  "alvo": "E você? Já olhou o retrovisor hoje?",
+  "text": " E você? Já olhou o retrovisor hoje?",
+  "words": [
+   [
+    " E",
+    0.0,
+    0.2
+   ],
+   [
+    " você?",
+    0.2,
+    0.54
+   ],
+   [
+    " Já",
+    1.54,
+    2.12
+   ],
+   [
+    " olhou",
+    2.12,
+    2.44
+   ],
+   [
+    " o",
+    2.44,
+    2.58
+   ],
+   [
+    " retrovisor",
+    2.58,
+    3.1
+   ],
+   [
+    " hoje?",
+    3.1,
+    3.5
+   ]
+  ]
+ },
+ "05n_t1.wav": {
+  "alvo": "E você? Já olhou o retrovisor hoje?",
+  "text": " E você? Já ouiou o retrovisor hoje?",
+  "words": [
+   [
+    " E",
+    0.0,
+    0.18
+   ],
+   [
+    " você?",
+    0.18,
+    0.5
+   ],
+   [
+    " Já",
+    1.18,
+    1.64
+   ],
+   [
+    " ouiou",
+    1.64,
+    2.06
+   ],
+   [
+    " o",
+    2.06,
+    2.18
+   ],
+   [
+    " retrovisor",
+    2.18,
+    2.64
+   ],
+   [
+    " hoje?",
+    2.64,
+    3.0
+   ]
+  ]
+ },
+ "06n_t0.wav": {
+  "alvo": "Num prédio sem endereço em registro nenhum, telas iluminam rostos tensos.",
+  "text": " Num prédio, sem endereço, em registro nenhum, telas iluminam rostos tensos.",
+  "words": [
+   [
+    " Num",
+    0.0,
+    0.34
+   ],
+   [
+    " prédio,",
+    0.34,
+    1.0
+   ],
+   [
+    " sem",
+    1.14,
+    1.48
+   ],
+   [
+    " endereço,",
+    1.48,
+    2.24
+   ],
+   [
+    " em",
+    2.38,
+    2.52
+   ],
+   [
+    " registro",
+    2.52,
+    3.12
+   ],
+   [
+    " nenhum,",
+    3.12,
+    3.4
+   ],
+   [
+    " telas",
+    3.92,
+    4.42
+   ],
+   [
+    " iluminam",
+    4.42,
+    5.22
+   ],
+   [
+    " rostos",
+    5.22,
+    5.84
+   ],
+   [
+    " tensos.",
+    5.84,
+    6.36
+   ]
+  ]
+ },
+ "06n_t1.wav": {
+  "alvo": "Num prédio sem endereço em registro nenhum, telas iluminam rostos tensos.",
+  "text": " Num prédio sem endereço em registro nenhum. Telas iluminam rostos tensos.",
+  "words": [
+   [
+    " Num",
+    0.0,
+    0.28
+   ],
+   [
+    " prédio",
+    0.28,
+    0.8
+   ],
+   [
+    " sem",
+    0.8,
+    1.02
+   ],
+   [
+    " endereço",
+    1.02,
+    1.58
+   ],
+   [
+    " em",
+    1.58,
+    1.72
+   ],
+   [
+    " registro",
+    1.72,
+    2.24
+   ],
+   [
+    " nenhum.",
+    2.24,
+    2.48
+   ],
+   [
+    " Telas",
+    3.14,
+    3.62
+   ],
+   [
+    " iluminam",
+    3.62,
+    4.1
+   ],
+   [
+    " rostos",
+    4.1,
+    4.64
+   ],
+   [
+    " tensos.",
+    4.64,
+    5.16
+   ]
+  ]
+ },
+ "07n_t0.wav": {
+  "alvo": "Um analista amplia o mapa. Setor antigo. A Figueira Velha.",
+  "text": " um analista amplia ao mapa. Sector antigo. A Figueira Velha.",
+  "words": [
+   [
+    " um",
+    0.0,
+    0.22
+   ],
+   [
+    " analista",
+    0.22,
+    0.82
+   ],
+   [
+    " amplia",
+    0.82,
+    1.38
+   ],
+   [
+    " ao",
+    1.38,
+    1.46
+   ],
+   [
+    " mapa.",
+    1.46,
+    1.8
+   ],
+   [
+    " Sector",
+    2.3,
+    2.86
+   ],
+   [
+    " antigo.",
+    2.86,
+    3.44
+   ],
+   [
+    " A",
+    3.86,
+    4.04
+   ],
+   [
+    " Figueira",
+    4.04,
+    4.52
+   ],
+   [
+    " Velha.",
+    4.52,
+    4.96
+   ]
+  ]
+ },
+ "07n_t1.wav": {
+  "alvo": "Um analista amplia o mapa. Setor antigo. A Figueira Velha.",
+  "text": " um analista amplo ao mapa, setor antigo, a Figueira Velha.",
+  "words": [
+   [
+    " um",
+    0.0,
+    0.22
+   ],
+   [
+    " analista",
+    0.22,
+    0.82
+   ],
+   [
+    " amplo",
+    0.82,
+    1.3
+   ],
+   [
+    " ao",
+    1.3,
+    1.42
+   ],
+   [
+    " mapa,",
+    1.42,
+    1.76
+   ],
+   [
+    " setor",
+    2.1,
+    2.6
+   ],
+   [
+    " antigo,",
+    2.6,
+    3.1
+   ],
+   [
+    " a",
+    3.44,
+    3.54
+   ],
+   [
+    " Figueira",
+    3.54,
+    3.92
+   ],
+   [
+    " Velha.",
+    3.92,
+    4.28
+   ]
+  ]
+ },
+ "08n_t0.wav": {
+  "alvo": "A ordem é interceptar antes de qualquer contato. Sem exposição.",
+  "text": " A ordem é interceptar antes de qualquer contato. Sem exposição.",
+  "words": [
+   [
+    " A",
+    0.0,
+    0.24
+   ],
+   [
+    " ordem",
+    0.24,
+    0.74
+   ],
+   [
+    " é",
+    0.74,
+    0.88
+   ],
+   [
+    " interceptar",
+    0.88,
+    1.76
+   ],
+   [
+    " antes",
+    1.76,
+    2.16
+   ],
+   [
+    " de",
+    2.16,
+    2.38
+   ],
+   [
+    " qualquer",
+    2.38,
+    2.64
+   ],
+   [
+    " contato.",
+    2.64,
+    3.34
+   ],
+   [
+    " Sem",
+    4.06,
+    4.38
+   ],
+   [
+    " exposição.",
+    4.38,
+    5.16
+   ]
+  ]
+ },
+ "08n_t1.wav": {
+  "alvo": "A ordem é interceptar antes de qualquer contato. Sem exposição.",
+  "text": " A ordem é interceptar antes de qualquer contato, sem exposição.",
+  "words": [
+   [
+    " A",
+    0.0,
+    0.24
+   ],
+   [
+    " ordem",
+    0.24,
+    0.7
+   ],
+   [
+    " é",
+    0.7,
+    0.8
+   ],
+   [
+    " interceptar",
+    0.8,
+    1.6
+   ],
+   [
+    " antes",
+    1.6,
+    1.9
+   ],
+   [
+    " de",
+    1.9,
+    2.12
+   ],
+   [
+    " qualquer",
+    2.12,
+    2.34
+   ],
+   [
+    " contato,",
+    2.34,
+    3.14
+   ],
+   [
+    " sem",
+    3.48,
+    3.92
+   ],
+   [
+    " exposição.",
+    3.92,
+    4.7
+   ]
+  ]
+ },
+ "09n_t0.wav": {
+  "alvo": "O bar está abandonado. Letreiro apagado. Porta entreaberta. E uma luz fraca lá dentro.",
+  "text": " O bar está abandonado. Letreiro apagado. Porta entre aberta. E uma luz fraca lá dentro.",
+  "words": [
+   [
+    " O",
+    0.0,
+    0.2
+   ],
+   [
+    " bar",
+    0.2,
+    0.42
+   ],
+   [
+    " está",
+    0.42,
+    0.74
+   ],
+   [
+    " abandonado.",
+    0.74,
+    1.38
+   ],
+   [
+    " Letreiro",
+    2.1,
+    2.82
+   ],
+   [
+    " apagado.",
+    2.82,
+    3.6
+   ],
+   [
+    " Porta",
+    4.26,
+    4.68
+   ],
+   [
+    " entre",
+    4.68,
+    4.84
+   ],
+   [
+    " aberta.",
+    4.84,
+    5.3
+   ],
+   [
+    " E",
+    5.92,
+    6.18
+   ],
+   [
+    " uma",
+    6.18,
+    6.3
+   ],
+   [
+    " luz",
+    6.3,
+    6.54
+   ],
+   [
+    " fraca",
+    6.54,
+    6.9
+   ],
+   [
+    " lá",
+    6.9,
+    7.06
+   ],
+   [
+    " dentro.",
+    7.06,
+    7.38
+   ]
+  ]
+ },
+ "09n_t1.wav": {
+  "alvo": "O bar está abandonado. Letreiro apagado. Porta entreaberta. E uma luz fraca lá dentro.",
+  "text": " O bar está abandonado. Letreiro apagado. Porta entre aberta e uma luz fraca lá dentro.",
+  "words": [
+   [
+    " O",
+    0.0,
+    0.18
+   ],
+   [
+    " bar",
+    0.18,
+    0.46
+   ],
+   [
+    " está",
+    0.46,
+    0.84
+   ],
+   [
+    " abandonado.",
+    0.84,
+    1.64
+   ],
+   [
+    " Letreiro",
+    2.18,
+    2.86
+   ],
+   [
+    " apagado.",
+    2.86,
+    3.52
+   ],
+   [
+    " Porta",
+    3.9,
+    4.36
+   ],
+   [
+    " entre",
+    4.36,
+    4.56
+   ],
+   [
+    " aberta",
+    4.56,
+    5.08
+   ],
+   [
+    " e",
+    5.08,
+    5.52
+   ],
+   [
+    " uma",
+    5.52,
+    5.66
+   ],
+   [
+    " luz",
+    5.66,
+    5.88
+   ],
+   [
+    " fraca",
+    5.88,
+    6.28
+   ],
+   [
+    " lá",
+    6.28,
+    6.46
+   ],
+   [
+    " dentro.",
+    6.46,
+    6.78
+   ]
+  ]
+ },
+ "10n_t0.wav": {
+  "alvo": "A rua está vazia demais.",
+  "text": " A rua está vazia demais.",
+  "words": [
+   [
+    " A",
+    0.0,
+    0.24
+   ],
+   [
+    " rua",
+    0.24,
+    0.46
+   ],
+   [
+    " está",
+    0.46,
+    0.72
+   ],
+   [
+    " vazia",
+    0.72,
+    1.28
+   ],
+   [
+    " demais.",
+    1.28,
+    1.52
+   ]
+  ]
+ },
+ "10n_t1.wav": {
+  "alvo": "A rua está vazia demais.",
+  "text": " A rua está vazia demais.",
+  "words": [
+   [
+    " A",
+    0.0,
+    0.22
+   ],
+   [
+    " rua",
+    0.22,
+    0.46
+   ],
+   [
+    " está",
+    0.46,
+    0.76
+   ],
+   [
+    " vazia",
+    0.76,
+    1.36
+   ],
+   [
+    " demais.",
+    1.36,
+    1.66
+   ]
+  ]
+ },
+ "11n_t0.wav": {
+  "alvo": "Ele empurra a porta. O rangido ecoa.",
+  "text": " Ele empurra a porta. O rangido ecua.",
+  "words": [
+   [
+    " Ele",
+    0.0,
+    0.34
+   ],
+   [
+    " empurra",
+    0.34,
+    0.88
+   ],
+   [
+    " a",
+    0.88,
+    0.96
+   ],
+   [
+    " porta.",
+    0.96,
+    1.32
+   ],
+   [
+    " O",
+    2.72,
+    3.12
+   ],
+   [
+    " rangido",
+    3.12,
+    3.74
+   ],
+   [
+    " ecua.",
+    3.74,
+    4.14
+   ]
+  ]
+ },
+ "11n_t1.wav": {
+  "alvo": "Ele empurra a porta. O rangido ecoa.",
+  "text": " Ele empurra a porta. O rangido ecoa.",
+  "words": [
+   [
+    " Ele",
+    0.0,
+    0.32
+   ],
+   [
+    " empurra",
+    0.32,
+    0.84
+   ],
+   [
+    " a",
+    0.84,
+    0.92
+   ],
+   [
+    " porta.",
+    0.92,
+    1.22
+   ],
+   [
+    " O",
+    2.18,
+    2.66
+   ],
+   [
+    " rangido",
+    2.66,
+    3.26
+   ],
+   [
+    " ecoa.",
+    3.26,
+    3.74
+   ]
+  ]
+ },
+ "12c_t0.wav": {
+  "alvo": "Demorou.",
+  "text": " Demoro.",
+  "words": [
+   [
+    " Demoro.",
+    0.0,
+    0.48
+   ]
+  ]
+ },
+ "12c_t1.wav": {
+  "alvo": "Demorou.",
+  "text": " Demoro.",
+  "words": [
+   [
+    " Demoro.",
+    0.0,
+    0.52
+   ]
+  ]
+ },
+ "12c_t2.wav": {
+  "alvo": "Demorou.",
+  "text": " Demoro.",
+  "words": [
+   [
+    " Demoro.",
+    0.0,
+    0.48
+   ]
+  ]
+ },
+ "12c_t3.wav": {
+  "alvo": "Demorou.",
+  "text": " Demoro.",
+  "words": [
+   [
+    " Demoro.",
+    0.0,
+    0.54
+   ]
+  ]
+ }
+}
