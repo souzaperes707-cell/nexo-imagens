@@ -41,7 +41,7 @@ Reprovou: corrigir e refazer. Se não der tempo, não postar naquele dia e avisa
 | 1 | no ar 25/12 | Helena ao vivo: "Boa noite. Hoje completamos um ano…" |
 | 2 | no ar 26/12 (boleto) | "Se todo mundo perdeu… para onde foi o dinheiro?" |
 | 3 | 29/12 10h | Van parada na rua da TV: "Parada tempo demais." Pergunta: será que alguém percebeu? |
-| 4 | a fazer, 2026-12-30 18h | O celular vibrou. págs. 16 a 18: camarim e chegada ao café. Termina em: O que o Rafael encontrou? |
+| 4 | agendada 30/12 18h (feita pela Fabrica) | O celular vibrou. págs. 16 a 18: camarim e chegada ao café. Termina em: O que o Rafael encontrou? |
 | 5 | a fazer, 2026-12-31 10h | Quinze segundos. págs. 18 e 19: a TV do café. Termina em: Quem mais estava vendo? |
 | 6 | a fazer, 2027-01-02 10h | A cidade inteira viu. págs. 14, 15, 19 e 20: Davi, Maira e o Maestro. Termina em: O que é a Figueira? |
 | 7 | a fazer, 2027-01-04 10h | O pacto. págs. 20 a 22: a Figueira Velha, seis meses antes. Termina em: O Rafael chega a tempo? |
@@ -52,3 +52,5 @@ Reprovou: corrigir e refazer. Se não der tempo, não postar naquele dia e avisa
 Roteiro completo (fala, imagem, luz) das Partes 4 a 10: branch `serie-nexo`, `serie-nexo/roteiro/roteiro_cap1.json`. Falas gravadas por `cap1.yml` em `serie-nexo/cap1/pNN/` (nome: numero da linha + personagem + tomada; `check.json` compara com o texto alvo). Conferir a transcricao e escolher a melhor tomada; se nenhuma servir, regravar.
 Capitulo 1 mapeado inteiro: Marta, casal e filho na Parte 2; aposentado na Parte 1; Davi e Maira na Parte 6. Depois da Parte 10, escrever o Capitulo 2 (Partes 11 a 14). Precisa da voz do cativeiro: 3 opcoes para o Peres escolher antes.
 Violencia: sem sangue na tela.
+
+A partir da Parte 4 os videos saem pela `robo/fabrica` (ver LEIA-ME de la). Falta escrever a direcao (`dir`) e os cenarios das Partes 5 a 10.
