@@ -1,0 +1,51 @@
+name: acervo
+on:
+  workflow_dispatch:
+  push:
+    branches: [acervo]
+    paths: ['pedido.json']
+permissions:
+  contents: write
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    outputs: {m: '${{ steps.l.outputs.m }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "m=$(python3 -c "import json;print(json.dumps(list(json.load(open('pedido.json')))))")" >> $GITHUB_OUTPUT
+  gravar:
+    needs: lista
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix: {p: '${{ fromJSON(needs.lista.outputs.m) }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - name: abrir
+        env: {CHAVE: '${{ secrets.ACERVO }}'}
+        run: |
+          test -n "$CHAVE" || { echo "Falta o segredo ACERVO"; exit 1; }
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -pass env:CHAVE -in dados.bin | tar -xz
+          cp pedido.json voz/atuacao.json
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q --no-cache-dir torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu && pip install -q --no-cache-dir git+https://github.com/resemble-ai/chatterbox.git openai-whisper
+      - run: python motor/atuacao.py ${{ matrix.p }}
+      - uses: actions/upload-artifact@v4
+        with: {name: 'at-${{ matrix.p }}', path: at, retention-days: 1}
+  guardar:
+    needs: gravar
+    if: always() && needs.gravar.result != 'skipped'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: /tmp/s, pattern: 'at-*', merge-multiple: true}
+      - run: |
+          cd /tmp/s && git init -q -b acervo-saida
+          git config user.name "estudio"; git config user.email "actions@github.com"
+          git add . && git commit -qm "saida"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" acervo-saida
