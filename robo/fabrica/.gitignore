@@ -1,0 +1,11 @@
+node_modules
+*.mp4
+*.wav
+*.jpg
+tempo.json
+parte.json
+avisos_*.json
+l.txt
+package*.json
+ffmpeg2pass*
+__pycache__

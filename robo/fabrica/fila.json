@@ -1,0 +1,71 @@
+{
+ "pausada": false,
+ "soltar_sozinha": false,
+ "dias_antes": 3,
+ "aprovadas": 0,
+ "partes": [
+  {
+   "n": 4,
+   "titulo": "O celular vibrou",
+   "data": "2026-12-30",
+   "hora": "18:00",
+   "situacao": "pronta",
+   "legenda": "O celular dela vibrou. Na tela, o nome do marido que sumiu há cento e oitenta dias.\n\nA última mensagem dele parecia drama. Hoje parece aviso.\n\nVocê já ignorou uma mensagem e se arrependeu depois?\n\nNEXO, a história em partes. Parte 4.\n\n#NEXO #thrillerbrasileiro #suspense #BookTokBrasil #animacao",
+   "titulo_tiktok": "E se quem sumiu aparecesse no seu celular? Parte 4"
+  },
+  {
+   "n": 5,
+   "titulo": "Quinze segundos",
+   "data": "2026-12-31",
+   "hora": "10:00",
+   "situacao": "sem direção",
+   "legenda": "",
+   "titulo_tiktok": ""
+  },
+  {
+   "n": 6,
+   "titulo": "A cidade inteira viu",
+   "data": "2027-01-02",
+   "hora": "10:00",
+   "situacao": "sem direção",
+   "legenda": "",
+   "titulo_tiktok": ""
+  },
+  {
+   "n": 7,
+   "titulo": "O pacto",
+   "data": "2027-01-04",
+   "hora": "10:00",
+   "situacao": "sem direção",
+   "legenda": "",
+   "titulo_tiktok": ""
+  },
+  {
+   "n": 8,
+   "titulo": "O sedã preto",
+   "data": "2027-01-06",
+   "hora": "18:00",
+   "situacao": "sem direção",
+   "legenda": "",
+   "titulo_tiktok": ""
+  },
+  {
+   "n": 9,
+   "titulo": "Melhor que ela ache isso",
+   "data": "2027-01-08",
+   "hora": "10:00",
+   "situacao": "sem direção",
+   "legenda": "",
+   "titulo_tiktok": ""
+  },
+  {
+   "n": 10,
+   "titulo": "A senha é ela",
+   "data": "2027-01-10",
+   "hora": "10:00",
+   "situacao": "sem direção",
+   "legenda": "",
+   "titulo_tiktok": ""
+  }
+ ]
+}

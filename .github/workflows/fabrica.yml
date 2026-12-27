@@ -1,0 +1,30 @@
+name: Fabrica de Historinhas
+on:
+  schedule: [{cron: '20 6 * * *'}]
+  workflow_dispatch:
+    inputs: {parte: {description: 'Numero da parte (vazio = proxima da fila)', required: false}}
+permissions: {contents: write, issues: write}
+concurrency: fabrica
+jobs:
+  gera:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: robo}
+      - uses: actions/checkout@v4
+        with: {ref: serie-nexo, path: sn, sparse-checkout: serie-nexo}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy playwright && cd robo/fabrica && npm i --silent three@0.170
+      - id: g
+        run: mv sn /tmp/sn && FALAS=/tmp/sn python3 robo/fabrica/gera.py "${{ inputs.parte }}"
+      - if: steps.g.outputs.parte
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          git config user.name "Fabrica de Historinhas"; git config user.email "actions@github.com"
+          git sparse-checkout disable
+          git add robo/fabrica/fila.json robo/estoque.json 20*/historinha-ep1-parte*
+          git commit -m "Fabrica: Parte ${{ steps.g.outputs.parte }} (${{ steps.g.outputs.situacao }})" || true
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 8; done
+          if [ "${{ steps.g.outputs.situacao }}" = "reprovada" ]; then gh issue create --title "Historinha Parte ${{ steps.g.outputs.parte }} reprovada pelo fiscal" --body-file /tmp/aviso.md; fi

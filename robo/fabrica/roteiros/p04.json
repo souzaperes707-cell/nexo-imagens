@@ -1,0 +1,630 @@
+{
+ "n": 4,
+ "titulo": "O celular vibrou",
+ "data": "2026-12-30",
+ "hora": "18h",
+ "gancho": "E se quem sumiu aparecesse no seu celular?",
+ "livro": "págs. 16 a 18: camarim e chegada ao café",
+ "cenarios": "Rua da TV, camarim, café",
+ "pergunta": "O que o Rafael encontrou?",
+ "resposta": "Parte 5: ele responde na primeira cena.",
+ "luz": "Quente no camarim, azul quando o celular acende, âmbar no café.",
+ "linhas": [
+  {
+   "q": "n",
+   "t": "Se alguém percebeu… ninguém comentou.",
+   "img": "Abre na mesma van do fim da Parte 3. A câmera sobe da van até uma janela acesa da TV. Som de celular vibrando desde o primeiro segundo.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "rua_tv",
+     "cam": "ponto",
+     "ponto": "van",
+     "ate2": "janela"
+    }
+   ],
+   "som": [
+    [
+     "vibra",
+     0.05
+    ]
+   ],
+   "depois": 0.45
+  },
+  {
+   "q": "n",
+   "t": "No camarim, a Helena tira a maquiagem. Mais devagar do que de costume.",
+   "img": "Espelho com lâmpadas. Vemos a Helena de frente, refletida.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "camarim",
+     "cam": "aberto",
+     "ate": 0.45,
+     "corte": "#05030f",
+     "tag": "CAMARIM DA HELENA",
+     "quem": [
+      [
+       "helena",
+       "espelho",
+       "neutro",
+       {
+        "obj": "algodao"
+       }
+      ]
+     ]
+    },
+    {
+     "set": "camarim",
+     "cam": "medio",
+     "quem": [
+      [
+       "helena",
+       "espelho",
+       "preocupado",
+       {
+        "obj": "algodao"
+       }
+      ]
+     ]
+    }
+   ],
+   "som": [
+    [
+     "corte",
+     0
+    ]
+   ]
+  },
+  {
+   "q": "n",
+   "t": "O celular vibra na bancada. Na tela, um nome. Cláudio.",
+   "img": "Detalhe do celular andando sozinho na madeira. A luz azul da tela sobe no rosto dela.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "camarim",
+     "cam": "ponto",
+     "ponto": "celular",
+     "ate": 0.62,
+     "fx": [
+      "vibra"
+     ]
+    },
+    {
+     "set": "camarim",
+     "cam": "close",
+     "fx": [
+      "azul"
+     ],
+     "quem": [
+      [
+       "helena",
+       "espelho",
+       "surpresa",
+       {}
+      ]
+     ]
+    }
+   ],
+   "som": [
+    [
+     "vibra",
+     0
+    ],
+    [
+     "vibra",
+     0.45
+    ],
+    [
+     "boom",
+     0.62
+    ]
+   ],
+   "musica": "nada"
+  },
+  {
+   "q": "n",
+   "t": "O marido dela. Sumido há cento e oitenta dias.",
+   "img": "Foto dos dois presa no espelho. Foco sai da foto e vai para a Helena.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "camarim",
+     "cam": "ponto",
+     "ponto": "foto",
+     "ate": 0.5
+    },
+    {
+     "set": "camarim",
+     "cam": "close",
+     "fx": [
+      "azul"
+     ],
+     "quem": [
+      [
+       "helena",
+       "espelho",
+       "triste",
+       {}
+      ]
+     ]
+    }
+   ],
+   "som": [
+    [
+     "coracao",
+     0.5
+    ]
+   ],
+   "texto": ""
+  },
+  {
+   "q": "n",
+   "t": "A conversa estava parada havia seis meses. Ela abre. E sobe a tela.",
+   "img": "Balões de mensagem passam ao redor dela, como se ela estivesse dentro do celular.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "mensagens",
+     "cam": "medio",
+     "quem": [
+      [
+       "helena",
+       "centro",
+       "preocupado",
+       {
+        "obj": "celular"
+       }
+      ]
+     ]
+    }
+   ],
+   "som": [
+    [
+     "corte",
+     0
+    ],
+    [
+     "mensagem",
+     0.2
+    ],
+    [
+     "mensagem",
+     0.55
+    ]
+   ],
+   "musica": "on"
+  },
+  {
+   "q": "c",
+   "t": "Se eu demorar, não confia em ninguém.",
+   "img": "A mensagem para, enorme, na frente dela.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "mensagens",
+     "cam": "aberto",
+     "mov": "entra",
+     "fx": [
+      "grande"
+     ]
+    }
+   ],
+   "som": [
+    [
+     "boom",
+     0
+    ]
+   ],
+   "musica": "nada",
+   "antes": 0.35,
+   "depois": 0.6
+  },
+  {
+   "q": "n",
+   "t": "Na época, ela respondeu com um emoji. Achou que era drama.",
+   "img": "O emoji aparece pequeno, sozinho, embaixo da mensagem.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "mensagens",
+     "cam": "aberto",
+     "mov": "sai",
+     "fx": [
+      "emoji"
+     ]
+    }
+   ],
+   "som": [
+    [
+     "mensagem",
+     0.15
+    ]
+   ]
+  },
+  {
+   "q": "n",
+   "t": "Marido dramático. Quem nunca?",
+   "img": "A Helena quase sorri. É o alívio antes do aperto.",
+   "c": true,
+   "a": "",
+   "dir": [
+    {
+     "set": "camarim",
+     "cam": "close",
+     "mov": "parado",
+     "quem": [
+      [
+       "helena",
+       "espelho",
+       "sorriso",
+       {
+        "tilt": 4
+       }
+      ]
+     ]
+    }
+   ],
+   "musica": "on",
+   "depois": 0.5
+  },
+  {
+   "q": "n",
+   "t": "Hoje, lendo de novo, soou diferente. Soou como aviso.",
+   "img": "O sorriso some. As lâmpadas do espelho apagam uma a uma.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "camarim",
+     "cam": "aberto",
+     "ate": 0.6,
+     "fx": [
+      "apaga"
+     ],
+     "quem": [
+      [
+       "helena",
+       "espelho",
+       "neutro",
+       {
+        "vira": "preocupado"
+       }
+      ]
+     ]
+    },
+    {
+     "set": "camarim",
+     "cam": "olhos",
+     "fx": [
+      "escuro"
+     ],
+     "quem": [
+      [
+       "helena",
+       "espelho",
+       "preocupado",
+       {}
+      ]
+     ]
+    }
+   ],
+   "som": [
+    [
+     "lampadas",
+     0
+    ],
+    [
+     "boom",
+     0.6
+    ]
+   ],
+   "musica": "nada",
+   "depois": 0.5
+  },
+  {
+   "q": "n",
+   "t": "Três quadras dali, num café, o Rafael já esperava, de costas para a parede. Quem senta assim gosta de ver quem entra.",
+   "img": "A Helena entra. A câmera passa pelas mesas e acha o Rafael no fundo.",
+   "c": false,
+   "a": "hist04/p6_t0",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "aberto",
+     "ate": 0.42,
+     "corte": "#05030f",
+     "tag": "CAFÉ, A TRÊS QUADRAS DA TV",
+     "fx": [
+      "vapor"
+     ],
+     "quem": [
+      [
+       "rafael",
+       "dir",
+       "neutro",
+       {}
+      ],
+      [
+       "moca",
+       "balcao",
+       "neutro",
+       {}
+      ]
+     ]
+    },
+    {
+     "set": "cafe",
+     "cam": "medio",
+     "ate": 0.72,
+     "fx": [
+      "vapor"
+     ],
+     "quem": [
+      [
+       "rafael",
+       "dir",
+       "preocupado",
+       {}
+      ]
+     ]
+    },
+    {
+     "set": "cafe",
+     "cam": "dois",
+     "fx": [
+      "vapor"
+     ],
+     "quem": [
+      [
+       "helena",
+       "esq",
+       "neutro",
+       {
+        "entra": -1.3
+       }
+      ],
+      [
+       "rafael",
+       "dir",
+       "neutro",
+       {}
+      ]
+     ]
+    }
+   ],
+   "som": [
+    [
+     "sino",
+     0.02
+    ],
+    [
+     "sino",
+     0.72
+    ]
+   ],
+   "musica": "on",
+   "ambiente": "cafe"
+  },
+  {
+   "q": "r",
+   "t": "O de sempre?",
+   "img": "",
+   "c": false,
+   "a": "vozes2/r_p6_s21_t1",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "close",
+     "mov": "parado",
+     "quem": [
+      [
+       "rafael",
+       "dir",
+       "sorriso",
+       {}
+      ]
+     ]
+    }
+   ],
+   "ambiente": "cafe"
+  },
+  {
+   "q": "h",
+   "t": "E você ainda chega antes.",
+   "img": "Os dois na mesma mesa, vapor do café entre eles.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "medio",
+     "fx": [
+      "vapor"
+     ],
+     "quem": [
+      [
+       "helena",
+       "esq",
+       "sorriso",
+       {
+        "obj": "copo"
+       }
+      ]
+     ]
+    }
+   ],
+   "som": [
+    [
+     "xicara",
+     0
+    ]
+   ],
+   "ambiente": "cafe",
+   "depois": 0.5
+  },
+  {
+   "q": "r",
+   "t": "Alguma novidade?",
+   "img": "",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "close",
+     "quem": [
+      [
+       "rafael",
+       "dir",
+       "preocupado",
+       {}
+      ]
+     ]
+    }
+   ],
+   "ambiente": "cafe"
+  },
+  {
+   "q": "h",
+   "t": "Não.",
+   "img": "Close das mãos dela apertando o copo.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "close",
+     "mov": "parado",
+     "quem": [
+      [
+       "helena",
+       "esq",
+       "triste",
+       {
+        "obj": "copo",
+        "aperta": 1
+       }
+      ]
+     ]
+    }
+   ],
+   "ambiente": "cafe",
+   "depois": 0.6
+  },
+  {
+   "q": "n",
+   "t": "Ela pergunta se ele achou alguma coisa. Ele hesita. Um segundo só. Mas jornalista ouve até o que não é dito.",
+   "img": "O Rafael desvia o olhar. O relógio da parede faz um único tique.",
+   "c": false,
+   "a": "hist04/p7_t0",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "dois",
+     "ate": 0.34,
+     "mov": "lado",
+     "fx": [
+      "vapor"
+     ],
+     "quem": [
+      [
+       "helena",
+       "esq",
+       "preocupado",
+       {
+        "obj": "copo"
+       }
+      ],
+      [
+       "rafael",
+       "dir",
+       "neutro",
+       {}
+      ]
+     ]
+    },
+    {
+     "set": "cafe",
+     "cam": "close",
+     "ate": 0.72,
+     "quem": [
+      [
+       "rafael",
+       "dir",
+       "neutro",
+       {
+        "vira": "preocupado",
+        "tilt": -3
+       }
+      ]
+     ]
+    },
+    {
+     "set": "cafe",
+     "cam": "olhos",
+     "quem": [
+      [
+       "helena",
+       "esq",
+       "firme",
+       {}
+      ]
+     ]
+    }
+   ],
+   "som": [
+    [
+     "tique",
+     0.45
+    ],
+    [
+     "tique",
+     0.57
+    ],
+    [
+     "coracao",
+     0.72
+    ]
+   ],
+   "musica": "nada",
+   "ambiente": "cafe"
+  },
+  {
+   "q": "h",
+   "t": "Você encontrou algo.",
+   "img": "Close dos olhos dela. Corta antes da resposta.",
+   "c": false,
+   "a": "vozes2/h_p7_t1",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "olhos",
+     "quem": [
+      [
+       "helena",
+       "esq",
+       "firme",
+       {}
+      ]
+     ]
+    }
+   ],
+   "antes": 0.25,
+   "depois": 0.7
+  }
+ ],
+ "gancho_tela": [
+  "E SE QUEM SUMIU",
+  "APARECESSE NO",
+  "SEU CELULAR?"
+ ]
+}
