@@ -1,0 +1,879 @@
+{
+ "partes": [
+  {
+   "n": 4,
+   "titulo": "O celular vibrou",
+   "data": "2026-12-30",
+   "hora": "18h",
+   "gancho": "E se quem sumiu aparecesse no seu celular?",
+   "livro": "págs. 16 a 18: camarim e chegada ao café",
+   "cenarios": "Rua da TV, camarim, café",
+   "pergunta": "O que o Rafael encontrou?",
+   "resposta": "Parte 5: ele responde na primeira cena.",
+   "luz": "Quente no camarim, azul quando o celular acende, âmbar no café.",
+   "linhas": [
+    {
+     "q": "n",
+     "t": "Se alguém percebeu… ninguém comentou.",
+     "img": "Abre na mesma van do fim da Parte 3. A câmera sobe da van até uma janela acesa da TV. Som de celular vibrando desde o primeiro segundo.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "No camarim, a Helena tira a maquiagem. Mais devagar do que de costume.",
+     "img": "Espelho com lâmpadas. Vemos a Helena de frente, refletida.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "O celular vibra na bancada. Na tela, um nome. Cláudio.",
+     "img": "Detalhe do celular andando sozinho na madeira. A luz azul da tela sobe no rosto dela.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "O marido dela. Sumido há cento e oitenta dias.",
+     "img": "Foto dos dois presa no espelho. Foco sai da foto e vai para a Helena.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "A conversa estava parada havia seis meses. Ela abre. E sobe a tela.",
+     "img": "Balões de mensagem passam ao redor dela, como se ela estivesse dentro do celular.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "Se eu demorar, não confia em ninguém.",
+     "img": "A mensagem para, enorme, na frente dela.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Na época, ela respondeu com um emoji. Achou que era drama.",
+     "img": "O emoji aparece pequeno, sozinho, embaixo da mensagem.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Marido dramático. Quem nunca?",
+     "img": "A Helena quase sorri. É o alívio antes do aperto.",
+     "c": true,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Hoje, lendo de novo, soou diferente. Soou como aviso.",
+     "img": "O sorriso some. As lâmpadas do espelho apagam uma a uma.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Três quadras dali, num café, o Rafael já esperava, de costas para a parede. Quem senta assim gosta de ver quem entra.",
+     "img": "A Helena entra. A câmera passa pelas mesas e acha o Rafael no fundo.",
+     "c": false,
+     "a": "hist04/p6_t0"
+    },
+    {
+     "q": "r",
+     "t": "O de sempre?",
+     "img": "",
+     "c": false,
+     "a": "vozes2/r_p6_s21_t1"
+    },
+    {
+     "q": "h",
+     "t": "E você ainda chega antes.",
+     "img": "Os dois na mesma mesa, vapor do café entre eles.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "r",
+     "t": "Alguma novidade?",
+     "img": "",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "h",
+     "t": "Não.",
+     "img": "Close das mãos dela apertando o copo.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Ela pergunta se ele achou alguma coisa. Ele hesita. Um segundo só. Mas jornalista ouve até o que não é dito.",
+     "img": "O Rafael desvia o olhar. O relógio da parede faz um único tique.",
+     "c": false,
+     "a": "hist04/p7_t0"
+    },
+    {
+     "q": "h",
+     "t": "Você encontrou algo.",
+     "img": "Close dos olhos dela. Corta antes da resposta.",
+     "c": false,
+     "a": "vozes2/h_p7_t1"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "titulo": "Quinze segundos",
+   "data": "2026-12-31",
+   "hora": "10h",
+   "gancho": "E se quem sumiu aparecesse na TV?",
+   "livro": "págs. 18 e 19: a TV do café",
+   "cenarios": "Café, TV do balcão, rua",
+   "pergunta": "Quem mais estava vendo?",
+   "resposta": "Parte 6: a cidade inteira.",
+   "luz": "Âmbar no começo, azul frio quando o Cláudio entra, vermelho no contorno da van.",
+   "linhas": [
+    {
+     "q": "h",
+     "t": "Você encontrou algo.",
+     "img": "Mesmo quadro do fim da Parte 4.",
+     "c": false,
+     "a": "vozes2/h_p7_t1"
+    },
+    {
+     "q": "n",
+     "t": "Ele não respondeu. Mudou de ângulo.",
+     "img": "O Rafael vira o rosto para a janela.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "r",
+     "t": "Se ele sumiu do jeito que sumiu, é porque chegou perto de algo. Perto demais.",
+     "img": "O reflexo do Rafael no vidro, com a rua escura atrás.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "h",
+     "t": "Perto de quê?",
+     "img": "",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "r",
+     "t": "De algo que não querem que apareça.",
+     "img": "Close do Rafael. A luz do café oscila uma vez.",
+     "c": false,
+     "a": "vozes2/r_p8_s21_t0"
+    },
+    {
+     "q": "n",
+     "t": "A televisão atrás do balcão falhou. Uma vez. Duas.",
+     "img": "Chiado. O café inteiro fica azul.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Um rosto. Uma voz que a Helena reconheceu antes de ver com nitidez.",
+     "img": "O copo treme na mão dela. O rosto do Cláudio se forma no chiado.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "Se você está vendo isso… então funcionou.",
+     "img": "Cláudio na tela, com interferência.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "O Rafael ficou de pé antes de ela piscar. Ele esperava por isso há seis meses.",
+     "img": "A cadeira cai. Só o Rafael se mexe.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "Eu não tenho muito tempo. Preciso que você vá. Você sabe onde.",
+     "img": "A câmera entra na TV.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Menos de quinze segundos de vídeo. No décimo quarto, uma palavra.",
+     "img": "Contador na tela: doze, treze, catorze.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "Figueira.",
+     "img": "Silêncio total na palavra.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "E cortou. O barista nem tinha percebido.",
+     "img": "Volta a programação normal. O barista enxuga um copo.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Bem-vindo a Pionópolis.",
+     "img": "",
+     "c": true,
+     "a": ""
+    },
+    {
+     "q": "h",
+     "t": "Rafael!",
+     "img": "Ele já está na porta.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Ele não parou. Aquilo não era mensagem. Era chamado.",
+     "img": "A porta balança. A Helena fica sozinha no meio do café.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Pela janela, a van escura passa devagar. Como se já soubesse para onde todos iriam.",
+     "img": "A van cruza a janela da direita para a esquerda. A câmera acompanha até ela sumir.",
+     "c": false,
+     "a": ""
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "titulo": "A cidade inteira viu",
+   "data": "2027-01-02",
+   "hora": "10h",
+   "gancho": "E se todo celular tocasse ao mesmo tempo?",
+   "livro": "págs. 14, 15, 19 e 20: Davi, Maira e o Maestro",
+   "cenarios": "Avenida, praça, banca fechada, sala sem janelas",
+   "pergunta": "O que é a Figueira?",
+   "resposta": "Parte 7: a história volta seis meses.",
+   "luz": "Celulares em azul, parque em sol estourado, sala do Maestro quase preta com vermelho.",
+   "linhas": [
+    {
+     "q": "n",
+     "t": "Na cidade inteira, os celulares vibram.",
+     "img": "A van passa e vemos as janelas dos prédios acendendo em sequência. Mensagens sobem da cidade: \"Você viu isso?\", \"Foi em rede nacional.\", \"Quem fez isso?\"",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Na praça, o Davi assiste de novo. Trinta e poucos anos. Não grita por hábito. Grita por cálculo.",
+     "img": "Davi iluminado pelo celular, com cartazes no chão.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Horas antes, no parque, era ele quem fazia a pergunta.",
+     "img": "Volta para o dia: sol forte, cartazes, gente cansada.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "d",
+     "t": "Um ano! E ninguém responde!",
+     "img": "",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "d",
+     "t": "Você acha que foi falha? Ou acha que alguém ganhou com isso?",
+     "img": "Uma mulher para. Ela olha em volta, com medo de ser vista.",
+     "c": false,
+     "a": "hist05/d1_t0"
+    },
+    {
+     "q": "n",
+     "t": "Uma mulher disse que aquilo não mudava nada.",
+     "img": "Balão da mulher, literal: \"Isso não muda nada.\"",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "d",
+     "t": "Não muda. Se ninguém fizer nada.",
+     "img": "Ela vai embora. Mais devagar do que chegou.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Ali perto, na mureta de uma banca fechada, a Maira. Vinte e seis anos. No celular dela não tem rede social. Tem código.",
+     "img": "Maira de jaqueta azul e mochila vermelha. O código reflete nos óculos.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "De dia, ela tentou entrar. Falhou.",
+     "img": "Tela: acesso negado.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "De noite, ela tem certeza. Não era erro de sistema. Era acesso deliberado.",
+     "img": "Mesma mureta, agora à noite. O código fica verde.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Alguém entrou onde não podia. E saiu deixando a porta entreaberta. De propósito.",
+     "img": "Uma porta desenhada em linhas de código, com uma fresta de luz.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Do outro lado da cidade, décimo sétimo andar. Uma sala sem janelas. Uma luz pisca.",
+     "img": "Corredor longo. A câmera chega por trás de uma cadeira.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Um homem anota uma palavra, uma data, um número. Fecha o caderno. E continua esperando.",
+     "img": "Só as costas e a mão. O rosto nunca aparece. Legenda: MAESTRO III.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Porque adversários têm pressa. Sistemas não.",
+     "img": "A luz do painel apaga.",
+     "c": false,
+     "a": ""
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "titulo": "O pacto",
+   "data": "2027-01-04",
+   "hora": "10h",
+   "gancho": "E se o seu melhor amigo estivesse certo?",
+   "livro": "págs. 20 a 22: a Figueira Velha, seis meses antes",
+   "cenarios": "Bar Figueira Velha (cheio), carro à noite",
+   "pergunta": "O Rafael chega a tempo?",
+   "resposta": "Parte 8: a corrida até a Figueira.",
+   "luz": "Âmbar de bar, quente e baixo. O final corta para vermelho.",
+   "linhas": [
+    {
+     "q": "n",
+     "t": "A Figueira é um bar. Um bar ruim.",
+     "img": "Letreiro piscando, falhando na letra E.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Volta seis meses. Antes do silêncio. Antes do chip. Antes de o Cláudio desaparecer.",
+     "img": "O ventilador do teto gira ao contrário e entra a noite de seis meses antes.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Cerveja derramada, óleo velho, madeira úmida. Ninguém ia lá pela decoração.",
+     "img": "Passeio pelo bar cheio: copos, rádio, gente rindo.",
+     "c": true,
+     "a": ""
+    },
+    {
+     "q": "r",
+     "t": "Você nunca relaxa?",
+     "img": "Os dois na mesa. A cadeira do Cláudio balança.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "Eu relaxo.",
+     "img": "Meio sorriso torto.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "r",
+     "t": "Não parece.",
+     "img": "",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "É que eu gosto de entender onde eu tô.",
+     "img": "",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "O Cláudio nunca entrava num lugar. Ele avaliava o lugar. As saídas. Quem prestava atenção em quê.",
+     "img": "Visão do Cláudio: a câmera varre o bar e marca porta, janela, um homem no balcão.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "Todo mundo vivendo como se nada tivesse acontecido.",
+     "img": "O bar segue em câmera lenta em volta dele.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "r",
+     "t": "Porque é terça-feira.",
+     "img": "",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "É. E é isso que me incomoda.",
+     "img": "",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "O sistema não falha desse jeito. Não de forma tão limpa.",
+     "img": "Ele se inclina. A luz da mesa vira a única luz.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "Eu acho que alguém ganhou quando todo mundo perdeu. E que quem ganhou não quer que ninguém faça essa pergunta.",
+     "img": "Close. O barulho do bar some.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "r",
+     "t": "Então a gente faz.",
+     "img": "O Rafael para de sorrir.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "A gente não para.",
+     "img": "Os copos batem. O som do vidro vira o som de um freio.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Não foi só amizade. Foi pacto.",
+     "img": "Os copos congelados no ar.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Seis meses depois, o Rafael está atrás de um volante. E o sinal está vermelho.",
+     "img": "Volta ao presente: farol vermelho no para-brisa. Ele não freia.",
+     "c": false,
+     "a": ""
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "titulo": "O sedã preto",
+   "data": "2027-01-06",
+   "hora": "18h",
+   "gancho": "E se o mesmo carro virasse todas as esquinas com você?",
+   "livro": "págs. 22 a 24: a perseguição e a volta à Figueira",
+   "cenarios": "Avenida Central, sala de telas, rua do bar, bar abandonado",
+   "pergunta": "É mesmo o Cláudio?",
+   "resposta": "Parte 9: começa no rosto dele.",
+   "luz": "Vermelho e azul de trânsito, verde de tela na sala, quase sem cor no bar.",
+   "linhas": [
+    {
+     "q": "n",
+     "t": "O Rafael respeita até sinal amarelo. Nesta noite, ele está avançando o vermelho.",
+     "img": "Mesmo para-brisa do fim da Parte 7. O carro passa entre dois outros.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "No retrovisor, um sedã preto. Sem pressa. Sem erro.",
+     "img": "Dois faróis no espelho, sempre do mesmo tamanho.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Ele não acelera. Acelerar avisaria que ele percebeu.",
+     "img": "Close do pé quase no acelerador. E parado.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Direita. Esquerda. Direita de novo.",
+     "img": "Vista de cima: os dois carros desenhando o mesmo caminho.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Três quarteirões depois, o sedã ainda está lá. Não era coincidência.",
+     "img": "O carro reaparece na esquina.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "E você? Já olhou o retrovisor hoje?",
+     "img": "O Rafael olha para o espelho, direto para quem assiste.",
+     "c": true,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Num prédio sem endereço em registro nenhum, telas iluminam rostos tensos.",
+     "img": "Mapa da cidade com pontos andando. Letreiro literal: \"O sinal reapareceu na região central.\"",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Um analista amplia o mapa. Setor antigo. A Figueira Velha.",
+     "img": "O zoom do mapa vira o zoom da câmera até a rua do bar.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "A ordem é interceptar antes de qualquer contato. Sem exposição.",
+     "img": "Pontos vermelhos fecham sobre a rua.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "O bar está abandonado. Letreiro apagado. Porta entreaberta. E uma luz fraca lá dentro.",
+     "img": "Mesmo enquadramento da Parte 7, agora morto.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "A rua está vazia demais.",
+     "img": "O Rafael sozinho no meio da rua. Um papel voa.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Ele empurra a porta. O rangido ecoa.",
+     "img": "Por dentro: a silhueta dele na porta, pó na luz.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "Demorou.",
+     "img": "A voz vem do escuro. O Rafael vira. Corta.",
+     "c": false,
+     "a": ""
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "titulo": "Melhor que ela ache isso",
+   "data": "2027-01-08",
+   "hora": "10h",
+   "gancho": "E se quem você ama escolhesse parecer morto?",
+   "livro": "págs. 24 e 25: o reencontro e o chip",
+   "cenarios": "Bar abandonado",
+   "pergunta": "Os dois saem vivos?",
+   "resposta": "Parte 10: a fuga.",
+   "luz": "Bar cinza, com a luz branca do helicóptero varrendo.",
+   "linhas": [
+    {
+     "q": "c",
+     "t": "Demorou.",
+     "img": "Mesmo quadro do fim da Parte 8.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "O Cláudio. Mais magro. Barba de semanas. Mas os olhos eram os mesmos.",
+     "img": "Ele sai da sombra aos poucos: mão, ombro, rosto.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Não teve abraço. Não era o momento.",
+     "img": "Quatro passos. Os dois frente a frente, com a mesa quebrada no meio.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "r",
+     "t": "Você sumiu.",
+     "img": "",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "Eu sei.",
+     "img": "",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "r",
+     "t": "Seis meses.",
+     "img": "",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "Eu sei.",
+     "img": "Ele baixa os olhos.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "r",
+     "t": "A Helena acha que você está morto.",
+     "img": "Corte rápido: a Helena sozinha no café, no mesmo instante.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "Por enquanto, é melhor que ela ache isso.",
+     "img": "Dor no rosto dele por meio segundo.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "E ela? Ninguém perguntou para ela.",
+     "img": "",
+     "c": true,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Um som corta o ar. Helicóptero.",
+     "img": "O pó do teto cai. A luz passa pelas frestas.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "r",
+     "t": "Eles estão vindo.",
+     "img": "",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "Já estavam. Estavam esperando eu me mover.",
+     "img": "Ele não corre. É isso que assusta.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Ele tira algo do bolso. Um chip do tamanho de uma unha.",
+     "img": "Detalhe do chip entre os dedos, com a luz atravessando.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "A prova de que o Confisco foi planejado.",
+     "img": "",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "Não foi falha de sistema. Foi o sistema funcionando exatamente como foi desenhado para funcionar.",
+     "img": "Dentro do chip, em relance: as filas, a Marta, a mãe com o filho.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "E então… a janela estoura.",
+     "img": "Vidro no ar, em câmera lenta. Tela branca.",
+     "c": false,
+     "a": ""
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "titulo": "A senha é ela",
+   "data": "2027-01-10",
+   "hora": "10h",
+   "gancho": "Você deixaria um amigo para trás?",
+   "livro": "págs. 25 a 27: a fuga e o fim do capítulo",
+   "cenarios": "Bar abandonado, beco, trânsito",
+   "pergunta": "E o Cláudio, onde foi parar?",
+   "resposta": "Parte 11: abre o Capítulo 2.",
+   "luz": "Branco estourado nos tiros, preto no beco, vermelho no final.",
+   "linhas": [
+    {
+     "q": "c",
+     "t": "Abaixa!",
+     "img": "Começa nos cacos de vidro ainda no ar. Os dois caem atrás do balcão.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Não foi aviso. Foi tentativa.",
+     "img": "Lascas de madeira. Sem sangue na tela.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "Escuta. Você precisa levar isso.",
+     "img": "O chip apertado na mão do Rafael.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "r",
+     "t": "Não vou te deixar aqui.",
+     "img": "",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "Vai sim.",
+     "img": "",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "Você precisa cuidar dela.",
+     "img": "Os dois no mesmo nível, bem perto.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "Promete.",
+     "img": "O Rafael não consegue responder.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "A senha do chip… é ela. Você vai entender.",
+     "img": "O barulho some só para esta frase.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Ele não entendeu. Não naquele momento.",
+     "img": "",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "c",
+     "t": "Agora!",
+     "img": "Empurrão.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Ele corre. Vira para a esquerda. Beco errado.",
+     "img": "Faróis do sedã na cara dele.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Corta para a direita. Uma porta que o Cláudio já tinha deixado destrancada.",
+     "img": "A porta abre sozinha com o empurrão.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Já tinha deixado. Guarda essa informação.",
+     "img": "Meio segundo parado na fechadura.",
+     "c": true,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Por um segundo, ele olha para trás. O Cláudio está de pé. Mais calmo do que deveria.",
+     "img": "Cláudio de costas para nós, sombras entrando.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Quando invadem o bar, não tem mais ninguém.",
+     "img": "Lanternas em mesas vazias. Letreiro literal: \"Cadê o alvo?\"",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "O Rafael some no trânsito, com uma frase na cabeça. A senha é ela.",
+     "img": "O rosto da Helena num telão da avenida, por cima do carro.",
+     "c": false,
+     "a": ""
+    },
+    {
+     "q": "n",
+     "t": "Ele podia estar carregando uma prova. Ou podia estar carregando uma isca.",
+     "img": "O chip na palma da mão. A luz vermelha do sinal bate nele.",
+     "c": false,
+     "a": ""
+    }
+   ]
+  }
+ ]
+}
