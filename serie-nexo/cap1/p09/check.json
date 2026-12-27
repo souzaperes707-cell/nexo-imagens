@@ -1,0 +1,1458 @@
+{
+ "00c_t0.wav": {
+  "alvo": "Demorou.",
+  "text": " Demoro.",
+  "words": [
+   [
+    " Demoro.",
+    0.0,
+    0.48
+   ]
+  ]
+ },
+ "00c_t1.wav": {
+  "alvo": "Demorou.",
+  "text": " Demoro.",
+  "words": [
+   [
+    " Demoro.",
+    0.0,
+    0.52
+   ]
+  ]
+ },
+ "00c_t2.wav": {
+  "alvo": "Demorou.",
+  "text": " Demoro.",
+  "words": [
+   [
+    " Demoro.",
+    0.0,
+    0.48
+   ]
+  ]
+ },
+ "00c_t3.wav": {
+  "alvo": "Demorou.",
+  "text": " Demoro.",
+  "words": [
+   [
+    " Demoro.",
+    0.0,
+    0.54
+   ]
+  ]
+ },
+ "01n_t0.wav": {
+  "alvo": "O Cláudio. Mais magro. Barba de semanas. Mas os olhos eram os mesmos.",
+  "text": " o cláudio, mais magro, barba de semanas, mas os olhos eram os mesmos.",
+  "words": [
+   [
+    " o",
+    0.0,
+    0.18
+   ],
+   [
+    " cláudio,",
+    0.18,
+    0.78
+   ],
+   [
+    " mais",
+    1.06,
+    1.5
+   ],
+   [
+    " magro,",
+    1.5,
+    2.0
+   ],
+   [
+    " barba",
+    2.32,
+    2.66
+   ],
+   [
+    " de",
+    2.66,
+    2.78
+   ],
+   [
+    " semanas,",
+    2.78,
+    3.14
+   ],
+   [
+    " mas",
+    3.72,
+    4.12
+   ],
+   [
+    " os",
+    4.12,
+    4.32
+   ],
+   [
+    " olhos",
+    4.32,
+    4.62
+   ],
+   [
+    " eram",
+    4.62,
+    5.04
+   ],
+   [
+    " os",
+    5.04,
+    5.24
+   ],
+   [
+    " mesmos.",
+    5.24,
+    5.66
+   ]
+  ]
+ },
+ "01n_t1.wav": {
+  "alvo": "O Cláudio. Mais magro. Barba de semanas. Mas os olhos eram os mesmos.",
+  "text": " o Claudio, mais magro, barba de semanas, mas os ódios eram os mesmos.",
+  "words": [
+   [
+    " o",
+    0.0,
+    0.18
+   ],
+   [
+    " Claudio,",
+    0.18,
+    0.74
+   ],
+   [
+    " mais",
+    1.0,
+    1.34
+   ],
+   [
+    " magro,",
+    1.34,
+    1.84
+   ],
+   [
+    " barba",
+    2.2,
+    2.68
+   ],
+   [
+    " de",
+    2.68,
+    2.8
+   ],
+   [
+    " semanas,",
+    2.8,
+    3.16
+   ],
+   [
+    " mas",
+    3.66,
+    3.94
+   ],
+   [
+    " os",
+    3.94,
+    4.16
+   ],
+   [
+    " ódios",
+    4.16,
+    4.54
+   ],
+   [
+    " eram",
+    4.54,
+    4.86
+   ],
+   [
+    " os",
+    4.86,
+    5.06
+   ],
+   [
+    " mesmos.",
+    5.06,
+    5.52
+   ]
+  ]
+ },
+ "02n_t0.wav": {
+  "alvo": "Não teve abraço. Não era o momento.",
+  "text": " Não teve abraço. Não era o momento.",
+  "words": [
+   [
+    " Não",
+    0.0,
+    0.26
+   ],
+   [
+    " teve",
+    0.26,
+    0.56
+   ],
+   [
+    " abraço.",
+    0.56,
+    1.12
+   ],
+   [
+    " Não",
+    1.76,
+    2.02
+   ],
+   [
+    " era",
+    2.02,
+    2.28
+   ],
+   [
+    " o",
+    2.28,
+    2.38
+   ],
+   [
+    " momento.",
+    2.38,
+    2.64
+   ]
+  ]
+ },
+ "02n_t1.wav": {
+  "alvo": "Não teve abraço. Não era o momento.",
+  "text": " Não teve abraço. Não era o momento.",
+  "words": [
+   [
+    " Não",
+    0.0,
+    0.28
+   ],
+   [
+    " teve",
+    0.28,
+    0.64
+   ],
+   [
+    " abraço.",
+    0.64,
+    1.24
+   ],
+   [
+    " Não",
+    1.92,
+    2.16
+   ],
+   [
+    " era",
+    2.16,
+    2.42
+   ],
+   [
+    " o",
+    2.42,
+    2.52
+   ],
+   [
+    " momento.",
+    2.52,
+    2.8
+   ]
+  ]
+ },
+ "03r_t0.wav": {
+  "alvo": "Você sumiu.",
+  "text": " Você sumiu.",
+  "words": [
+   [
+    " Você",
+    0.0,
+    0.32
+   ],
+   [
+    " sumiu.",
+    0.32,
+    0.82
+   ]
+  ]
+ },
+ "03r_t1.wav": {
+  "alvo": "Você sumiu.",
+  "text": " Você sumiu.",
+  "words": [
+   [
+    " Você",
+    0.0,
+    0.34
+   ],
+   [
+    " sumiu.",
+    0.34,
+    0.82
+   ]
+  ]
+ },
+ "03r_t2.wav": {
+  "alvo": "Você sumiu.",
+  "text": " Você sumiu.",
+  "words": [
+   [
+    " Você",
+    0.0,
+    0.3
+   ],
+   [
+    " sumiu.",
+    0.3,
+    0.82
+   ]
+  ]
+ },
+ "03r_t3.wav": {
+  "alvo": "Você sumiu.",
+  "text": " Você sumiu.",
+  "words": [
+   [
+    " Você",
+    0.0,
+    0.38
+   ],
+   [
+    " sumiu.",
+    0.38,
+    0.9
+   ]
+  ]
+ },
+ "04c_t0.wav": {
+  "alvo": "Eu sei.",
+  "text": " Eu sei.",
+  "words": [
+   [
+    " Eu",
+    0.0,
+    0.2
+   ],
+   [
+    " sei.",
+    0.2,
+    0.48
+   ]
+  ]
+ },
+ "04c_t1.wav": {
+  "alvo": "Eu sei.",
+  "text": " Eu sei.",
+  "words": [
+   [
+    " Eu",
+    0.0,
+    0.2
+   ],
+   [
+    " sei.",
+    0.2,
+    0.5
+   ]
+  ]
+ },
+ "04c_t2.wav": {
+  "alvo": "Eu sei.",
+  "text": " Eu sei.",
+  "words": [
+   [
+    " Eu",
+    0.0,
+    0.26
+   ],
+   [
+    " sei.",
+    0.26,
+    0.58
+   ]
+  ]
+ },
+ "04c_t3.wav": {
+  "alvo": "Eu sei.",
+  "text": " Eu sei.",
+  "words": [
+   [
+    " Eu",
+    0.0,
+    0.24
+   ],
+   [
+    " sei.",
+    0.24,
+    0.52
+   ]
+  ]
+ },
+ "05r_t0.wav": {
+  "alvo": "Seis meses.",
+  "text": " Seis meses.",
+  "words": [
+   [
+    " Seis",
+    0.0,
+    0.5
+   ],
+   [
+    " meses.",
+    0.5,
+    0.78
+   ]
+  ]
+ },
+ "05r_t1.wav": {
+  "alvo": "Seis meses.",
+  "text": " 6 meses.",
+  "words": [
+   [
+    " 6",
+    0.0,
+    0.32
+   ],
+   [
+    " meses.",
+    0.32,
+    0.76
+   ]
+  ]
+ },
+ "05r_t2.wav": {
+  "alvo": "Seis meses.",
+  "text": " 6 meses.",
+  "words": [
+   [
+    " 6",
+    0.0,
+    0.4
+   ],
+   [
+    " meses.",
+    0.4,
+    0.78
+   ]
+  ]
+ },
+ "05r_t3.wav": {
+  "alvo": "Seis meses.",
+  "text": " 6 meses.",
+  "words": [
+   [
+    " 6",
+    0.0,
+    0.42
+   ],
+   [
+    " meses.",
+    0.42,
+    0.74
+   ]
+  ]
+ },
+ "06c_t0.wav": {
+  "alvo": "Eu sei.",
+  "text": " Eu sei.",
+  "words": [
+   [
+    " Eu",
+    0.0,
+    0.2
+   ],
+   [
+    " sei.",
+    0.2,
+    0.48
+   ]
+  ]
+ },
+ "06c_t1.wav": {
+  "alvo": "Eu sei.",
+  "text": " Eu sei.",
+  "words": [
+   [
+    " Eu",
+    0.0,
+    0.2
+   ],
+   [
+    " sei.",
+    0.2,
+    0.5
+   ]
+  ]
+ },
+ "06c_t2.wav": {
+  "alvo": "Eu sei.",
+  "text": " Eu sei.",
+  "words": [
+   [
+    " Eu",
+    0.0,
+    0.26
+   ],
+   [
+    " sei.",
+    0.26,
+    0.58
+   ]
+  ]
+ },
+ "06c_t3.wav": {
+  "alvo": "Eu sei.",
+  "text": " Eu sei.",
+  "words": [
+   [
+    " Eu",
+    0.0,
+    0.24
+   ],
+   [
+    " sei.",
+    0.24,
+    0.52
+   ]
+  ]
+ },
+ "07r_t0.wav": {
+  "alvo": "A Helena acha que você está morto.",
+  "text": " A Helena acha que você está morto.",
+  "words": [
+   [
+    " A",
+    0.0,
+    0.2
+   ],
+   [
+    " Helena",
+    0.2,
+    0.5
+   ],
+   [
+    " acha",
+    0.5,
+    0.9
+   ],
+   [
+    " que",
+    0.9,
+    1.1
+   ],
+   [
+    " você",
+    1.1,
+    1.32
+   ],
+   [
+    " está",
+    1.32,
+    1.62
+   ],
+   [
+    " morto.",
+    1.62,
+    2.2
+   ]
+  ]
+ },
+ "07r_t1.wav": {
+  "alvo": "A Helena acha que você está morto.",
+  "text": " A Helena acha que você está morto.",
+  "words": [
+   [
+    " A",
+    0.0,
+    0.22
+   ],
+   [
+    " Helena",
+    0.22,
+    0.52
+   ],
+   [
+    " acha",
+    0.52,
+    1.04
+   ],
+   [
+    " que",
+    1.04,
+    1.26
+   ],
+   [
+    " você",
+    1.26,
+    1.54
+   ],
+   [
+    " está",
+    1.54,
+    1.82
+   ],
+   [
+    " morto.",
+    1.82,
+    2.4
+   ]
+  ]
+ },
+ "08c_t0.wav": {
+  "alvo": "Por enquanto, é melhor que ela ache isso.",
+  "text": " Por enquanto, é melhor que ela achar isso.",
+  "words": [
+   [
+    " Por",
+    0.0,
+    0.16
+   ],
+   [
+    " enquanto,",
+    0.16,
+    0.6
+   ],
+   [
+    " é",
+    0.72,
+    0.96
+   ],
+   [
+    " melhor",
+    0.96,
+    1.28
+   ],
+   [
+    " que",
+    1.28,
+    1.56
+   ],
+   [
+    " ela",
+    1.56,
+    1.76
+   ],
+   [
+    " achar",
+    1.76,
+    2.24
+   ],
+   [
+    " isso.",
+    2.24,
+    2.5
+   ]
+  ]
+ },
+ "08c_t1.wav": {
+  "alvo": "Por enquanto, é melhor que ela ache isso.",
+  "text": " Por enquanto é melhor que ela achar isso.",
+  "words": [
+   [
+    " Por",
+    0.0,
+    0.18
+   ],
+   [
+    " enquanto",
+    0.18,
+    0.5
+   ],
+   [
+    " é",
+    0.5,
+    0.78
+   ],
+   [
+    " melhor",
+    0.78,
+    1.06
+   ],
+   [
+    " que",
+    1.06,
+    1.34
+   ],
+   [
+    " ela",
+    1.34,
+    1.54
+   ],
+   [
+    " achar",
+    1.54,
+    1.92
+   ],
+   [
+    " isso.",
+    1.92,
+    2.18
+   ]
+  ]
+ },
+ "09n_t0.wav": {
+  "alvo": "E ela? Ninguém perguntou para ela.",
+  "text": " E ela? Ninguém perguntou para ela.",
+  "words": [
+   [
+    " E",
+    0.0,
+    0.24
+   ],
+   [
+    " ela?",
+    0.24,
+    0.5
+   ],
+   [
+    " Ninguém",
+    2.22,
+    2.76
+   ],
+   [
+    " perguntou",
+    2.76,
+    3.3
+   ],
+   [
+    " para",
+    3.3,
+    3.54
+   ],
+   [
+    " ela.",
+    3.54,
+    3.82
+   ]
+  ]
+ },
+ "09n_t1.wav": {
+  "alvo": "E ela? Ninguém perguntou para ela.",
+  "text": " E ela? Ninguém perguntou para ela.",
+  "words": [
+   [
+    " E",
+    0.0,
+    0.24
+   ],
+   [
+    " ela?",
+    0.24,
+    0.5
+   ],
+   [
+    " Ninguém",
+    1.5,
+    1.9
+   ],
+   [
+    " perguntou",
+    1.9,
+    2.52
+   ],
+   [
+    " para",
+    2.52,
+    2.72
+   ],
+   [
+    " ela.",
+    2.72,
+    2.98
+   ]
+  ]
+ },
+ "10n_t0.wav": {
+  "alvo": "Um som corta o ar. Helicóptero.",
+  "text": " Um som corta o ar. Helicóptero.",
+  "words": [
+   [
+    " Um",
+    0.0,
+    0.24
+   ],
+   [
+    " som",
+    0.24,
+    0.54
+   ],
+   [
+    " corta",
+    0.54,
+    1.16
+   ],
+   [
+    " o",
+    1.16,
+    1.24
+   ],
+   [
+    " ar.",
+    1.24,
+    1.44
+   ],
+   [
+    " Helicóptero.",
+    2.42,
+    3.06
+   ]
+  ]
+ },
+ "10n_t1.wav": {
+  "alvo": "Um som corta o ar. Helicóptero.",
+  "text": " Um som corta o ar. Helicóptero.",
+  "words": [
+   [
+    " Um",
+    0.0,
+    0.26
+   ],
+   [
+    " som",
+    0.26,
+    0.48
+   ],
+   [
+    " corta",
+    0.48,
+    1.04
+   ],
+   [
+    " o",
+    1.04,
+    1.12
+   ],
+   [
+    " ar.",
+    1.12,
+    1.36
+   ],
+   [
+    " Helicóptero.",
+    2.22,
+    2.72
+   ]
+  ]
+ },
+ "11r_t0.wav": {
+  "alvo": "Eles estão vindo.",
+  "text": " Eles estão vindo.",
+  "words": [
+   [
+    " Eles",
+    0.0,
+    0.28
+   ],
+   [
+    " estão",
+    0.28,
+    0.6
+   ],
+   [
+    " vindo.",
+    0.6,
+    1.02
+   ]
+  ]
+ },
+ "11r_t1.wav": {
+  "alvo": "Eles estão vindo.",
+  "text": " Eles estão vindo.",
+  "words": [
+   [
+    " Eles",
+    0.0,
+    0.28
+   ],
+   [
+    " estão",
+    0.28,
+    0.6
+   ],
+   [
+    " vindo.",
+    0.6,
+    0.98
+   ]
+  ]
+ },
+ "11r_t2.wav": {
+  "alvo": "Eles estão vindo.",
+  "text": " Eles estão vindo.",
+  "words": [
+   [
+    " Eles",
+    0.0,
+    0.26
+   ],
+   [
+    " estão",
+    0.26,
+    0.6
+   ],
+   [
+    " vindo.",
+    0.6,
+    1.04
+   ]
+  ]
+ },
+ "11r_t3.wav": {
+  "alvo": "Eles estão vindo.",
+  "text": " Eles estão vindo.",
+  "words": [
+   [
+    " Eles",
+    0.0,
+    0.24
+   ],
+   [
+    " estão",
+    0.24,
+    0.62
+   ],
+   [
+    " vindo.",
+    0.62,
+    1.04
+   ]
+  ]
+ },
+ "12c_t0.wav": {
+  "alvo": "Já estavam. Estavam esperando eu me mover.",
+  "text": " Já estavam. Estavam esperando eu me mover.",
+  "words": [
+   [
+    " Já",
+    0.0,
+    0.24
+   ],
+   [
+    " estavam.",
+    0.24,
+    0.74
+   ],
+   [
+    " Estavam",
+    1.16,
+    1.56
+   ],
+   [
+    " esperando",
+    1.56,
+    1.94
+   ],
+   [
+    " eu",
+    1.94,
+    2.32
+   ],
+   [
+    " me",
+    2.32,
+    2.48
+   ],
+   [
+    " mover.",
+    2.48,
+    2.8
+   ]
+  ]
+ },
+ "12c_t1.wav": {
+  "alvo": "Já estavam. Estavam esperando eu me mover.",
+  "text": " Já estavam, estavam esperando, eu me mover.",
+  "words": [
+   [
+    " Já",
+    0.0,
+    0.28
+   ],
+   [
+    " estavam,",
+    0.28,
+    0.9
+   ],
+   [
+    " estavam",
+    1.2,
+    1.62
+   ],
+   [
+    " esperando,",
+    1.62,
+    2.14
+   ],
+   [
+    " eu",
+    2.56,
+    2.66
+   ],
+   [
+    " me",
+    2.66,
+    2.82
+   ],
+   [
+    " mover.",
+    2.82,
+    3.14
+   ]
+  ]
+ },
+ "13n_t0.wav": {
+  "alvo": "Ele tira algo do bolso. Um chip do tamanho de uma unha.",
+  "text": " Ele tira algo do bolso. Um tip do tamanho de uma unha.",
+  "words": [
+   [
+    " Ele",
+    0.0,
+    0.28
+   ],
+   [
+    " tira",
+    0.28,
+    0.68
+   ],
+   [
+    " algo",
+    0.68,
+    0.96
+   ],
+   [
+    " do",
+    0.96,
+    1.12
+   ],
+   [
+    " bolso.",
+    1.12,
+    1.6
+   ],
+   [
+    " Um",
+    2.6,
+    3.22
+   ],
+   [
+    " tip",
+    3.22,
+    3.6
+   ],
+   [
+    " do",
+    3.6,
+    4.28
+   ],
+   [
+    " tamanho",
+    4.28,
+    4.66
+   ],
+   [
+    " de",
+    4.66,
+    4.92
+   ],
+   [
+    " uma",
+    4.92,
+    5.06
+   ],
+   [
+    " unha.",
+    5.06,
+    5.44
+   ]
+  ]
+ },
+ "13n_t1.wav": {
+  "alvo": "Ele tira algo do bolso. Um chip do tamanho de uma unha.",
+  "text": " Ele tira algo do bolso. Um tipe do tamanho de uma unha.",
+  "words": [
+   [
+    " Ele",
+    0.0,
+    0.32
+   ],
+   [
+    " tira",
+    0.32,
+    0.72
+   ],
+   [
+    " algo",
+    0.72,
+    1.06
+   ],
+   [
+    " do",
+    1.06,
+    1.22
+   ],
+   [
+    " bolso.",
+    1.22,
+    1.74
+   ],
+   [
+    " Um",
+    2.9,
+    3.58
+   ],
+   [
+    " tipe",
+    3.58,
+    3.98
+   ],
+   [
+    " do",
+    3.98,
+    4.14
+   ],
+   [
+    " tamanho",
+    4.14,
+    4.44
+   ],
+   [
+    " de",
+    4.44,
+    4.76
+   ],
+   [
+    " uma",
+    4.76,
+    4.9
+   ],
+   [
+    " unha.",
+    4.9,
+    5.3
+   ]
+  ]
+ },
+ "14c_t0.wav": {
+  "alvo": "A prova de que o Confisco foi planejado.",
+  "text": " A prova de que o confisco foi planejado.",
+  "words": [
+   [
+    " A",
+    0.0,
+    0.12
+   ],
+   [
+    " prova",
+    0.12,
+    0.48
+   ],
+   [
+    " de",
+    0.48,
+    0.74
+   ],
+   [
+    " que",
+    0.74,
+    0.88
+   ],
+   [
+    " o",
+    0.88,
+    0.96
+   ],
+   [
+    " confisco",
+    0.96,
+    1.54
+   ],
+   [
+    " foi",
+    1.54,
+    1.8
+   ],
+   [
+    " planejado.",
+    1.8,
+    2.54
+   ]
+  ]
+ },
+ "14c_t1.wav": {
+  "alvo": "A prova de que o Confisco foi planejado.",
+  "text": " A prova de que o confisco foi planejado.",
+  "words": [
+   [
+    " A",
+    0.0,
+    0.2
+   ],
+   [
+    " prova",
+    0.2,
+    0.58
+   ],
+   [
+    " de",
+    0.58,
+    0.86
+   ],
+   [
+    " que",
+    0.86,
+    1.02
+   ],
+   [
+    " o",
+    1.02,
+    1.12
+   ],
+   [
+    " confisco",
+    1.12,
+    1.72
+   ],
+   [
+    " foi",
+    1.72,
+    2.0
+   ],
+   [
+    " planejado.",
+    2.0,
+    2.86
+   ]
+  ]
+ },
+ "15c_t0.wav": {
+  "alvo": "Não foi falha de sistema. Foi o sistema funcionando exatamente como foi desenhado para funcionar.",
+  "text": " Não foi falha de sistema. Foi o sistema funcionando exatamente como foi desenhado para funcionar.",
+  "words": [
+   [
+    " Não",
+    0.0,
+    0.2
+   ],
+   [
+    " foi",
+    0.2,
+    0.42
+   ],
+   [
+    " falha",
+    0.42,
+    0.8
+   ],
+   [
+    " de",
+    0.8,
+    0.9
+   ],
+   [
+    " sistema.",
+    0.9,
+    1.36
+   ],
+   [
+    " Foi",
+    1.62,
+    1.76
+   ],
+   [
+    " o",
+    1.76,
+    1.84
+   ],
+   [
+    " sistema",
+    1.84,
+    2.24
+   ],
+   [
+    " funcionando",
+    2.24,
+    3.06
+   ],
+   [
+    " exatamente",
+    3.06,
+    3.54
+   ],
+   [
+    " como",
+    3.54,
+    4.22
+   ],
+   [
+    " foi",
+    4.22,
+    4.44
+   ],
+   [
+    " desenhado",
+    4.44,
+    5.1
+   ],
+   [
+    " para",
+    5.1,
+    5.38
+   ],
+   [
+    " funcionar.",
+    5.38,
+    6.02
+   ]
+  ]
+ },
+ "15c_t1.wav": {
+  "alvo": "Não foi falha de sistema. Foi o sistema funcionando exatamente como foi desenhado para funcionar.",
+  "text": " Não foi falha de sistema, foi o sistema funcionando exatamente como foi desenhado para funcionar.",
+  "words": [
+   [
+    " Não",
+    0.0,
+    0.2
+   ],
+   [
+    " foi",
+    0.2,
+    0.42
+   ],
+   [
+    " falha",
+    0.42,
+    0.82
+   ],
+   [
+    " de",
+    0.82,
+    0.92
+   ],
+   [
+    " sistema,",
+    0.92,
+    1.4
+   ],
+   [
+    " foi",
+    1.66,
+    1.88
+   ],
+   [
+    " o",
+    1.88,
+    1.96
+   ],
+   [
+    " sistema",
+    1.96,
+    2.32
+   ],
+   [
+    " funcionando",
+    2.32,
+    3.08
+   ],
+   [
+    " exatamente",
+    3.08,
+    3.42
+   ],
+   [
+    " como",
+    3.42,
+    4.04
+   ],
+   [
+    " foi",
+    4.04,
+    4.26
+   ],
+   [
+    " desenhado",
+    4.26,
+    4.82
+   ],
+   [
+    " para",
+    4.82,
+    5.02
+   ],
+   [
+    " funcionar.",
+    5.02,
+    5.6
+   ]
+  ]
+ },
+ "16n_t0.wav": {
+  "alvo": "E então… a janela estoura.",
+  "text": " E então, a janela estoura.",
+  "words": [
+   [
+    " E",
+    0.0,
+    0.24
+   ],
+   [
+    " então,",
+    0.24,
+    0.64
+   ],
+   [
+    " a",
+    1.24,
+    1.48
+   ],
+   [
+    " janela",
+    1.48,
+    1.98
+   ],
+   [
+    " estoura.",
+    1.98,
+    2.56
+   ]
+  ]
+ },
+ "16n_t1.wav": {
+  "alvo": "E então… a janela estoura.",
+  "text": " e então a janela estoura.",
+  "words": [
+   [
+    " e",
+    0.0,
+    0.22
+   ],
+   [
+    " então",
+    0.22,
+    0.58
+   ],
+   [
+    " a",
+    0.58,
+    1.14
+   ],
+   [
+    " janela",
+    1.14,
+    1.62
+   ],
+   [
+    " estoura.",
+    1.62,
+    2.28
+   ]
+  ]
+ }
+}
