@@ -1,0 +1,1583 @@
+{
+ "00n_t0.wav": {
+  "alvo": "Na cidade inteira, os celulares vibram.",
+  "text": " Na cidade inteira, os celulares vibram.",
+  "words": [
+   [
+    " Na",
+    0.0,
+    0.22
+   ],
+   [
+    " cidade",
+    0.22,
+    0.6
+   ],
+   [
+    " inteira,",
+    0.6,
+    1.2
+   ],
+   [
+    " os",
+    1.8,
+    1.92
+   ],
+   [
+    " celulares",
+    1.92,
+    2.48
+   ],
+   [
+    " vibram.",
+    2.48,
+    3.08
+   ]
+  ]
+ },
+ "00n_t1.wav": {
+  "alvo": "Na cidade inteira, os celulares vibram.",
+  "text": " Na cidade inteira, os celulares vibram.",
+  "words": [
+   [
+    " Na",
+    0.0,
+    0.26
+   ],
+   [
+    " cidade",
+    0.26,
+    0.8
+   ],
+   [
+    " inteira,",
+    0.8,
+    1.56
+   ],
+   [
+    " os",
+    2.16,
+    2.26
+   ],
+   [
+    " celulares",
+    2.26,
+    2.88
+   ],
+   [
+    " vibram.",
+    2.88,
+    3.56
+   ]
+  ]
+ },
+ "01n_t0.wav": {
+  "alvo": "Na praça, o Davi assiste de novo. Trinta e poucos anos. Não grita por hábito. Grita por cálculo.",
+  "text": " Na praça, o Davi assiste de novo. 30 e poucos anos. Não grita por hábito. Grita por cálculo.",
+  "words": [
+   [
+    " Na",
+    0.0,
+    0.24
+   ],
+   [
+    " praça,",
+    0.24,
+    0.84
+   ],
+   [
+    " o",
+    1.26,
+    1.34
+   ],
+   [
+    " Davi",
+    1.34,
+    1.68
+   ],
+   [
+    " assiste",
+    1.68,
+    2.18
+   ],
+   [
+    " de",
+    2.18,
+    2.24
+   ],
+   [
+    " novo.",
+    2.24,
+    2.54
+   ],
+   [
+    " 30",
+    3.38,
+    3.7
+   ],
+   [
+    " e",
+    3.7,
+    3.9
+   ],
+   [
+    " poucos",
+    3.9,
+    4.28
+   ],
+   [
+    " anos.",
+    4.28,
+    4.54
+   ],
+   [
+    " Não",
+    5.18,
+    5.42
+   ],
+   [
+    " grita",
+    5.42,
+    5.8
+   ],
+   [
+    " por",
+    5.8,
+    5.98
+   ],
+   [
+    " hábito.",
+    5.98,
+    6.36
+   ],
+   [
+    " Grita",
+    6.92,
+    7.38
+   ],
+   [
+    " por",
+    7.38,
+    7.58
+   ],
+   [
+    " cálculo.",
+    7.58,
+    8.04
+   ]
+  ]
+ },
+ "01n_t1.wav": {
+  "alvo": "Na praça, o Davi assiste de novo. Trinta e poucos anos. Não grita por hábito. Grita por cálculo.",
+  "text": " Na praça, o Davi assiste de novo. Trinta e poucos anos. Não grita por hábito. Grita por cálculo.",
+  "words": [
+   [
+    " Na",
+    0.0,
+    0.24
+   ],
+   [
+    " praça,",
+    0.24,
+    0.8
+   ],
+   [
+    " o",
+    1.18,
+    1.3
+   ],
+   [
+    " Davi",
+    1.3,
+    1.74
+   ],
+   [
+    " assiste",
+    1.74,
+    2.3
+   ],
+   [
+    " de",
+    2.3,
+    2.38
+   ],
+   [
+    " novo.",
+    2.38,
+    2.76
+   ],
+   [
+    " Trinta",
+    3.62,
+    3.94
+   ],
+   [
+    " e",
+    3.94,
+    4.1
+   ],
+   [
+    " poucos",
+    4.1,
+    4.44
+   ],
+   [
+    " anos.",
+    4.44,
+    4.68
+   ],
+   [
+    " Não",
+    6.2,
+    6.64
+   ],
+   [
+    " grita",
+    6.64,
+    7.06
+   ],
+   [
+    " por",
+    7.06,
+    7.28
+   ],
+   [
+    " hábito.",
+    7.28,
+    7.64
+   ],
+   [
+    " Grita",
+    8.16,
+    8.68
+   ],
+   [
+    " por",
+    8.68,
+    8.96
+   ],
+   [
+    " cálculo.",
+    8.96,
+    9.46
+   ]
+  ]
+ },
+ "02n_t0.wav": {
+  "alvo": "Horas antes, no parque, era ele quem fazia a pergunta.",
+  "text": " Horas antes, no parque, era ele quem fazia a pergunta.",
+  "words": [
+   [
+    " Horas",
+    0.0,
+    0.5
+   ],
+   [
+    " antes,",
+    0.5,
+    0.78
+   ],
+   [
+    " no",
+    1.14,
+    1.28
+   ],
+   [
+    " parque,",
+    1.28,
+    1.78
+   ],
+   [
+    " era",
+    1.96,
+    2.3
+   ],
+   [
+    " ele",
+    2.3,
+    2.6
+   ],
+   [
+    " quem",
+    2.6,
+    2.78
+   ],
+   [
+    " fazia",
+    2.78,
+    3.24
+   ],
+   [
+    " a",
+    3.24,
+    3.3
+   ],
+   [
+    " pergunta.",
+    3.3,
+    3.58
+   ]
+  ]
+ },
+ "02n_t1.wav": {
+  "alvo": "Horas antes, no parque, era ele quem fazia a pergunta.",
+  "text": " Horas antes, no parque, era ele quem fazia a pergunta.",
+  "words": [
+   [
+    " Horas",
+    0.0,
+    0.44
+   ],
+   [
+    " antes,",
+    0.44,
+    0.74
+   ],
+   [
+    " no",
+    1.12,
+    1.28
+   ],
+   [
+    " parque,",
+    1.28,
+    1.82
+   ],
+   [
+    " era",
+    2.04,
+    2.32
+   ],
+   [
+    " ele",
+    2.32,
+    2.64
+   ],
+   [
+    " quem",
+    2.64,
+    2.84
+   ],
+   [
+    " fazia",
+    2.84,
+    3.28
+   ],
+   [
+    " a",
+    3.28,
+    3.32
+   ],
+   [
+    " pergunta.",
+    3.32,
+    3.6
+   ]
+  ]
+ },
+ "03d_t0.wav": {
+  "alvo": "Um ano! E ninguém responde!",
+  "text": " um ano e ninguém responde.",
+  "words": [
+   [
+    " um",
+    0.0,
+    0.44
+   ],
+   [
+    " ano",
+    0.44,
+    0.8
+   ],
+   [
+    " e",
+    0.8,
+    1.46
+   ],
+   [
+    " ninguém",
+    1.46,
+    1.7
+   ],
+   [
+    " responde.",
+    1.7,
+    2.48
+   ]
+  ]
+ },
+ "03d_t1.wav": {
+  "alvo": "Um ano! E ninguém responde!",
+  "text": " um ano e ninguém responde.",
+  "words": [
+   [
+    " um",
+    0.0,
+    0.24
+   ],
+   [
+    " ano",
+    0.24,
+    0.56
+   ],
+   [
+    " e",
+    0.56,
+    1.2
+   ],
+   [
+    " ninguém",
+    1.2,
+    1.46
+   ],
+   [
+    " responde.",
+    1.46,
+    2.26
+   ]
+  ]
+ },
+ "05n_t0.wav": {
+  "alvo": "Uma mulher disse que aquilo não mudava nada.",
+  "text": " Uma mulher disse que aquilo não mudava nada.",
+  "words": [
+   [
+    " Uma",
+    0.0,
+    0.24
+   ],
+   [
+    " mulher",
+    0.24,
+    0.56
+   ],
+   [
+    " disse",
+    0.56,
+    0.92
+   ],
+   [
+    " que",
+    0.92,
+    1.12
+   ],
+   [
+    " aquilo",
+    1.12,
+    1.44
+   ],
+   [
+    " não",
+    1.44,
+    1.72
+   ],
+   [
+    " mudava",
+    1.72,
+    2.2
+   ],
+   [
+    " nada.",
+    2.2,
+    2.46
+   ]
+  ]
+ },
+ "05n_t1.wav": {
+  "alvo": "Uma mulher disse que aquilo não mudava nada.",
+  "text": " Uma mulher disse que aquilo não mudava nada.",
+  "words": [
+   [
+    " Uma",
+    0.0,
+    0.24
+   ],
+   [
+    " mulher",
+    0.24,
+    0.56
+   ],
+   [
+    " disse",
+    0.56,
+    0.94
+   ],
+   [
+    " que",
+    0.94,
+    1.16
+   ],
+   [
+    " aquilo",
+    1.16,
+    1.5
+   ],
+   [
+    " não",
+    1.5,
+    1.72
+   ],
+   [
+    " mudava",
+    1.72,
+    2.18
+   ],
+   [
+    " nada.",
+    2.18,
+    2.42
+   ]
+  ]
+ },
+ "06d_t0.wav": {
+  "alvo": "Não muda. Se ninguém fizer nada.",
+  "text": " Não muda. Se ninguém fizer nada.",
+  "words": [
+   [
+    " Não",
+    0.0,
+    0.42
+   ],
+   [
+    " muda.",
+    0.42,
+    1.06
+   ],
+   [
+    " Se",
+    1.5,
+    1.94
+   ],
+   [
+    " ninguém",
+    1.94,
+    2.36
+   ],
+   [
+    " fizer",
+    2.36,
+    2.86
+   ],
+   [
+    " nada.",
+    2.86,
+    3.3
+   ]
+  ]
+ },
+ "06d_t1.wav": {
+  "alvo": "Não muda. Se ninguém fizer nada.",
+  "text": " Não muda. Se ninguém fizer nada.",
+  "words": [
+   [
+    " Não",
+    0.0,
+    0.28
+   ],
+   [
+    " muda.",
+    0.28,
+    0.84
+   ],
+   [
+    " Se",
+    1.26,
+    1.64
+   ],
+   [
+    " ninguém",
+    1.64,
+    1.94
+   ],
+   [
+    " fizer",
+    1.94,
+    2.26
+   ],
+   [
+    " nada.",
+    2.26,
+    2.64
+   ]
+  ]
+ },
+ "07n_t0.wav": {
+  "alvo": "Ali perto, na mureta de uma banca fechada, a Maira. Vinte e seis anos. No celular dela não tem rede social. Tem código.",
+  "text": " ali perto, na amoreta de uma banca fechada, a Maíra. 26 anos. No celular dela, não tem rede social. Tem código.",
+  "words": [
+   [
+    " ali",
+    0.0,
+    0.38
+   ],
+   [
+    " perto,",
+    0.38,
+    0.78
+   ],
+   [
+    " na",
+    1.14,
+    1.32
+   ],
+   [
+    " amoreta",
+    1.32,
+    1.74
+   ],
+   [
+    " de",
+    1.74,
+    1.86
+   ],
+   [
+    " uma",
+    1.86,
+    2.0
+   ],
+   [
+    " banca",
+    2.0,
+    2.32
+   ],
+   [
+    " fechada,",
+    2.32,
+    2.86
+   ],
+   [
+    " a",
+    3.1,
+    3.18
+   ],
+   [
+    " Maíra.",
+    3.18,
+    3.58
+   ],
+   [
+    " 26",
+    4.48,
+    5.1
+   ],
+   [
+    " anos.",
+    5.1,
+    5.56
+   ],
+   [
+    " No",
+    6.68,
+    6.88
+   ],
+   [
+    " celular",
+    6.88,
+    7.32
+   ],
+   [
+    " dela,",
+    7.32,
+    7.64
+   ],
+   [
+    " não",
+    7.92,
+    8.06
+   ],
+   [
+    " tem",
+    8.06,
+    8.3
+   ],
+   [
+    " rede",
+    8.3,
+    8.58
+   ],
+   [
+    " social.",
+    8.58,
+    8.86
+   ],
+   [
+    " Tem",
+    9.58,
+    9.78
+   ],
+   [
+    " código.",
+    9.78,
+    10.18
+   ]
+  ]
+ },
+ "07n_t1.wav": {
+  "alvo": "Ali perto, na mureta de uma banca fechada, a Maira. Vinte e seis anos. No celular dela não tem rede social. Tem código.",
+  "text": " Ali perto, na mureta de uma banca fechada, a Mayra, 26 anos. No celular dela, não tem rede social. Tem código.",
+  "words": [
+   [
+    " Ali",
+    0.0,
+    0.36
+   ],
+   [
+    " perto,",
+    0.36,
+    0.78
+   ],
+   [
+    " na",
+    1.14,
+    1.34
+   ],
+   [
+    " mureta",
+    1.34,
+    1.76
+   ],
+   [
+    " de",
+    1.76,
+    1.88
+   ],
+   [
+    " uma",
+    1.88,
+    2.02
+   ],
+   [
+    " banca",
+    2.02,
+    2.3
+   ],
+   [
+    " fechada,",
+    2.3,
+    2.82
+   ],
+   [
+    " a",
+    3.22,
+    3.28
+   ],
+   [
+    " Mayra,",
+    3.28,
+    3.72
+   ],
+   [
+    " 26",
+    4.2,
+    4.74
+   ],
+   [
+    " anos.",
+    4.74,
+    5.12
+   ],
+   [
+    " No",
+    6.0,
+    6.14
+   ],
+   [
+    " celular",
+    6.14,
+    6.56
+   ],
+   [
+    " dela,",
+    6.56,
+    6.9
+   ],
+   [
+    " não",
+    7.26,
+    7.38
+   ],
+   [
+    " tem",
+    7.38,
+    7.58
+   ],
+   [
+    " rede",
+    7.58,
+    7.84
+   ],
+   [
+    " social.",
+    7.84,
+    8.12
+   ],
+   [
+    " Tem",
+    8.98,
+    9.22
+   ],
+   [
+    " código.",
+    9.22,
+    9.58
+   ]
+  ]
+ },
+ "08n_t0.wav": {
+  "alvo": "De dia, ela tentou entrar. Falhou.",
+  "text": " De dia, ela tentou entrar. Falhou.",
+  "words": [
+   [
+    " De",
+    0.0,
+    0.24
+   ],
+   [
+    " dia,",
+    0.24,
+    0.58
+   ],
+   [
+    " ela",
+    1.1,
+    1.38
+   ],
+   [
+    " tentou",
+    1.38,
+    1.8
+   ],
+   [
+    " entrar.",
+    1.8,
+    2.2
+   ],
+   [
+    " Falhou.",
+    3.06,
+    3.78
+   ]
+  ]
+ },
+ "08n_t1.wav": {
+  "alvo": "De dia, ela tentou entrar. Falhou.",
+  "text": " de dia, ela tentou entrar. Falhou!",
+  "words": [
+   [
+    " de",
+    0.0,
+    0.26
+   ],
+   [
+    " dia,",
+    0.26,
+    0.64
+   ],
+   [
+    " ela",
+    0.98,
+    1.28
+   ],
+   [
+    " tentou",
+    1.28,
+    1.68
+   ],
+   [
+    " entrar.",
+    1.68,
+    2.04
+   ],
+   [
+    " Falhou!",
+    2.8,
+    3.38
+   ]
+  ]
+ },
+ "09n_t0.wav": {
+  "alvo": "De noite, ela tem certeza. Não era erro de sistema. Era acesso deliberado.",
+  "text": " de noite, ela tem certeza. Não era erro de sistema, era acesso deliberado.",
+  "words": [
+   [
+    " de",
+    0.0,
+    0.24
+   ],
+   [
+    " noite,",
+    0.24,
+    0.62
+   ],
+   [
+    " ela",
+    1.04,
+    1.36
+   ],
+   [
+    " tem",
+    1.36,
+    1.58
+   ],
+   [
+    " certeza.",
+    1.58,
+    2.16
+   ],
+   [
+    " Não",
+    3.18,
+    3.62
+   ],
+   [
+    " era",
+    3.62,
+    3.84
+   ],
+   [
+    " erro",
+    3.84,
+    4.16
+   ],
+   [
+    " de",
+    4.16,
+    4.32
+   ],
+   [
+    " sistema,",
+    4.32,
+    4.78
+   ],
+   [
+    " era",
+    5.2,
+    5.38
+   ],
+   [
+    " acesso",
+    5.38,
+    5.82
+   ],
+   [
+    " deliberado.",
+    5.82,
+    6.62
+   ]
+  ]
+ },
+ "09n_t1.wav": {
+  "alvo": "De noite, ela tem certeza. Não era erro de sistema. Era acesso deliberado.",
+  "text": " De noite, ela tem certeza. Não era erro de sistema. Era acesso deliberado.",
+  "words": [
+   [
+    " De",
+    0.0,
+    0.26
+   ],
+   [
+    " noite,",
+    0.26,
+    0.58
+   ],
+   [
+    " ela",
+    0.86,
+    1.04
+   ],
+   [
+    " tem",
+    1.04,
+    1.22
+   ],
+   [
+    " certeza.",
+    1.22,
+    1.76
+   ],
+   [
+    " Não",
+    2.58,
+    2.82
+   ],
+   [
+    " era",
+    2.82,
+    3.02
+   ],
+   [
+    " erro",
+    3.02,
+    3.3
+   ],
+   [
+    " de",
+    3.3,
+    3.46
+   ],
+   [
+    " sistema.",
+    3.46,
+    3.88
+   ],
+   [
+    " Era",
+    4.68,
+    4.9
+   ],
+   [
+    " acesso",
+    4.9,
+    5.22
+   ],
+   [
+    " deliberado.",
+    5.22,
+    5.92
+   ]
+  ]
+ },
+ "10n_t0.wav": {
+  "alvo": "Alguém entrou onde não podia. E saiu deixando a porta entreaberta. De propósito.",
+  "text": " Alguém entrou onde não podia e saiu deixando a porta entre aberta, de propósito.",
+  "words": [
+   [
+    " Alguém",
+    0.0,
+    0.58
+   ],
+   [
+    " entrou",
+    0.58,
+    1.08
+   ],
+   [
+    " onde",
+    1.08,
+    1.5
+   ],
+   [
+    " não",
+    1.5,
+    1.76
+   ],
+   [
+    " podia",
+    1.76,
+    2.22
+   ],
+   [
+    " e",
+    2.22,
+    3.24
+   ],
+   [
+    " saiu",
+    3.24,
+    3.68
+   ],
+   [
+    " deixando",
+    3.68,
+    4.28
+   ],
+   [
+    " a",
+    4.28,
+    4.44
+   ],
+   [
+    " porta",
+    4.44,
+    4.9
+   ],
+   [
+    " entre",
+    4.9,
+    5.3
+   ],
+   [
+    " aberta,",
+    5.3,
+    5.84
+   ],
+   [
+    " de",
+    6.24,
+    6.48
+   ],
+   [
+    " propósito.",
+    6.48,
+    7.08
+   ]
+  ]
+ },
+ "10n_t1.wav": {
+  "alvo": "Alguém entrou onde não podia. E saiu deixando a porta entreaberta. De propósito.",
+  "text": " Alguém entrou onde não podia e saiu deixando a porta entre aberta. De propósito.",
+  "words": [
+   [
+    " Alguém",
+    0.0,
+    0.58
+   ],
+   [
+    " entrou",
+    0.58,
+    1.16
+   ],
+   [
+    " onde",
+    1.16,
+    1.52
+   ],
+   [
+    " não",
+    1.52,
+    1.78
+   ],
+   [
+    " podia",
+    1.78,
+    2.3
+   ],
+   [
+    " e",
+    2.3,
+    3.14
+   ],
+   [
+    " saiu",
+    3.14,
+    3.6
+   ],
+   [
+    " deixando",
+    3.6,
+    4.24
+   ],
+   [
+    " a",
+    4.24,
+    4.38
+   ],
+   [
+    " porta",
+    4.38,
+    4.74
+   ],
+   [
+    " entre",
+    4.74,
+    5.06
+   ],
+   [
+    " aberta.",
+    5.06,
+    5.64
+   ],
+   [
+    " De",
+    6.26,
+    6.58
+   ],
+   [
+    " propósito.",
+    6.58,
+    7.28
+   ]
+  ]
+ },
+ "11n_t0.wav": {
+  "alvo": "Do outro lado da cidade, décimo sétimo andar. Uma sala sem janelas. Uma luz pisca.",
+  "text": " do outro lado da cidade, 17º andar. Uma sala sem janelas. Uma luz pisca.",
+  "words": [
+   [
+    " do",
+    0.0,
+    0.22
+   ],
+   [
+    " outro",
+    0.22,
+    0.54
+   ],
+   [
+    " lado",
+    0.54,
+    0.82
+   ],
+   [
+    " da",
+    0.82,
+    1.02
+   ],
+   [
+    " cidade,",
+    1.02,
+    1.46
+   ],
+   [
+    " 17º",
+    1.94,
+    3.04
+   ],
+   [
+    " andar.",
+    3.04,
+    3.32
+   ],
+   [
+    " Uma",
+    4.18,
+    4.36
+   ],
+   [
+    " sala",
+    4.36,
+    4.72
+   ],
+   [
+    " sem",
+    4.72,
+    5.02
+   ],
+   [
+    " janelas.",
+    5.02,
+    5.52
+   ],
+   [
+    " Uma",
+    6.32,
+    6.54
+   ],
+   [
+    " luz",
+    6.54,
+    6.76
+   ],
+   [
+    " pisca.",
+    6.76,
+    7.26
+   ]
+  ]
+ },
+ "11n_t1.wav": {
+  "alvo": "Do outro lado da cidade, décimo sétimo andar. Uma sala sem janelas. Uma luz pisca.",
+  "text": " do outro lado da cidade, 17 Mandar. Uma sala sem janelas. Uma luz pisca.",
+  "words": [
+   [
+    " do",
+    0.0,
+    0.26
+   ],
+   [
+    " outro",
+    0.26,
+    0.58
+   ],
+   [
+    " lado",
+    0.58,
+    0.92
+   ],
+   [
+    " da",
+    0.92,
+    1.14
+   ],
+   [
+    " cidade,",
+    1.14,
+    1.6
+   ],
+   [
+    " 17",
+    2.02,
+    2.84
+   ],
+   [
+    " Mandar.",
+    2.84,
+    3.46
+   ],
+   [
+    " Uma",
+    4.18,
+    4.4
+   ],
+   [
+    " sala",
+    4.4,
+    4.74
+   ],
+   [
+    " sem",
+    4.74,
+    5.02
+   ],
+   [
+    " janelas.",
+    5.02,
+    5.5
+   ],
+   [
+    " Uma",
+    6.54,
+    6.76
+   ],
+   [
+    " luz",
+    6.76,
+    7.02
+   ],
+   [
+    " pisca.",
+    7.02,
+    7.52
+   ]
+  ]
+ },
+ "12n_t0.wav": {
+  "alvo": "Um homem anota uma palavra, uma data, um número. Fecha o caderno. E continua esperando.",
+  "text": " Um homem anota uma palavra, uma data, um número, fecha o caderno e continua esperando.",
+  "words": [
+   [
+    " Um",
+    0.0,
+    0.24
+   ],
+   [
+    " homem",
+    0.24,
+    0.52
+   ],
+   [
+    " anota",
+    0.52,
+    1.0
+   ],
+   [
+    " uma",
+    1.0,
+    1.18
+   ],
+   [
+    " palavra,",
+    1.18,
+    1.64
+   ],
+   [
+    " uma",
+    2.14,
+    2.28
+   ],
+   [
+    " data,",
+    2.28,
+    2.66
+   ],
+   [
+    " um",
+    3.08,
+    3.2
+   ],
+   [
+    " número,",
+    3.2,
+    3.6
+   ],
+   [
+    " fecha",
+    4.0,
+    4.3
+   ],
+   [
+    " o",
+    4.3,
+    4.4
+   ],
+   [
+    " caderno",
+    4.4,
+    5.28
+   ],
+   [
+    " e",
+    5.28,
+    5.5
+   ],
+   [
+    " continua",
+    5.5,
+    6.06
+   ],
+   [
+    " esperando.",
+    6.06,
+    6.5
+   ]
+  ]
+ },
+ "12n_t1.wav": {
+  "alvo": "Um homem anota uma palavra, uma data, um número. Fecha o caderno. E continua esperando.",
+  "text": " Um homem anota uma palavra, uma data, um número, fecha o caderno e continue esperando.",
+  "words": [
+   [
+    " Um",
+    0.0,
+    0.22
+   ],
+   [
+    " homem",
+    0.22,
+    0.54
+   ],
+   [
+    " anota",
+    0.54,
+    1.08
+   ],
+   [
+    " uma",
+    1.08,
+    1.28
+   ],
+   [
+    " palavra,",
+    1.28,
+    1.8
+   ],
+   [
+    " uma",
+    2.18,
+    2.3
+   ],
+   [
+    " data,",
+    2.3,
+    2.68
+   ],
+   [
+    " um",
+    3.14,
+    3.28
+   ],
+   [
+    " número,",
+    3.28,
+    3.7
+   ],
+   [
+    " fecha",
+    4.14,
+    4.68
+   ],
+   [
+    " o",
+    4.68,
+    4.8
+   ],
+   [
+    " caderno",
+    4.8,
+    5.62
+   ],
+   [
+    " e",
+    5.62,
+    5.9
+   ],
+   [
+    " continue",
+    5.9,
+    6.4
+   ],
+   [
+    " esperando.",
+    6.4,
+    6.9
+   ]
+  ]
+ },
+ "13n_t0.wav": {
+  "alvo": "Porque adversários têm pressa. Sistemas não.",
+  "text": " Por que adversários têm pressa? Sistemas não.",
+  "words": [
+   [
+    " Por",
+    0.0,
+    0.22
+   ],
+   [
+    " que",
+    0.22,
+    0.46
+   ],
+   [
+    " adversários",
+    0.46,
+    1.16
+   ],
+   [
+    " têm",
+    1.16,
+    1.36
+   ],
+   [
+    " pressa?",
+    1.36,
+    1.88
+   ],
+   [
+    " Sistemas",
+    2.4,
+    3.0
+   ],
+   [
+    " não.",
+    3.0,
+    3.26
+   ]
+  ]
+ },
+ "13n_t1.wav": {
+  "alvo": "Porque adversários têm pressa. Sistemas não.",
+  "text": " Porque adversários têm pressa. Sistemas não.",
+  "words": [
+   [
+    " Porque",
+    0.0,
+    0.38
+   ],
+   [
+    " adversários",
+    0.38,
+    1.18
+   ],
+   [
+    " têm",
+    1.18,
+    1.38
+   ],
+   [
+    " pressa.",
+    1.38,
+    1.96
+   ],
+   [
+    " Sistemas",
+    2.38,
+    3.02
+   ],
+   [
+    " não.",
+    3.02,
+    3.28
+   ]
+  ]
+ }
+}
