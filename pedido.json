@@ -1,22 +1,161 @@
 {
- "nando": [
+ "narrador_serie": [
   [
-   "Conheço.",
-   0.6,
-   0.35,
-   0.94,
+   "Pionópolis. Uma cidade como a sua.",
+   0.5,
+   0.42,
+   0.96,
    0,
-   "nariz",
+   "fundo",
+   0.35
+  ],
+  [
+   "Gente que acorda cedo, paga conta, e confia no número que vê na tela.",
+   0.5,
+   0.42,
+   0.97,
+   0,
+   "",
+   0.4
+  ],
+  [
+   "Até que, às vinte e três e quarenta e sete, o dinheiro de todo mundo deixou de existir.",
+   0.55,
+   0.42,
+   0.95,
+   0,
+   "curto",
+   0.4
+  ],
+  [
+   "O dinheiro de todo mundo sumiu.",
+   0.55,
+   0.42,
+   0.95,
+   0,
+   "",
+   0.4
+  ],
+  [
+   "Helena. Oito anos lendo o que mandavam.",
+   0.5,
+   0.42,
+   0.98,
+   0,
+   "",
+   0.2
+  ],
+  [
+   "Rafael. O estrategista.",
+   0.5,
+   0.42,
+   0.98,
+   0,
+   "",
+   0.2
+  ],
+  [
+   "Maíra. A ráquer.",
+   0.5,
+   0.42,
+   0.98,
+   0,
+   "",
+   0.2
+  ],
+  [
+   "Nando. O mecânico.",
+   0.5,
+   0.42,
+   0.98,
+   0,
+   "",
+   0.2
+  ],
+  [
+   "Vargas. O militar.",
+   0.5,
+   0.42,
+   0.98,
+   0,
+   "",
+   0.2
+  ],
+  [
+   "Davi. A voz da rua.",
+   0.5,
+   0.42,
+   0.98,
+   0,
+   "",
+   0.2
+  ],
+  [
+   "Nékso. Primeira temporada.",
+   0.55,
+   0.42,
+   0.96,
+   0,
+   "fundo",
+   0.3
+  ],
+  [
+   "Estreia dia doze de janeiro, às oito e trinta e cinco da noite.",
+   0.55,
+   0.42,
+   0.97,
+   0,
+   "",
+   0.3
+  ],
+  [
+   "Toda terça, um episódio novo.",
+   0.5,
+   0.42,
+   0.97,
+   0,
+   "",
+   0.3
+  ]
+ ],
+ "helena": [
+  [
+   "Ele me avisou.",
+   0.75,
+   0.3,
+   0.93,
+   -1,
+   "fundo",
+   0.7
+  ],
+  [
+   "E eu achei que era drama.",
+   0.8,
+   0.3,
+   0.92,
+   -1,
+   "",
    0.5
   ],
   [
-   "Conhêsso.",
-   0.6,
-   0.35,
-   0.94,
+   "Nós estamos aqui.",
+   0.65,
+   0.38,
+   0.96,
    0,
-   "nariz",
-   0.5
+   "",
+   0.3
+  ]
+ ],
+ "davi": [
+  [
+   "E nós vamos conseguir.",
+   0.7,
+   0.38,
+   0.98,
+   0,
+   "curto",
+   0.3
   ]
  ]
 }
