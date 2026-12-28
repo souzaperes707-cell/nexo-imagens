@@ -40,6 +40,7 @@ function torso(P,n){const id='t'+(++uid);let s=`<clipPath id="${id}"><rect x="-7
  if(n==='rafael')s+=`<rect x="60" y="-270" width="22" height="110" rx="4" fill="#9aa3ad" ${S(4)}/><path d="M-22 -338 l22 24 l22 -24" fill="none" ${S(4)}/><path d="M-10 -280 q10 6 20 0 M-30 -220 q12 6 24 0" stroke="#b9c2cc" stroke-width="3" fill="none"/>`;
  if(n==='pai')s+=`<path d="M-22 -338 l22 30 l22 -30" fill="#e8e8e8" ${S(4)}/>`;
  if(n==='filho')s+=`<g transform="rotate(-6)"><rect x="-30" y="-290" width="60" height="70" rx="6" fill="#f2d46b" ${S(4)}/><path d="M-30 -270 h60" ${S(3)}/></g>`;
+ if(n==='barista')s+=`<path d="M-46 -290 h92 v134 h-92z" fill="#efe6d2" ${S(4)}/><path d="M-46 -290 L-30 -336 M46 -290 L30 -336" ${S(5)} fill="none"/>`;
  if(n==='aposentado')s+=`<rect x="-24" y="-338" width="48" height="178" fill="${P.roupa2}"/><path d="M-24 -338 v178 M24 -338 v178" ${S(3)}/><circle cx="34" cy="-280" r="4" fill="${OL}"/><circle cx="34" cy="-240" r="4" fill="${OL}"/>`;
  return s+`<g clip-path="url(#${id})"><path d="M22 -345 q26 90 6 200 h60 v-200z" fill="#0a0a28" opacity=".26"/><path d="M-72 -345 h150 v26 q-75 22 -150 0z" fill="#0a0a28" opacity=".22"/></g><rect x="-72" y="-338" width="144" height="182" rx="34" fill="none" ${S()}/>`}
 function arm(P,s,p){const x=s*66,d={baixo:`M${x} -322 q${s*24} 60 ${s*22} 128`,frente:`M${x} -322 q${s*20} 70 ${-s*20} 110`}[p],e={baixo:[s*88,-194],frente:[x-s*66,-212]}[p];
