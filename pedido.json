@@ -1,161 +1,144 @@
 {
  "narrador_serie": [
   [
-   "Pionópolis. Uma cidade como a sua.",
-   0.5,
-   0.42,
-   0.96,
-   0,
-   "fundo",
-   0.35
-  ],
-  [
-   "Gente que acorda cedo, paga conta, e confia no número que vê na tela.",
-   0.5,
-   0.42,
-   0.97,
-   0,
-   "",
-   0.4
-  ],
-  [
-   "Até que, às vinte e três e quarenta e sete, o dinheiro de todo mundo deixou de existir.",
-   0.55,
-   0.42,
-   0.95,
+   "Numa noite, sumiu o dinheiro de uma cidade inteira.",
+   0.7,
+   0.36,
+   1.03,
    0,
    "curto",
-   0.4
-  ],
-  [
-   "O dinheiro de todo mundo sumiu.",
-   0.55,
-   0.42,
-   0.95,
-   0,
-   "",
-   0.4
-  ],
-  [
-   "Helena. Oito anos lendo o que mandavam.",
-   0.5,
-   0.42,
-   0.98,
-   0,
-   "",
-   0.2
-  ],
-  [
-   "Rafael. O estrategista.",
-   0.5,
-   0.42,
-   0.98,
-   0,
-   "",
-   0.2
-  ],
-  [
-   "Maíra. A ráquer.",
-   0.5,
-   0.42,
-   0.98,
-   0,
-   "",
-   0.2
-  ],
-  [
-   "Nando. O mecânico.",
-   0.5,
-   0.42,
-   0.98,
-   0,
-   "",
-   0.2
-  ],
-  [
-   "Vargas. O militar.",
-   0.5,
-   0.42,
-   0.98,
-   0,
-   "",
-   0.2
-  ],
-  [
-   "Davi. A voz da rua.",
-   0.5,
-   0.42,
-   0.98,
-   0,
-   "",
-   0.2
-  ],
-  [
-   "Nékso. Primeira temporada.",
-   0.55,
-   0.42,
-   0.96,
-   0,
-   "fundo",
    0.3
   ],
   [
-   "Estreia dia doze de janeiro, às oito e trinta e cinco da noite.",
-   0.55,
-   0.42,
-   0.97,
+   "Uns esperaram voltar. Outros foram pra rua.",
+   0.7,
+   0.36,
+   1.05,
    0,
    "",
    0.3
   ],
   [
-   "Toda terça, um episódio novo.",
-   0.5,
-   0.42,
-   0.97,
+   "Um ano depois, cinco pessoas totalmente diferentes entraram na mesma lista.",
+   0.65,
+   0.38,
+   1.05,
    0,
+   "",
+   0.3
+  ]
+ ],
+ "rafael": [
+  [
+   "Helena. Não acende a luz.",
+   0.6,
+   0.3,
+   1.0,
+   -1,
+   "curto",
+   0.3
+  ],
+  [
+   "Tem um carro parado aí embaixo.",
+   0.6,
+   0.3,
+   1.02,
+   -1,
    "",
    0.3
   ]
  ],
  "helena": [
   [
-   "Ele me avisou.",
-   0.75,
+   "Por quê?",
+   0.7,
    0.3,
-   0.93,
+   1.0,
    -1,
-   "fundo",
-   0.7
+   "curto",
+   0.3
   ],
   [
-   "E eu achei que era drama.",
-   0.8,
-   0.3,
-   0.92,
+   "Eu acreditei neles.",
+   0.85,
+   0.28,
+   0.94,
+   -1,
+   "fundo",
+   0.6
+  ],
+  [
+   "A minha vida toda foi baseada numa mentira.",
+   0.9,
+   0.28,
+   0.96,
    -1,
    "",
    0.5
+  ]
+ ],
+ "maira": [
+  [
+   "Desliga o celular. Eles tão ouvindo.",
+   0.75,
+   0.34,
+   1.1,
+   0,
+   "",
+   0.2
+  ]
+ ],
+ "davi": [
+  [
+   "Isso não foi erro! Foi feito!",
+   1.0,
+   0.28,
+   1.06,
+   2,
+   "curto",
+   0.3
   ],
   [
-   "Nós estamos aqui.",
-   0.65,
-   0.38,
-   0.96,
+   "Tiraram a casa da minha mãe. Depois, o dinheiro dela.",
+   0.9,
+   0.3,
+   1.06,
+   1,
+   "curto",
+   0.3
+  ]
+ ],
+ "vargas": [
+  [
+   "Eu cumpri ordem. Não cumpro mais.",
+   0.7,
+   0.34,
+   1.0,
    0,
    "",
    0.3
   ]
  ],
- "davi": [
+ "nando": [
   [
-   "E nós vamos conseguir.",
-   0.7,
-   0.38,
-   0.98,
-   0,
+   "Segura aí!",
+   0.95,
+   0.28,
+   1.08,
+   2,
    "curto",
-   0.3
+   0.2
+  ]
+ ],
+ "claudio": [
+  [
+   "Alguém ganhou, quando todo mundo perdeu.",
+   0.65,
+   0.34,
+   0.97,
+   0,
+   "fundo",
+   0.4
   ]
  ]
 }
