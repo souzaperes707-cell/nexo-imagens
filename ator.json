@@ -1,0 +1,25 @@
+{
+"narrador_serie":{"voz":"Male Brazilian narrator, about 50, deep warm gravelly baritone, cinematic thriller trailer narrator, native Brazilian Portuguese accent.","falas":[
+["Numa noite... sumiu o dinheiro... de uma cidade inteira.","He takes an audible breath in before starting. Begins low and intimate, almost a secret, then the weight grows on 'uma cidade inteira'. Grave, indignant underneath, long dramatic pauses."],
+["Uns esperaram voltar... Outros... foram pra rua!","First half tired and bitter, with a sigh. Then the voice rises, hardens and pushes forward with anger on 'foram pra rua'."],
+["Um ano depois... cinco pessoas, totalmente diferentes, entraram na mesma lista.","Suspenseful, close to the microphone, slow breath before speaking, tension growing word by word, ends dark and threatening on 'na mesma lista'."],
+["Estreia dia doze de janeiro. Às oito e trinta e cinco da noite!","Powerful, urgent, confident trailer announcement, strong attack on each word, energy rising to the end."]]},
+"davi":{"voz":"Male Brazilian, about 30, warm youthful tenor-baritone from the periphery, street leader, native Brazilian Portuguese accent.","falas":[
+["Isso não foi erro! Foi FEITO!","Shouting to a crowd in a public square, furious, voice cracking with outrage, projecting loudly, explosive on 'FEITO'."],
+["Tiraram a casa da minha mãe... Depois... o dinheiro dela!","Speaking through clenched teeth, holding back tears, voice shaking, sharp breath in the middle, then anger bursts out at the end."]]},
+"rafael":{"voz":"Male Brazilian, about 45, low rough controlled baritone, strategist, native Brazilian Portuguese accent.","falas":[
+["Helena... não acende a luz.","Urgent hushed whisper on the phone, scared but controlling himself, breathy, very close to the microphone, fast."],
+["Tem um carro... parado aí embaixo.","Whispering with fear, holding his breath, a nervous pause in the middle, voice dropping at the end."]]},
+"helena":{"voz":"Female Brazilian, about 38, clear elegant mezzo voice, journalist, native Brazilian Portuguese accent.","falas":[
+["Por quê?!","Startled frightened whisper, short gasp before the word."],
+["Eu acreditei neles...","On the verge of crying, trembling voice, shaky inhale before speaking, broken and quiet."],
+["A minha vida toda... foi baseada... numa mentira!","Crying, voice breaking, sob between phrases, pain turning into rage on the last word."]]},
+"maira":{"voz":"Female Brazilian, 26, bright young quick voice, hacker, native Brazilian Portuguese accent.","falas":[
+["Desliga o celular! Agora! Eles tão ouvindo!","Panicked and very fast, sharp commanding whisper-shout, out of breath, alarmed."]]},
+"vargas":{"voz":"Male Brazilian, about 53, very deep dry military voice, native Brazilian Portuguese accent.","falas":[
+["Eu cumpri ordem... Não cumpro mais.","Ashamed and heavy at first, slow exhale, long silence, then firm, cold, defiant decision, hard on 'mais'."]]},
+"nando":{"voz":"Male Brazilian, about 45, husky friendly working-class mechanic voice, native Brazilian Portuguese accent.","falas":[
+["Segura aí! SEGURA!","Yelling while driving a car at high speed in a chase, adrenaline, strained, second word much louder."]]},
+"claudio":{"voz":"Male Brazilian, about 45, tense raspy baritone, hunted man recording a secret video, native Brazilian Portuguese accent.","falas":[
+["Alguém ganhou... quando todo mundo perdeu.","Breathing hard as if he had been running, lowered voice, bitter, afraid someone will hear him, pause before the revelation, contempt on 'ganhou'."]]}
+}
