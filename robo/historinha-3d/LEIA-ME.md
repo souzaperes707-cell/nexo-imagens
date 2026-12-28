@@ -42,7 +42,7 @@ Reprovou: corrigir e refazer. Se não der tempo, não postar naquele dia e avisa
 | 2 | no ar 26/12 (boleto) | "Se todo mundo perdeu… para onde foi o dinheiro?" |
 | 3 | 29/12 10h | Van parada na rua da TV: "Parada tempo demais." Pergunta: será que alguém percebeu? |
 | 4 | agendada 30/12 18h (feita pela Fabrica) | O celular vibrou. págs. 16 a 18: camarim e chegada ao café. Termina em: O que o Rafael encontrou? |
-| 5 | a fazer, 2026-12-31 10h | Quinze segundos. págs. 18 e 19: a TV do café. Termina em: Quem mais estava vendo? |
+| 5 | agendada 31/12 10h (feita pela Fabrica) | Quinze segundos. págs. 18 e 19: a TV do café. Termina em: Quem mais estava vendo? |
 | 6 | a fazer, 2027-01-02 10h | A cidade inteira viu. págs. 14, 15, 19 e 20: Davi, Maira e o Maestro. Termina em: O que é a Figueira? |
 | 7 | a fazer, 2027-01-04 10h | O pacto. págs. 20 a 22: a Figueira Velha, seis meses antes. Termina em: O Rafael chega a tempo? |
 | 8 | a fazer, 2027-01-06 18h | O sedã preto. págs. 22 a 24: a perseguição e a volta à Figueira. Termina em: É mesmo o Cláudio? |
@@ -54,3 +54,5 @@ Capitulo 1 mapeado inteiro: Marta, casal e filho na Parte 2; aposentado na Parte
 Violencia: sem sangue na tela.
 
 A partir da Parte 4 os videos saem pela `robo/fabrica` (ver LEIA-ME de la). Falta escrever a direcao (`dir`) e os cenarios das Partes 5 a 10.
+
+Personagem citado pelo narrador tem de bater com o desenho (na Parte 5 a barista saiu mulher e o livro diz "o barista"; o fiscal nao pega isso). Conferir quem aparece em cada fala do narrador.
