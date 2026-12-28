@@ -89,8 +89,8 @@ function lkErro(t){ lk$('login-err').textContent = t; }
 window.selReg = function(r, b){ lkQuem = r; document.querySelectorAll('.btn-reg,.btn-admin-login').forEach(x => x.classList.remove('sel')); b.classList.add('sel'); lkErro(''); lk$('pw-field').value = lkLe(r); };
 function lkLe(r){ try { return localStorage.getItem('gp360_'+LK_GRUPO(r)) || ''; } catch(e){ return ''; } }
 function lkGuarda(r, c){ try { if (c) { localStorage.setItem('gp360_'+LK_GRUPO(r), c); localStorage.setItem('gp360_quem', r); } } catch(e){} }
-async function lkChaves(r, cod){
-  const a = LK.acesso[LK_GRUPO(r)], S = crypto.subtle;
+async function lkChaves(r, cod, grupo){
+  const a = LK.acesso[grupo || LK_GRUPO(r)], S = crypto.subtle;
   const m = await S.importKey('raw', new TextEncoder().encode(cod), 'PBKDF2', false, ['deriveKey']);
   const k = await S.deriveKey({ name:'PBKDF2', hash:'SHA-256', salt:lkB(a.s), iterations:LK.it }, m, { name:'AES-GCM', length:256 }, false, ['decrypt']);
   return JSON.parse(new TextDecoder().decode(await S.decrypt({ name:'AES-GCM', iv:lkB(a.iv) }, k, lkB(a.d))));
@@ -108,7 +108,16 @@ window.doLogin = async function(){
   if (!(window.crypto && crypto.subtle && window.DecompressionStream)) return lkErro('Este navegador é antigo. Atualize o Chrome ou o Safari e abra o link de novo.');
   bt.disabled = true; bt.textContent = 'ABRINDO…'; lkErro('');
   let ch;
-  try { ch = await lkChaves(lkQuem, cod); } catch(e){ bt.disabled = false; bt.textContent = 'ENTRAR →'; return lkErro('Código incorreto para esta visão.'); }
+  try { ch = await lkChaves(lkQuem, cod); } catch(e){
+    // código certo, botão errado: descobre de quem é o código
+    let dono = null;
+    if (cod.length === 12) for (const g2 of Object.keys(LK.acesso)) { if (g2 === LK_GRUPO(lkQuem)) continue; try { ch = await lkChaves(null, cod, g2); dono = g2; break; } catch(x){} }
+    const volta = t => { bt.disabled = false; bt.textContent = 'ENTRAR →'; lkErro(t); };
+    if (dono === 'GERENTES_CO') return volta('Este código é de MS, MT e DF. Toque na regional lá em cima e depois em ENTRAR.');
+    if (dono === 'GERENTES_SS') return volta('Este código é das regionais do Sul e Sudeste. Toque na regional lá em cima e depois em ENTRAR.');
+    if (!dono) return volta(cod.length === 12 ? 'Código incorreto. Confira letra por letra no arquivo de códigos.' : 'O código tem 12 letras e números (você digitou ' + cod.length + '). As senhas antigas não valem mais aqui.');
+    lkQuem = dono;
+  }
   try {
     const app = await lkAbre('app', ch.app);
     if (lk$('lk-lem').checked) lkGuarda(lkQuem, cod);
