@@ -1,0 +1,699 @@
+{
+ "n": 5,
+ "titulo": "Quinze segundos",
+ "data": "2026-12-31",
+ "hora": "10h",
+ "gancho": "E se quem sumiu aparecesse na TV?",
+ "livro": "págs. 18 e 19: a TV do café",
+ "cenarios": "Café, TV do balcão, rua",
+ "pergunta": "Quem mais estava vendo?",
+ "resposta": "Parte 6: a cidade inteira.",
+ "luz": "Âmbar no começo, azul frio quando o Cláudio entra, vermelho no contorno da van.",
+ "linhas": [
+  {
+   "q": "h",
+   "t": "Você encontrou algo.",
+   "img": "Mesmo quadro do fim da Parte 4.",
+   "c": false,
+   "a": "vozes2/h_p7_t1",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "olhos",
+     "mov": "sai",
+     "quem": [
+      [
+       "helena",
+       "esq",
+       "firme",
+       {}
+      ]
+     ]
+    }
+   ],
+   "ambiente": "cafe",
+   "musica": "nada",
+   "depois": 0.6
+  },
+  {
+   "q": "n",
+   "t": "Ele não respondeu. Mudou de ângulo.",
+   "img": "O Rafael vira o rosto para a janela.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "dois",
+     "fx": [
+      "vapor"
+     ],
+     "quem": [
+      [
+       "helena",
+       "esq",
+       "firme",
+       {
+        "obj": "copo"
+       }
+      ],
+      [
+       "rafael",
+       "dir",
+       "neutro",
+       {
+        "vira": "preocupado",
+        "tilt": 6
+       }
+      ]
+     ]
+    }
+   ],
+   "ambiente": "cafe",
+   "som": [
+    [
+     "tique",
+     0.1
+    ],
+    [
+     "tique",
+     0.6
+    ]
+   ]
+  },
+  {
+   "q": "r",
+   "t": "Se ele sumiu do jeito que sumiu, é porque chegou perto de algo. Perto demais.",
+   "img": "O reflexo do Rafael no vidro, com a rua escura atrás.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "medio",
+     "mov": "lado",
+     "ate": 0.62,
+     "fx": [
+      "vapor"
+     ],
+     "quem": [
+      [
+       "rafael",
+       "dir",
+       "preocupado",
+       {
+        "tilt": 4
+       }
+      ]
+     ]
+    },
+    {
+     "set": "cafe",
+     "cam": "close",
+     "quem": [
+      [
+       "rafael",
+       "dir",
+       "firme",
+       {}
+      ]
+     ]
+    }
+   ],
+   "ambiente": "cafe",
+   "musica": "on"
+  },
+  {
+   "q": "h",
+   "t": "Perto de quê?",
+   "img": "",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "close",
+     "mov": "parado",
+     "quem": [
+      [
+       "helena",
+       "esq",
+       "preocupado",
+       {
+        "obj": "copo"
+       }
+      ]
+     ]
+    }
+   ],
+   "ambiente": "cafe"
+  },
+  {
+   "q": "r",
+   "t": "De algo que não querem que apareça.",
+   "img": "Close do Rafael. A luz do café oscila uma vez.",
+   "c": false,
+   "a": "vozes2/r_p8_s21_t0",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "olhos",
+     "quem": [
+      [
+       "rafael",
+       "dir",
+       "preocupado",
+       {}
+      ]
+     ]
+    }
+   ],
+   "ambiente": "cafe",
+   "som": [
+    [
+     "coracao",
+     0.3
+    ]
+   ],
+   "depois": 0.55
+  },
+  {
+   "q": "n",
+   "t": "A televisão atrás do balcão falhou. Uma vez. Duas.",
+   "img": "Chiado. O café inteiro fica azul.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "ponto",
+     "ponto": "tv",
+     "ate": 0.42
+    },
+    {
+     "set": "cafe",
+     "cam": "ponto",
+     "ponto": "tv",
+     "ate": 0.68,
+     "mov": "sai",
+     "fx": [
+      "chiado"
+     ],
+     "texto": "UMA VEZ.",
+     "texto_y": 1180
+    },
+    {
+     "set": "cafe",
+     "cam": "ponto",
+     "ponto": "tv",
+     "fx": [
+      "chiado",
+      "treme"
+     ],
+     "texto": "DUAS.",
+     "texto_y": 1180
+    }
+   ],
+   "ambiente": "",
+   "som": [
+    [
+     "chiado",
+     0.42
+    ],
+    [
+     "chiado",
+     0.68
+    ],
+    [
+     "boom",
+     0.68
+    ]
+   ],
+   "musica": "nada"
+  },
+  {
+   "q": "n",
+   "t": "Um rosto. Uma voz que a Helena reconheceu antes de ver com nitidez.",
+   "img": "O copo treme na mão dela. O rosto do Cláudio se forma no chiado.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "ponto",
+     "ponto": "tv",
+     "ate": 0.3,
+     "fx": [
+      "rosto"
+     ]
+    },
+    {
+     "set": "cafe",
+     "cam": "close",
+     "fx": [
+      "azul",
+      "rosto"
+     ],
+     "quem": [
+      [
+       "helena",
+       "esq",
+       "surpresa",
+       {
+        "obj": "copo",
+        "aperta": 1
+       }
+      ]
+     ]
+    }
+   ],
+   "ambiente": "",
+   "som": [
+    [
+     "chiado",
+     0
+    ],
+    [
+     "coracao",
+     0.35
+    ],
+    [
+     "xicara",
+     0.4
+    ]
+   ]
+  },
+  {
+   "q": "c",
+   "t": "Se você está vendo isso… então funcionou.",
+   "img": "Cláudio na tela, com interferência.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "sinal",
+     "cam": "close",
+     "quem": [
+      [
+       "claudio",
+       "centro",
+       "firme",
+       {}
+      ]
+     ]
+    }
+   ],
+   "ambiente": "",
+   "som": [
+    [
+     "chiado",
+     0
+    ]
+   ],
+   "antes": 0.35,
+   "depois": 0.55
+  },
+  {
+   "q": "n",
+   "t": "O Rafael ficou de pé antes de ela piscar. Ele esperava por isso há seis meses.",
+   "img": "A cadeira cai. Só o Rafael se mexe.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "close",
+     "ate": 0.5,
+     "mov": "parado",
+     "fx": [
+      "azul",
+      "treme",
+      "rosto"
+     ],
+     "quem": [
+      [
+       "rafael",
+       "dir",
+       "surpresa",
+       {}
+      ]
+     ]
+    },
+    {
+     "set": "cafe",
+     "cam": "dois",
+     "fx": [
+      "azul",
+      "rosto"
+     ],
+     "quem": [
+      [
+       "helena",
+       "esq",
+       "surpresa",
+       {
+        "obj": "copo",
+        "aperta": 1
+       }
+      ],
+      [
+       "rafael",
+       "dir",
+       "firme",
+       {}
+      ]
+     ]
+    }
+   ],
+   "ambiente": "",
+   "som": [
+    [
+     "boom",
+     0
+    ],
+    [
+     "coracao",
+     0.5
+    ]
+   ]
+  },
+  {
+   "q": "c",
+   "t": "Eu não tenho muito tempo. Preciso que você vá. Você sabe onde.",
+   "img": "A câmera entra na TV.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "sinal",
+     "cam": "medio",
+     "ate": 0.62,
+     "quem": [
+      [
+       "claudio",
+       "centro",
+       "preocupado",
+       {}
+      ]
+     ]
+    },
+    {
+     "set": "sinal",
+     "cam": "olhos",
+     "quem": [
+      [
+       "claudio",
+       "centro",
+       "firme",
+       {}
+      ]
+     ]
+    }
+   ],
+   "ambiente": "",
+   "som": [
+    [
+     "chiado",
+     0
+    ]
+   ],
+   "depois": 0.35
+  },
+  {
+   "q": "n",
+   "t": "Menos de quinze segundos de vídeo. No décimo quarto, uma palavra.",
+   "img": "Contador na tela: doze, treze, catorze.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "ponto",
+     "ponto": "tv",
+     "ate": 0.5,
+     "fx": [
+      "rosto"
+     ]
+    },
+    {
+     "set": "sinal",
+     "cam": "medio",
+     "mov": "entra",
+     "conta": [
+      12,
+      14
+     ],
+     "quem": [
+      [
+       "claudio",
+       "centro",
+       "firme",
+       {}
+      ]
+     ]
+    }
+   ],
+   "ambiente": "",
+   "som": [
+    [
+     "tique",
+     0.52
+    ],
+    [
+     "tique",
+     0.68
+    ],
+    [
+     "tique",
+     0.84
+    ]
+   ],
+   "depois": 0.45
+  },
+  {
+   "q": "c",
+   "t": "Figueira.",
+   "img": "Silêncio total na palavra.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "sinal",
+     "cam": "olhos",
+     "mov": "parado",
+     "quem": [
+      [
+       "claudio",
+       "centro",
+       "firme",
+       {}
+      ]
+     ]
+    }
+   ],
+   "ambiente": "",
+   "antes": 0.35,
+   "depois": 0.9
+  },
+  {
+   "q": "n",
+   "t": "E cortou. O barista nem tinha percebido.",
+   "img": "Volta a programação normal. O barista enxuga um copo.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "ponto",
+     "ponto": "tv",
+     "ate": 0.33,
+     "mov": "sai"
+    },
+    {
+     "set": "cafe",
+     "cam": "medio",
+     "alvo": "balcao",
+     "quem": [
+      [
+       "moca",
+       "balcao",
+       "neutro",
+       {
+        "obj": "copo"
+       }
+      ]
+     ]
+    }
+   ],
+   "ambiente": "cafe",
+   "som": [
+    [
+     "chiado",
+     0
+    ],
+    [
+     "xicara",
+     0.55
+    ]
+   ]
+  },
+  {
+   "q": "n",
+   "t": "Bem-vindo a Pionópolis.",
+   "img": "",
+   "c": true,
+   "a": "",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "close",
+     "alvo": "balcao",
+     "mov": "parado",
+     "quem": [
+      [
+       "moca",
+       "balcao",
+       "neutro",
+       {
+        "obj": "copo"
+       }
+      ]
+     ]
+    }
+   ],
+   "ambiente": "cafe",
+   "depois": 0.35
+  },
+  {
+   "q": "h",
+   "t": "Rafael!",
+   "img": "Ele já está na porta.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "dois",
+     "mov": "parado",
+     "quem": [
+      [
+       "helena",
+       "esq",
+       "surpresa",
+       {}
+      ],
+      [
+       "rafael",
+       "dir",
+       "firme",
+       {
+        "sai": 1.7
+       }
+      ]
+     ]
+    }
+   ],
+   "ambiente": "cafe",
+   "som": [
+    [
+     "boom",
+     0
+    ]
+   ],
+   "musica": "on",
+   "depois": 0.7
+  },
+  {
+   "q": "n",
+   "t": "Ele não parou. Aquilo não era mensagem. Era chamado.",
+   "img": "A porta balança. A Helena fica sozinha no meio do café.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "aberto",
+     "mov": "sai",
+     "ate": 0.5,
+     "quem": [
+      [
+       "helena",
+       "esq",
+       "surpresa",
+       {}
+      ]
+     ]
+    },
+    {
+     "set": "cafe",
+     "cam": "close",
+     "quem": [
+      [
+       "helena",
+       "esq",
+       "triste",
+       {}
+      ]
+     ]
+    }
+   ],
+   "ambiente": "cafe",
+   "som": [
+    [
+     "sino",
+     0.02
+    ]
+   ]
+  },
+  {
+   "q": "n",
+   "t": "Pela janela, a van escura passa devagar. Como se já soubesse para onde todos iriam.",
+   "img": "A van cruza a janela da direita para a esquerda. A câmera acompanha até ela sumir.",
+   "c": false,
+   "a": "",
+   "dir": [
+    {
+     "set": "cafe",
+     "cam": "ponto",
+     "ponto": "janela",
+     "ate": 0.62,
+     "fx": [
+      "van"
+     ]
+    },
+    {
+     "set": "cafe",
+     "cam": "olhos",
+     "fx": [
+      "susto"
+     ],
+     "quem": [
+      [
+       "helena",
+       "esq",
+       "preocupado",
+       {}
+      ]
+     ]
+    }
+   ],
+   "ambiente": "cafe",
+   "som": [
+    [
+     "corte",
+     0.05
+    ],
+    [
+     "coracao",
+     0.62
+    ]
+   ],
+   "depois": 0.5
+  }
+ ],
+ "gancho_tela": [
+  "E SE A TV DESSE",
+  "UM RECADO",
+  "SÓ PARA VOCÊ?"
+ ]
+}

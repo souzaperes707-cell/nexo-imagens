@@ -15,3 +15,9 @@ Cenarios: estudio, banco, rua_tv, camarim, mensagens, cafe. Novo cenario: `cenar
 ## O que o fiscal pega
 Olhos ou boca fora do quadro, rosto coberto por objeto, por legenda ou por outro rosto, texto do cenario cortado, fala mal gravada, duracao, tamanho e volume.
 Nao pega: se a cena emociona, erro de historia, expressao errada, objeto estranho. Por isso a conferencia dos 3 primeiros.
+
+## Acrescentado na Parte 5
+- Cenário `sinal`: o Cláudio dentro da transmissão (azul, com falha de imagem).
+- `fx: rosto` põe o Cláudio na TV do café; `fx: van` passa a van na janela (`cam: ponto, ponto: janela`).
+- `conta: [de, até]` mostra contagem de segundos; `sai: 1.7` tira o personagem de cena pela direita (negativo: esquerda).
+- As luminárias do café somem nos planos de detalhe e do balcão, para não tampar TV nem barista.
