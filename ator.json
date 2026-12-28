@@ -1,99 +1,27 @@
 {
- "povo_a": {
-  "voz": "Female Brazilian, about 45, ordinary working woman, native Brazilian Portuguese accent.",
+ "povo_g": {
+  "voz": "Female Brazilian, about 35, native Brazilian Portuguese accent.",
   "falas": [
    [
-    "Meu dinheiro! Meu dinheiro SUMIU!",
-    "Hysterical, screaming in panic, voice cracking, out of breath, desperate."
+    "Mãe? Mãe, tá me ouvindo? Meu dinheiro sumiu!",
+    "Phone call, worried at first, then crying and panicking."
    ],
    [
-    "Era dinheiro de anos! De ANOS!",
-    "Sobbing and screaming at the same time, hysterical grief, voice breaking on the last word."
-   ],
-   [
-    "Não... não, não, NÃO!",
-    "Panic building with each word, from a whisper to a scream."
+    "Todas as minhas economias... todas!",
+    "Sobbing into a voice message, breaking down."
    ]
   ]
  },
- "povo_b": {
-  "voz": "Male Brazilian, about 70, hoarse elderly voice, native Brazilian Portuguese accent.",
+ "povo_h": {
+  "voz": "Male Brazilian, about 40, native Brazilian Portuguese accent.",
   "falas": [
    [
-    "Eu trabalhei quarenta anos! Quarenta anos!",
-    "Outraged old man yelling, voice shaking, on the edge of tears."
+    "Cara, eu não acredito... todo o meu dinheiro sumiu!",
+    "Voice message to a friend, stunned, shaky breath, then desperate anger."
    ],
    [
-    "Tá zerado... tá tudo zerado...",
-    "In shock, trembling, breathless, almost whispering in disbelief."
-   ],
-   [
-    "Filho, me liga! Sumiu a minha aposentadoria!",
-    "Desperate voice message to his son, trembling, breathless."
-   ]
-  ]
- },
- "povo_c": {
-  "voz": "Male Brazilian, about 30, native Brazilian Portuguese accent.",
-  "falas": [
-   [
-    "Como assim, zerou?! COMO ASSIM?!",
-    "Angry and panicking, shouting on the phone, second phrase louder."
-   ],
-   [
-    "Cadê?! Cadê o meu salário?!",
-    "Furious shouting in the street, desperate."
-   ],
-   [
-    "Cara, entra na tua conta. Entra AGORA!",
-    "Urgent phone call, talking fast, alarmed, shouting the last word."
-   ],
-   [
-    "Amor, olha a conta. Não tem nada!",
-    "Confused then terrified, talking to his wife in another room."
-   ]
-  ]
- },
- "povo_d": {
-  "voz": "Female Brazilian, about 25, young mother, native Brazilian Portuguese accent.",
-  "falas": [
-   [
-    "Mãe... sumiu tudo. Mãe, sumiu tudo!",
-    "Starts in frightened shock with a shaky breath, then bursts into crying panic."
-   ],
-   [
-    "Mãe, meu dinheiro sumiu!",
-    "Crying on the phone to her mother, panicked."
-   ],
-   [
-    "Você viu? O teu também sumiu?!",
-    "Whispered alarm turning into shouting, talking to a neighbour."
-   ]
-  ]
- },
- "povo_e": {
-  "voz": "Female Brazilian, about 60, neighbourhood grandmother, native Brazilian Portuguese accent.",
-  "falas": [
-   [
-    "Meu Deus do céu... levaram tudo!",
-    "Horrified, gasping, close to fainting."
-   ],
-   [
-    "Era pra operação da minha filha!",
-    "Wailing in despair, crying loudly."
-   ]
-  ]
- },
- "povo_f": {
-  "voz": "Male Brazilian, about 20, young delivery rider, native Brazilian Portuguese accent.",
-  "falas": [
-   [
-    "Pai, tá zerado! A minha também!",
-    "Shouting on the phone, scared, talking very fast."
-   ],
-   [
-    "Gente, ninguém tem mais nada!",
-    "Yelling to the whole street in shock."
+    "Pai? Pai, atende! Olha a tua conta!",
+    "Phone call, very urgent, almost shouting."
    ]
   ]
  }
