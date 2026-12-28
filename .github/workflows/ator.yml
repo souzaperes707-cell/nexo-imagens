@@ -51,7 +51,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with: {path: /tmp/s, pattern: 'ta-*', merge-multiple: true}
       - run: |
-          cd /tmp/s && git init -q -b ator-saida
+          cd /tmp/s && git init -q -b ${{ github.run_number }}-ator
           git config user.name "estudio"; git config user.email "actions@github.com"
           git add . && git commit -qm "saida"
-          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ator-saida
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ${{ github.run_number }}-ator
