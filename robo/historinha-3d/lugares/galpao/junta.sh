@@ -1,0 +1,1 @@
+ffmpeg -v error -y -framerate 24 -i q2/%04d.jpg -i som.wav -vf "ass=leg.ass:fontsdir=/home/claude/equipe" -c:v libx264 -preset slow -crf 21 -maxrate 1150k -bufsize 2400k -pix_fmt yuv420p -c:a aac -b:a 128k -shortest -movflags +faststart $1
