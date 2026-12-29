@@ -24,5 +24,9 @@ Os arquivos têm caminhos da sessão original (/home/claude/cen); ajustar antes 
 ## Figurantes: usar sempre que a cena for de rua ou lugar público
 Gente andando na calçada nos dois sentidos, atravessando a faixa, em família, parada em vitrine, gente dirigindo dentro do carro. Cada um com fase, velocidade e roupa próprias, para não andarem iguais. Figurante não rouba a cena: atrás ou de passagem.
 
-## Teste combinado para depois (não produzir sem ele pedir)
-Shopping com escada rolante: pessoas subindo, outras descendo, famílias caminhando. Na escada a pessoa fica parada no degrau, ou sobe andando; não usar a caminhada normal.
+## Lugar a partir de uma imagem do Peres (shopping, feito em 28/12/2026)
+Pasta `robo/historinha-3d/lugares/shopping`. Ordem: `limpa.py` (tira as pessoas da imagem, modelo LaMa), `palco.py` (refaz o que estava escondido), `escada.py` (escadas rolantes), `filme.py` (caminho de cada pessoa), `des.mjs` + `figura.mjs` (figurantes), `monta.py` (quadros), `som.py`.
+- `figura.mjs` é a versão mais completa do personagem: camiseta, bermuda, sacola na mão, mão dada, tiara e 16 figurantes prontos. Usar esta.
+- Na escada a pessoa fica parada e o pé anda junto com o degrau. Quem chega em cima segue pelo corredor, quem chega embaixo sai andando.
+- Tiara e outros acessórios precisam acompanhar o giro da cabeça (a primeira versão virou um risco vermelho).
+- Caminhos da sessão original: /home/claude/shop.
