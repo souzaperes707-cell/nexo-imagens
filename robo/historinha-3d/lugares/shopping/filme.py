@@ -8,7 +8,7 @@ rng=np.random.default_rng(5)
 corr=lambda x:float(np.interp(x,[180,300,560,880,1180,1400,1500],[196,216,243,250,246,216,196]))  # chao do corredor de cima
 # ---- volta completa: chao -> sobe -> corredor -> desce -> chao
 nE,nD=NMAX(ESQ),NMAX(DIR);TS=nD/VE;TD=nE/VE;VCH=.47
-P1=[(382,634),(470,652),(640,662),(1130,662),(1290,654),(1376,640)];P3=[(1496,186),(1440,208),(1330,226),(1180,246),(880,250),(560,243),(340,221),(262,206),(205,186)]
+P1=[(382,634),(480,642),(560,640),(1200,640),(1290,644),(1376,640)];P3=[(1496,186),(1440,208),(1330,226),(1180,246),(880,250),(560,243),(340,221),(262,206),(205,186)]
 def comp(P):
     d=[0.]
     for a,b in zip(P,P[1:]):d.append(d[-1]+math.hypot(b[0]-a[0],b[1]-a[1]))
@@ -42,18 +42,22 @@ def volta(t,ini):
     x,y=esc(ESQ,t,td,False);return x,y,altesc(y),40,'para','desce'
 A=[]
 ELENCO=['teal','amarela','negroA','rosa','azul','verde','pretoB','loira','senhorC','negraR','verm','roxa'];SAC=['#ee5a9c','#f5c52a','#2f73d0','#f4f2ee','#b98a4a',None,'#e2403c',None,'#3f8f55','#8d6bd6']
-off=np.arange(12)*VOLTA/12+rng.uniform(-1.1,1.1,12)
+off=np.arange(12)*VOLTA/12+rng.uniform(-.45,.45,12)
 for i,n in enumerate(ELENCO):A.append(dict(n=n,tipo='volta',ini=-float(off[i])-3.0,ex='sorriso' if i%3 else 'neutro',sac={} if SAC[i%10] is None else {('-1' if i%2 else '1'):SAC[i%10]},fs=rng.uniform()))
 # andam no sentido contrario ou em outras faixas: x inicial, y, direcao, velocidade relativa, atraso
-def reta(n,x,y,d,v,ex='sorriso',sac={},k=1.,cima=0):A.append(dict(n=n,tipo='reta',x=x,y=y,d=d,v=v,ex=ex,sac=sac,k=k,cima=cima,fs=rng.uniform()))
-reta('roxa',1385,770,1,.92,'sorriso',{'-1':'#f4f2ee','1':'#ee5a9c'});reta('verm',1275,752,1,.92,'sorriso',{'-1':'#2f73d0'},.70)
-reta('negraR',-150,778,1,1.0,'neutro',{'1':'#f5c52a'});reta('neto',-262,768,1,1.0,'sorriso',{},.66)
-reta('azul',1790,690,-1,1.05,'neutro',{'-1':'#b98a4a'});reta('menina',1905,684,-1,1.05,'sorriso',{'1':'#ee5a9c'},.68);reta('senhorC',2420,692,-1,.8,'neutro')
-reta('loira',480,694,-1,1.0,'sorriso',{'1':'#e2403c'})
-reta('rosa',-480,694,1,.95,'neutro',{'1':'#8d6bd6'})
-reta('loira',-1010,774,1,1.0,'sorriso',{'1':'#e2403c'});reta('menina',-1125,766,1,1.0,'sorriso',{'-1':'#f5c52a'},.68)
-reta('teal',2700,690,-1,.95,'sorriso',{'-1':'#2f73d0'});reta('verde',2960,694,-1,1.0,'sorriso',{'1':'#f4f2ee'});reta('homemV',2150,775,-1,1.,'neutro',{'1':'#b98a4a'})
-reta('pretoB',1120,0,1,1.05,'sorriso',{'1':'#2f73d0'},1,1);reta('verde',330,0,1,.95,'sorriso',{'-1':'#e2403c'},1,1);reta('teal',560,0,1,1.1,'neutro',{},1,1)
+# faixas do piso: FRENTE passa na frente do banco; FUNDO da a volta por tras do banco e pela frente do pe das escadas
+def faixa(fx,x):
+    if fx=='frente':return 792.
+    if fx=='frente2':return 822.
+    return float(np.interp(x,[300,455,540,1230,1290,1470,1560],[684,682,660,660,680,684,690]))
+def reta(n,g,x,fx,d,ex='sorriso',sac={},k=1.,cima=0,dy=0.):A.append(dict(n=n,tipo='reta',g=g,x=x,fx=fx,d=d,v=1.,ex=ex,sac=sac,k=k,cima=cima,dy=dy,fs=rng.uniform()))
+reta('roxa','a',1400,'frente',1,'sorriso',{'-1':'#f4f2ee','1':'#ee5a9c'});reta('verm','a',1268,'frente',1,'sorriso',{'-1':'#2f73d0'},.70)
+reta('negraR','b',-150,'frente',1,'neutro',{'1':'#f5c52a'});reta('neto','b',-285,'frente',1,'sorriso',{},.66)
+reta('azul','c',1790,'fundo',-1,'neutro',{'-1':'#b98a4a'});reta('menina','c',1905,'fundo',-1,'sorriso',{'1':'#ee5a9c'},.68)
+reta('senhorC','d',2420,'fundo',-1,'neutro');reta('teal','e',2800,'fundo',-1,'sorriso',{'-1':'#2f73d0'});reta('verde','f',3100,'fundo',-1,'sorriso',{'1':'#f4f2ee'})
+reta('homemV','g',2300,'frente',-1,'neutro',{'1':'#b98a4a'});reta('loira','h',-1010,'frente',1,'sorriso',{'1':'#e2403c'});reta('menina','h',-1150,'frente',1,'sorriso',{'-1':'#f5c52a'},.68)
+reta('pretoB','i',1120,'cima',1,'sorriso',{'1':'#2f73d0'},1,1);reta('verde','j',330,'cima',1,'sorriso',{'-1':'#e2403c'},1,1);reta('teal','k',700,'cima',1,'neutro',{},1,1)
+VG={'frente':VCH*350,'frente2':VCH*380,'fundo':VCH*268,'cima':V3}
 # ---- ROUPAS: ninguem repete. Cada figurante recebe camisa, calca, manga, estampa e cabelo proprios
 CAMISA=['#1f8a92','#f0c23a','#c8323a','#e85aa0','#2f63c8','#4aa565','#e9e4d8','#9a6bd0','#8a6a45','#f08a3c','#2b3550','#7fb8d8','#b5d06a','#7a2f45','#f4f2ee','#5a6b3a','#ef8f86','#3a3a42','#4fc0a8','#d9a441','#5b4a9c','#a8483a','#cfd6de','#e06a3a','#286a4a','#d78fc0','#93a7b8','#6b4a34','#f3dc8a','#1c4f7a']
 CALCA=['#27355f','#5b5650','#33404f','#8a7a5e','#4a5f8a','#2a2a30','#6b3f4a','#3f5a4a','#b9ae98','#51628f']
@@ -76,12 +80,12 @@ veste()
 def estado(a,t):
     if a['tipo']=='volta':x,y,h,g,modo,onde=volta(t,a['ini']);v=1.
     else:
+        x=a['x']+a['d']*VG[a['fx']]*(t+a.get('dt',0))
         if a['cima']:
-            x=a['x']+a['v']*V3*t
-            if x>1440:return None
-            y=corr(x)-9;h=156.;onde='cima'
-        else:y=a['y'];h=alt(y)*a['k'];x=a['x']+a['d']*a['v']*VCH*alt(y)*t;onde='chao'
-        g=90 if a['d']>0 else 270;modo='anda';v=a['v']/a['k']**.0
+            if x>1440 or x<300:return None
+            y=corr(x)-17;h=150.;onde='cima'
+        else:y=faixa(a['fx'],x)+a['dy'];h=alt(y)*a['k'];onde='chao'
+        g=90 if a['d']>0 else 270;modo='anda';v=1.
         if x<-200 or x>1870:return None
     # passos por segundo coerentes com o deslocamento: 1 ciclo = .71 m, altura 1.75 m
     cad=VCH*1.75/.71*v/(a.get('k',1)**.9)
@@ -89,6 +93,52 @@ def estado(a,t):
     return x,y,h,g,modo,onde,f
 def familia(t):
     a=t/14.2;e=a**1.25;y=705+(1075-705)*e;h=alt(y)*1.0;x=335-190*e;return x,y,h
+LIB={'pai':1,'filho':1}
+def corpos(t):
+    L=[]
+    for j,a in enumerate(A):
+        if a.get('fora'):continue
+        e=estado(a,t)
+        if e:L.append((a.get('g','v%d'%j),j,e[5],e[0],e[1],e[2]))
+    x,y,h=familia(t)
+    if y<1066:hb=h*.60;L+=[('fam',-1,'chao',x,y,h),('fam',-2,'chao',x+h*(106/560)+hb*(122/560),y+1,hb)]
+    L+=[('p',-3,'chao',772,868,512),('p',-4,'chao',1003,869,512)];return L
+def choque(p,q):
+    # escada: um atras do outro no degrau e normal. No piso: corpos se tocando na mesma profundidade
+    if p[2]!=q[2] or p[2] in('sobe','desce') or (p[0]==q[0] and p[0] in('fam','p')):return False
+    dx,dy,m=abs(p[3]-q[3]),abs(p[4]-q[4]),(p[5]+q[5])/2
+    if p[0]==q[0]:return dx<.33*m          # quem anda junto fica lado a lado, sem encostar
+    return dx<.36*m and dy<(13 if p[2]=='cima' else .058*m)
+def choques(js=None,passo=4):
+    R=[]
+    for i in range(0,N,passo):
+        L=corpos(i/F)
+        for u in range(len(L)):
+            for w in range(u+1,len(L)):
+                if js is not None and L[u][1] not in js and L[w][1] not in js:continue
+                if choque(L[u],L[w]):R.append((i,L[u][1],L[w][1]))
+    return R
+def moveis(t,js=None):
+    """ninguem pisa dentro do banco, do vaso ou das plantas do canto"""
+    R=[]
+    for g,j,o,x,y,h in corpos(t):
+        if o!='chao' or j<-2:continue
+        if ((x-885)/392)**2+((y-706)/44)**2<1 and 662<y<760 or (y>850 and (x<190 or x>1395) and j>=0) or (x<150 and 600<y<668):R.append((t,j,round(x),round(y)))
+    return R
+def agenda():
+    gs=sorted({a['g'] for a in A if 'g' in a});
+    for a in A:
+        if 'g' in a:a['fora']=1
+    for g in gs:
+        js=[j for j,a in enumerate(A) if a.get('g')==g]
+        for j in js:A[j].pop('fora')
+        ok=False
+        for dt in [0,.6,-.6,1.2,-1.2,1.8,-1.8,2.5,-2.5,3.2,-3.2,4,-4,5,-5,6,-6,7,-7,8.5,-8.5,10,-10]:
+            for j in js:A[j]['dt']=dt
+            if not choques(js,3):ok=True;break
+        if not ok:
+            for j in js:A[j]['fora']=1
+        print('grupo',g,'desloc.',dt if ok else 'RETIRADO')
 def chave(n,g,f,o):return f"{n}_{int(g)}_{f}_"+str(abs(hash(json.dumps(o,sort_keys=True)))%10**8)
 PED={}
 def pede(n,g,f,o,h):
@@ -98,6 +148,7 @@ def pede(n,g,f,o,h):
 def quadro_lista(i):
     t=i/F;L=[]
     for j,a in enumerate(A):
+        if a.get('fora'):continue
         e=estado(a,t)
         if e is None:continue
         x,y,h,g,modo,onde,f=e;o=dict(ex=a['ex'],sac=a['sac'],look=a['look'])
@@ -117,6 +168,10 @@ def quadro_lista(i):
         if (t+q)%2.9<.13:o['blink']=1
         L.append(('chao',868+(n=='helena'),x,512*(1+.0035*math.sin(t*1.9+q)),pede(n+'!',g,.2,o,520)))
     return L
+agenda()
+_c=choques(None,1);_m=[r for i in range(0,N,2) for r in moveis(i/F)]
+print('choques:',len(_c),'| dentro de movel:',len(_m),_m[:3])
+if _c or _m:raise SystemExit('REPROVADO: gente atravessando gente ou movel')
 if __name__=='__main__':
     T=[quadro_lista(i) for i in range(N)]
     print(len(PED),'desenhos; volta',round(VOLTA,1),T1,TS,T3)

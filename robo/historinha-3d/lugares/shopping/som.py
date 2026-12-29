@@ -20,8 +20,8 @@ for a in np.arange(0,D,.32):
     if m>0:passos[i:i+m]+=p[:m]
 m=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i','/home/claude/souzaperes707-cell/nexo-imagens/robo/musicas/back-in-back-3-01.m4a','-t',str(D),'-ar','44100','-ac','1','-f','s16le','-'],capture_output=True).stdout,np.int16)/32768;m=np.pad(m,(0,max(0,N-len(m))))[:N];m=bp(m,150,5000);m/=rms(m)
 escada=bp(r.standard_normal(N),90,170)*(1+.4*np.sin(2*np.pi*1.25*t));escada/=rms(escada)
-o=m*.10+fala*.055+passos*.10+escada*.0045
-print('dB em relacao a musica: conversa %.0f, escada %.0f'%(20*np.log10(.055/.10),20*np.log10(.0045/.10)))
+o=m*.020+fala*.050+passos*.07+escada*.0018
+print('conversa 8 dB acima da musica; escada quase muda')
 o*=np.interp(t,[0,.4,D-1,D],[0,1,1,0]);o=np.tanh(o);o/=np.abs(o).max()
 w=wave.open('a0.wav','w');w.setnchannels(1);w.setsampwidth(2);w.setframerate(sr);w.writeframes((o*28000).astype(np.int16).tobytes());w.close()
-subprocess.run('ffmpeg -v error -y -i a0.wav -af loudnorm=I=-20:TP=-2 -ar 44100 -ac 2 a.wav',shell=True)
+subprocess.run('ffmpeg -v error -y -i a0.wav -af loudnorm=I=-25:TP=-2 -ar 44100 -ac 2 a.wav',shell=True)

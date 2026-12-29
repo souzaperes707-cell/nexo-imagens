@@ -37,3 +37,8 @@ Pasta `robo/historinha-3d/lugares/shopping`. Ordem: `limpa.py` (tira as pessoas 
 3. **Criança nunca sai grisalha**, e a sacola não tem a mesma cor da camisa.
 4. **Som de fundo baixo:** motor de escada quase imperceptível (27 dB abaixo da música). Murmúrio de gente feito com falas gravadas e sobrepostas, nunca com ruído, que vira chiado. Se houver diálogo, baixar mais.
 5. Os protagonistas ficam no meio e nada cobre o rosto deles.
+6. **Ninguém atravessa ninguém** (Peres viu uma senhora passar por dentro de uma criança). Antes de gravar, `filme.py` calcula a posição de todos em todos os quadros: `choques()` para pessoa com pessoa e `moveis()` para banco, vaso e planta. Se houver um choque, a gravação não começa. `agenda()` muda a hora de entrada de cada grupo até caber; quem não cabe sai de cena.
+7. **Quem anda junto usa a mesma velocidade** (campo `g`, grupo). Cada direção tem a sua faixa: `frente` passa na frente do banco, `fundo` dá a volta por trás.
+8. **Planta e vaso cobrem quem passa atrás**, inclusive no andar de cima.
+9. **Música de fundo bem baixa:** abaixo da conversa das pessoas. O Peres achou forte na V2; a V3 baixou cerca de 12 dB.
+Num lugar novo: marcar no `moveis()` a área de cada móvel e planta antes de colocar gente.
