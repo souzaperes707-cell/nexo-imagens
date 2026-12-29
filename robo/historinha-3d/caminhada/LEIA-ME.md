@@ -16,3 +16,13 @@ Cabelo de lado e de costas só existe para `helena` e `curto` (Rafael). Davi, Ma
 ## Como funciona
 `traco.py`: cor em faixas + textura leve + contorno tirado só da forma (sem a textura). `anda.py`: 3D da avenida, personagens com poste, árvore e carro passando na frente deles.
 Os arquivos têm caminhos da sessão original (/home/claude/cen); ajustar antes de rodar. Precisa das skills `cenarios-pionopolis`, `pip install bpy opencv-python-headless numba cairosvg`.
+
+## PADRÃO aprovado pelo Peres em 28/12/2026 ("grava essas caminhadas como padrão nosso")
+- `giro.mjs`, função `giraAnda(nome, angulo, {fase, ex, talk, blink, passo})`: o personagem em qualquer ângulo (0 frente, 90 direita, 180 costas, 270 esquerda), andando. `passo: .72` para andar no lugar ou devagar. `gsp.mjs` gera o giro de 360°.
+- Helena e Rafael prontos. Quem tem o cabelo `curto` ou `helena` já funciona; os outros precisam da linha do cabelo em `LINHA`.
+
+## Figurantes: usar sempre que a cena for de rua ou lugar público
+Gente andando na calçada nos dois sentidos, atravessando a faixa, em família, parada em vitrine, gente dirigindo dentro do carro. Cada um com fase, velocidade e roupa próprias, para não andarem iguais. Figurante não rouba a cena: atrás ou de passagem.
+
+## Teste combinado para depois (não produzir sem ele pedir)
+Shopping com escada rolante: pessoas subindo, outras descendo, famílias caminhando. Na escada a pessoa fica parada no degrau, ou sobe andando; não usar a caminhada normal.

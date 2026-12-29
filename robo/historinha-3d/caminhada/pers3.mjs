@@ -21,7 +21,7 @@ function mouth(ex,k){const y=-404;
  const p={triste:`M-15 ${y+6} q15 -12 30 0`,preocupado:`M-15 ${y+6} q15 -12 30 0`,sorriso:`M-17 ${y-4} q17 16 34 0`,torto:`M-14 ${y+2} q14 2 26 -8`}[ex]||`M-12 ${y} L12 ${y}`;
  return `<path d="${p}" ${SF(5)} fill="none" stroke-linecap="round"/>`}
 function back(P){const c=P.cabelo;
- if(P.estilo==='helena')return `<path d="M-112 -470 q-6 120 12 150 q30 22 60 6 l0 -60 l80 0 l0 60 q30 16 60 -6 q18 -30 12 -150 z" fill="${c}" ${S()}/><path d="M-100 -430 q-2 70 8 98 M100 -430 q2 70 -8 98" stroke="#3b2118" stroke-width="7" fill="none" stroke-linecap="round" opacity=".7"/>`;
+ if(P.estilo==='helena')return `<path d="M-70 -420 h140 v96 q-70 16 -140 0z" fill="#3f241a"/><path d="M-112 -470 q-6 120 12 150 q30 22 60 6 l0 -22 l80 0 l0 22 q30 16 60 -6 q18 -30 12 -150 z" fill="${c}" ${S()}/><path d="M-100 -430 q-2 70 8 98 M100 -430 q2 70 -8 98" stroke="#3b2118" stroke-width="7" fill="none" stroke-linecap="round" opacity=".7"/>`;
  if(P.estilo==='rabo')return `<path d="M80 -520 q60 40 30 140 q-10 -60 -50 -110z" fill="${c}" ${S()}/>`;
  if(P.estilo==='marta')return `<circle cx="0" cy="-560" r="30" fill="${c}" ${S()}/>`;return ''}
 function front(P){const c=P.cabelo;switch(P.estilo){
