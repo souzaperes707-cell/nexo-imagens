@@ -56,3 +56,13 @@ Violencia: sem sangue na tela.
 A partir da Parte 4 os videos saem pela `robo/fabrica` (ver LEIA-ME de la). Falta escrever a direcao (`dir`) e os cenarios das Partes 5 a 10.
 
 Personagem citado pelo narrador tem de bater com o desenho (na Parte 5 a barista saiu mulher e o livro diz "o barista"; o fiscal nao pega isso). Conferir quem aparece em cada fala do narrador.
+
+## Direção pedida pelo Peres em 28/12/2026 (vale da Parte 6 em diante)
+Ele aprovou o padrão ("é isso mesmo") e pediu para somar:
+1. **Mãos e corpo:** gestos criativos e com motivo (apontar, segurar, largar, virar, inclinar, recuar). Um gesto por personagem de cada vez; mão e braço numa peça só.
+2. **Tela mais aberta** em parte das cenas, não em todas. Alternar com os closes.
+3. **Mais elementos no cenário e textura** neles (madeira, tijolo, tecido, papel, metal).
+4. **Diálogos mais bem construídos**, que prendam: mais conversa e menos narração quando o livro permitir. Fala do livro continua literal; criação até 10%, listada na entrega.
+5. **Gancho no final**, sempre.
+6. **Resumo do episódio anterior:** ideia dele, ainda em dúvida ("não sei"). Sugestão do Claude: gancho primeiro, depois resumo de 4 a 6 s. Testar na Parte 6 e esperar a opinião dele.
+7. **Duração:** 1min a 1min30. Arquivo continua abaixo de 9,4 MB.
