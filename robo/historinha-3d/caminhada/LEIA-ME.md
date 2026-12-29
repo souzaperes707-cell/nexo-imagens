@@ -1,0 +1,18 @@
+# Caminhada e cidade no traço da historinha (Peres, 28/12/2026)
+Ideia dele: usar os Cenários de Pionópolis (skill `cenarios-pionopolis`) como base e desenhar por cima. A cidade é a mesma no anime e nas historinhas; muda só o traço.
+
+## Regras (valem para QUALQUER personagem)
+1. **Três vistas:** `andaFrente`, `andaLado`, `andaCostas` em `pers3.mjs`, 24 passos por ciclo.
+2. **Direção:** de lado é desenhado olhando para a direita; para a esquerda, espelhar. De frente e de costas NÃO espelhar quem tem detalhe de um lado só (broche da Helena).
+3. **Braços:** sempre alternados e opostos à perna, saindo do ombro para a frente. O da frente dobra o cotovelo e sobe; o de trás desce esticado. De costas a mão nunca passa por cima do corpo.
+4. **Pernas:** no apoio, quase reta, pé inteiro no chão; na passada o joelho dobra de leve. Pernas separadas, sapato por cima da calça.
+5. **Contorno sutil:** linha fina (`LC`, 0,38 da antiga). Olho, boca e nariz continuam legíveis.
+6. **Passo e chão combinam:** 1 ciclo = 0,71 m. Velocidade usada: 0,86 m/s.
+7. **Câmera:** frente (câmera andando de costas), corte para o lado, corte para as costas.
+
+## Falta por personagem
+Cabelo de lado e de costas só existe para `helena` e `curto` (Rafael). Davi, Marta, Cláudio, Maira e os outros precisam dele antes de andar de lado ou de costas; o corpo já serve para todos.
+
+## Como funciona
+`traco.py`: cor em faixas + textura leve + contorno tirado só da forma (sem a textura). `anda.py`: 3D da avenida, personagens com poste, árvore e carro passando na frente deles.
+Os arquivos têm caminhos da sessão original (/home/claude/cen); ajustar antes de rodar. Precisa das skills `cenarios-pionopolis`, `pip install bpy opencv-python-headless numba cairosvg`.
