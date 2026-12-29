@@ -1,0 +1,25 @@
+name: galpao
+on:
+  push:
+    branches: [serie-nexo]
+    paths: ['scripts/galpao.py','.github/workflows/galpao.yml']
+permissions:
+  contents: write
+jobs:
+  falas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix: {parte: [0,1,2]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -q git+https://github.com/resemble-ai/chatterbox.git && pip install -q openai-whisper
+      - run: python scripts/galpao.py ${{ matrix.parte }}
+      - run: |
+          git config user.name "serie-nexo"; git config user.email "actions@github.com"
+          git add serie-nexo/galpao && git commit -m "falas galpao ${{ matrix.parte }} [skip ci]"
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin serie-nexo && git push origin HEAD:serie-nexo && exit 0; sleep $((RANDOM%20+5)); done; exit 1
