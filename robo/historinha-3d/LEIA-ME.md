@@ -66,3 +66,15 @@ Ele aprovou o padrão ("é isso mesmo") e pediu para somar:
 5. **Gancho no final**, sempre.
 6. **Resumo do episódio anterior:** ideia dele, ainda em dúvida ("não sei"). Sugestão do Claude: gancho primeiro, depois resumo de 4 a 6 s. Testar na Parte 6 e esperar a opinião dele.
 7. **Duração:** 1min a 1min30. Arquivo continua abaixo de 9,4 MB.
+
+## Materiais do Peres: uso obrigatório (cobrado por ele em 28/12/2026)
+Até a Parte 5 só foram usadas `nexo-studio` e `nexo-anime`. Da Parte 6 em diante, abrir também, ANTES de dirigir:
+- `diretor-de-cena`: para cada cena, som que abre, de quem é o olho, três ideias (a óbvia quase sempre sai).
+- `cenarios-pionopolis`: lugares, objetos, hora, luz e `references/direcao.md`. Adaptar ao traço da historinha, sem colar o acabamento do anime.
+- `anatomia-personagens`: poses, caminhada, medida e lado da mão, como gabarito do boneco. O boneco da historinha é simplificado: usar pose, peso e ritmo; a proporção travada dele não muda.
+
+Regras tiradas de pesquisa (28/12/2026):
+- Primeiros 3 s com pessoa, movimento e estranheza.
+- Cortar quando a ação muda, não por enfeite. O olho do público procura rosto e movimento: usar isso para guiar a atenção.
+- Alternar emoção (alívio, susto, aperto) dentro do mesmo vídeo.
+- Terminar em aberto e responder logo no próximo: o que agrada é a resposta, não a espera sem fim.
