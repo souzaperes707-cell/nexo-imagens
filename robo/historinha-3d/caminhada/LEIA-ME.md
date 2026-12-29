@@ -3,7 +3,7 @@ Ideia dele: usar os Cenários de Pionópolis (skill `cenarios-pionopolis`) como 
 
 ## Regras (valem para QUALQUER personagem)
 1. **Três vistas:** `andaFrente`, `andaLado`, `andaCostas` em `pers3.mjs`, 24 passos por ciclo.
-2. **Direção:** de lado é desenhado olhando para a direita; para a esquerda, espelhar. De frente e de costas NÃO espelhar quem tem detalhe de um lado só (broche da Helena).
+2. **Sempre andar para a frente:** para girar ao contrário, inverter só o ângulo, nunca a ordem dos quadros (a Helena andou de ré no teste). **Direção:** de lado é desenhado olhando para a direita; para a esquerda, espelhar. De frente e de costas NÃO espelhar quem tem detalhe de um lado só (broche da Helena).
 3. **Braços:** sempre alternados e opostos à perna, saindo do ombro para a frente. O da frente dobra o cotovelo e sobe; o de trás desce esticado. De costas a mão nunca passa por cima do corpo.
 4. **Pernas:** no apoio, quase reta, pé inteiro no chão; na passada o joelho dobra de leve. Pernas separadas, sapato por cima da calça.
 5. **Contorno sutil:** linha fina (`LC`, 0,38 da antiga). Olho, boca e nariz continuam legíveis.
