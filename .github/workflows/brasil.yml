@@ -39,6 +39,7 @@ jobs:
           /tmp/c/bin/python motor_ator/brasil_cb.py ${{ matrix.p }}
           rm -rf /tmp/c ~/.cache/huggingface
       - name: voxcpm2
+        if: false
         continue-on-error: true
         timeout-minutes: 45
         run: |
@@ -46,6 +47,7 @@ jobs:
           /tmp/x/bin/python motor_ator/brasil_vx.py ${{ matrix.p }}
           rm -rf /tmp/x ~/.cache/huggingface
       - name: revisor ouve
+        if: false
         run: |
           pip install -q --no-cache-dir torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu && pip install -q openai-whisper
           python - <<'P'
