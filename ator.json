@@ -1,28 +1,28 @@
 {
- "povo_m": {
-  "voz": "Female Brazilian, about 30, clean natural warm voice, native Brazilian Portuguese accent, studio quality, no background noise.",
+ "povo_p": {
+  "voz": "Female Brazilian, 28, bright clear natural voice, native Brazilian Portuguese accent, neutral São Paulo accent, clean studio recording, no background noise.",
   "falas": [
    [
-    "Mãe... você não acredita. Mãe... meu dinheiro sumiu. Mãe... todo o meu dinheiro da conta sumiu.",
-    "Whispering softly on the phone late at night, close to the microphone, in shock, long pauses between sentences, clear diction, voice trembling a little at the end."
+    "Mãe, você não acredita. Mãe, meu dinheiro sumiu. Mãe, todo o meu dinheiro da conta sumiu.",
+    "Speaking at normal full voice on the phone to her mother, not whispering. Worried and in disbelief, everyday natural talk, voice breaking slightly at the last sentence."
    ]
   ]
  },
- "povo_n": {
-  "voz": "Female Brazilian, about 30, clean natural warm voice, native Brazilian Portuguese accent, studio quality, no background noise.",
+ "povo_q": {
+  "voz": "Female Brazilian, 35, warm medium-low natural voice, native Brazilian Portuguese accent, neutral São Paulo accent, clean studio recording, no background noise.",
   "falas": [
    [
-    "Mãe... você não acredita. Mãe... meu dinheiro sumiu. Mãe... todo o meu dinheiro da conta sumiu.",
-    "Hushed low voice, almost a whisper, slow, disbelief, breathing between the sentences, very clear pronunciation, holding back tears."
+    "Mãe, você não acredita. Mãe, meu dinheiro sumiu. Mãe, todo o meu dinheiro da conta sumiu.",
+    "Normal conversational volume, fully voiced, not whispering. Scared, short of breath, like a real phone call with bad news, small pauses."
    ]
   ]
  },
- "povo_o": {
-  "voz": "Female Brazilian, about 40, clean soft low voice, native Brazilian Portuguese accent, studio quality.",
+ "povo_r": {
+  "voz": "Female Brazilian, 24, youthful clear voice, native Brazilian Portuguese accent, neutral São Paulo accent, clean studio recording, no background noise.",
   "falas": [
    [
-    "Mãe... você não acredita. Mãe... meu dinheiro sumiu. Mãe... todo o meu dinheiro da conta sumiu.",
-    "Quiet intimate whisper to her mother on the phone, slow, long pauses, stunned, clear diction."
+    "Mãe, você não acredita. Mãe, meu dinheiro sumiu. Mãe, todo o meu dinheiro da conta sumiu.",
+    "Fully voiced normal speech, not a whisper, not a shout. Nervous and stunned, talking to her mother on the phone, realistic."
    ]
   ]
  }
