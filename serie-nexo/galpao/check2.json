@@ -1,0 +1,388 @@
+{
+ "03v_t0.wav": {
+  "alvo": "Vai.",
+  "text": " Vai!",
+  "words": [
+   [
+    " Vai!",
+    0.0,
+    0.24
+   ]
+  ]
+ },
+ "03v_t1.wav": {
+  "alvo": "Vai.",
+  "text": " Vai!",
+  "words": [
+   [
+    " Vai!",
+    0.0,
+    0.34
+   ]
+  ]
+ },
+ "03v_t2.wav": {
+  "alvo": "Vai.",
+  "text": " Vai!",
+  "words": [
+   [
+    " Vai!",
+    0.0,
+    0.36
+   ]
+  ]
+ },
+ "03v_t3.wav": {
+  "alvo": "Vai.",
+  "text": " Vai!",
+  "words": [
+   [
+    " Vai!",
+    0.0,
+    0.42
+   ]
+  ]
+ },
+ "06n_t0.wav": {
+  "alvo": "Então eles sabem o que temos. Nós não sabemos o que eles têm.",
+  "text": " Então, eles sabem o que temos. Nós não sabemos o que eles têm.",
+  "words": [
+   [
+    " Então,",
+    0.0,
+    0.48
+   ],
+   [
+    " eles",
+    0.54,
+    0.68
+   ],
+   [
+    " sabem",
+    0.68,
+    0.98
+   ],
+   [
+    " o",
+    0.98,
+    1.16
+   ],
+   [
+    " que",
+    1.16,
+    1.22
+   ],
+   [
+    " temos.",
+    1.22,
+    1.52
+   ],
+   [
+    " Nós",
+    2.12,
+    2.32
+   ],
+   [
+    " não",
+    2.32,
+    2.52
+   ],
+   [
+    " sabemos",
+    2.52,
+    2.88
+   ],
+   [
+    " o",
+    2.88,
+    3.16
+   ],
+   [
+    " que",
+    3.16,
+    3.24
+   ],
+   [
+    " eles",
+    3.24,
+    3.38
+   ],
+   [
+    " têm.",
+    3.38,
+    3.64
+   ]
+  ]
+ },
+ "06n_t1.wav": {
+  "alvo": "Então eles sabem o que temos. Nós não sabemos o que eles têm.",
+  "text": " Então eles sabem o que temos. Nós não sabemos o que eles têm.",
+  "words": [
+   [
+    " Então",
+    0.0,
+    0.36
+   ],
+   [
+    " eles",
+    0.36,
+    0.56
+   ],
+   [
+    " sabem",
+    0.56,
+    0.84
+   ],
+   [
+    " o",
+    0.84,
+    1.0
+   ],
+   [
+    " que",
+    1.0,
+    1.06
+   ],
+   [
+    " temos.",
+    1.06,
+    1.34
+   ],
+   [
+    " Nós",
+    1.78,
+    1.92
+   ],
+   [
+    " não",
+    1.92,
+    2.1
+   ],
+   [
+    " sabemos",
+    2.1,
+    2.38
+   ],
+   [
+    " o",
+    2.38,
+    2.6
+   ],
+   [
+    " que",
+    2.6,
+    2.68
+   ],
+   [
+    " eles",
+    2.68,
+    2.82
+   ],
+   [
+    " têm.",
+    2.82,
+    3.0
+   ]
+  ]
+ },
+ "06n_t2.wav": {
+  "alvo": "Então eles sabem o que temos. Nós não sabemos o que eles têm.",
+  "text": " Então, eles sabem o que temos. Nós não sabemos o que eles têm.",
+  "words": [
+   [
+    " Então,",
+    0.0,
+    0.38
+   ],
+   [
+    " eles",
+    0.48,
+    0.58
+   ],
+   [
+    " sabem",
+    0.58,
+    0.92
+   ],
+   [
+    " o",
+    0.92,
+    1.12
+   ],
+   [
+    " que",
+    1.12,
+    1.18
+   ],
+   [
+    " temos.",
+    1.18,
+    1.46
+   ],
+   [
+    " Nós",
+    1.9,
+    2.02
+   ],
+   [
+    " não",
+    2.02,
+    2.16
+   ],
+   [
+    " sabemos",
+    2.16,
+    2.44
+   ],
+   [
+    " o",
+    2.44,
+    2.64
+   ],
+   [
+    " que",
+    2.64,
+    2.72
+   ],
+   [
+    " eles",
+    2.72,
+    2.84
+   ],
+   [
+    " têm.",
+    2.84,
+    3.1
+   ]
+  ]
+ },
+ "09v_t0.wav": {
+  "alvo": "Temos tempo. Pouco. Mas temos.",
+  "text": " Temos tempo, pouco, mas temos.",
+  "words": [
+   [
+    " Temos",
+    0.0,
+    0.4
+   ],
+   [
+    " tempo,",
+    0.4,
+    1.0
+   ],
+   [
+    " pouco,",
+    1.48,
+    1.98
+   ],
+   [
+    " mas",
+    2.38,
+    2.58
+   ],
+   [
+    " temos.",
+    2.58,
+    2.96
+   ]
+  ]
+ },
+ "09v_t1.wav": {
+  "alvo": "Temos tempo. Pouco. Mas temos.",
+  "text": " Temos tempo. Pouco, mas tem-me.",
+  "words": [
+   [
+    " Temos",
+    0.0,
+    0.3
+   ],
+   [
+    " tempo.",
+    0.3,
+    0.66
+   ],
+   [
+    " Pouco,",
+    1.14,
+    1.52
+   ],
+   [
+    " mas",
+    1.74,
+    1.84
+   ],
+   [
+    " tem",
+    1.84,
+    2.1
+   ],
+   [
+    "-me.",
+    2.1,
+    2.28
+   ]
+  ]
+ },
+ "09v_t2.wav": {
+  "alvo": "Temos tempo. Pouco. Mas temos.",
+  "text": " Temos tempo, pouco, mas temos...",
+  "words": [
+   [
+    " Temos",
+    0.0,
+    0.3
+   ],
+   [
+    " tempo,",
+    0.3,
+    0.72
+   ],
+   [
+    " pouco,",
+    1.04,
+    1.38
+   ],
+   [
+    " mas",
+    2.06,
+    2.36
+   ],
+   [
+    " temos...",
+    2.36,
+    3.3
+   ]
+  ]
+ },
+ "09v_t3.wav": {
+  "alvo": "Temos tempo. Pouco. Mas temos.",
+  "text": " Temos tempo, pouco, mas temos.",
+  "words": [
+   [
+    " Temos",
+    0.0,
+    0.4
+   ],
+   [
+    " tempo,",
+    0.4,
+    0.74
+   ],
+   [
+    " pouco,",
+    1.1,
+    1.34
+   ],
+   [
+    " mas",
+    1.72,
+    1.86
+   ],
+   [
+    " temos.",
+    1.86,
+    2.14
+   ]
+  ]
+ }
+}
