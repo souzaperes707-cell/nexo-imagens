@@ -1,27 +1,28 @@
 {
- "povo_g": {
-  "voz": "Female Brazilian, about 35, native Brazilian Portuguese accent.",
+ "povo_m": {
+  "voz": "Female Brazilian, about 30, clean natural warm voice, native Brazilian Portuguese accent, studio quality, no background noise.",
   "falas": [
    [
-    "Mãe? Mãe, tá me ouvindo? Meu dinheiro sumiu!",
-    "Phone call, worried at first, then crying and panicking."
-   ],
-   [
-    "Todas as minhas economias... todas!",
-    "Sobbing into a voice message, breaking down."
+    "Mãe... você não acredita. Mãe... meu dinheiro sumiu. Mãe... todo o meu dinheiro da conta sumiu.",
+    "Whispering softly on the phone late at night, close to the microphone, in shock, long pauses between sentences, clear diction, voice trembling a little at the end."
    ]
   ]
  },
- "povo_h": {
-  "voz": "Male Brazilian, about 40, native Brazilian Portuguese accent.",
+ "povo_n": {
+  "voz": "Female Brazilian, about 30, clean natural warm voice, native Brazilian Portuguese accent, studio quality, no background noise.",
   "falas": [
    [
-    "Cara, eu não acredito... todo o meu dinheiro sumiu!",
-    "Voice message to a friend, stunned, shaky breath, then desperate anger."
-   ],
+    "Mãe... você não acredita. Mãe... meu dinheiro sumiu. Mãe... todo o meu dinheiro da conta sumiu.",
+    "Hushed low voice, almost a whisper, slow, disbelief, breathing between the sentences, very clear pronunciation, holding back tears."
+   ]
+  ]
+ },
+ "povo_o": {
+  "voz": "Female Brazilian, about 40, clean soft low voice, native Brazilian Portuguese accent, studio quality.",
+  "falas": [
    [
-    "Pai? Pai, atende! Olha a tua conta!",
-    "Phone call, very urgent, almost shouting."
+    "Mãe... você não acredita. Mãe... meu dinheiro sumiu. Mãe... todo o meu dinheiro da conta sumiu.",
+    "Quiet intimate whisper to her mother on the phone, slow, long pauses, stunned, clear diction."
    ]
   ]
  }
