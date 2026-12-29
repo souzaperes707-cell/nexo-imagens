@@ -1,0 +1,337 @@
+{
+ "01d_t0.wav": {
+  "alvo": "Tem viatura dois quarteirões atrás.",
+  "text": " tem viatura dois quarteirões atrás.",
+  "words": [
+   [
+    " tem",
+    0.0,
+    0.16
+   ],
+   [
+    " viatura",
+    0.16,
+    0.78
+   ],
+   [
+    " dois",
+    0.78,
+    1.1
+   ],
+   [
+    " quarteirões",
+    1.1,
+    1.84
+   ],
+   [
+    " atrás.",
+    1.84,
+    2.14
+   ]
+  ]
+ },
+ "01d_t1.wav": {
+  "alvo": "Tem viatura dois quarteirões atrás.",
+  "text": " tem viatura dois quarteirões atrás.",
+  "words": [
+   [
+    " tem",
+    0.0,
+    0.14
+   ],
+   [
+    " viatura",
+    0.14,
+    0.62
+   ],
+   [
+    " dois",
+    0.62,
+    0.9
+   ],
+   [
+    " quarteirões",
+    0.9,
+    1.6
+   ],
+   [
+    " atrás.",
+    1.6,
+    1.9
+   ]
+  ]
+ },
+ "01d_t2.wav": {
+  "alvo": "Tem viatura dois quarteirões atrás.",
+  "text": " tem viatura dois quarteirões atrás.",
+  "words": [
+   [
+    " tem",
+    0.0,
+    0.22
+   ],
+   [
+    " viatura",
+    0.22,
+    0.8
+   ],
+   [
+    " dois",
+    0.8,
+    1.2
+   ],
+   [
+    " quarteirões",
+    1.2,
+    1.88
+   ],
+   [
+    " atrás.",
+    1.88,
+    2.16
+   ]
+  ]
+ },
+ "04n_t0.wav": {
+  "alvo": "Onde estávamos mesmo?",
+  "text": " onde estávamos mesmo?",
+  "words": [
+   [
+    " onde",
+    0.0,
+    0.32
+   ],
+   [
+    " estávamos",
+    0.32,
+    0.88
+   ],
+   [
+    " mesmo?",
+    0.88,
+    1.2
+   ]
+  ]
+ },
+ "04n_t1.wav": {
+  "alvo": "Onde estávamos mesmo?",
+  "text": " Onde estávamos mesmo?",
+  "words": [
+   [
+    " Onde",
+    0.0,
+    0.28
+   ],
+   [
+    " estávamos",
+    0.28,
+    0.74
+   ],
+   [
+    " mesmo?",
+    0.74,
+    1.08
+   ]
+  ]
+ },
+ "04n_t2.wav": {
+  "alvo": "Onde estávamos mesmo?",
+  "text": " Onde estávamos mesmo?",
+  "words": [
+   [
+    " Onde",
+    0.0,
+    0.26
+   ],
+   [
+    " estávamos",
+    0.26,
+    0.66
+   ],
+   [
+    " mesmo?",
+    0.66,
+    0.96
+   ]
+  ]
+ },
+ "04n_t3.wav": {
+  "alvo": "Onde estávamos mesmo?",
+  "text": " Onde estávamos mesmo?",
+  "words": [
+   [
+    " Onde",
+    0.0,
+    0.36
+   ],
+   [
+    " estávamos",
+    0.36,
+    0.82
+   ],
+   [
+    " mesmo?",
+    0.82,
+    1.14
+   ]
+  ]
+ },
+ "07h_t0.wav": {
+  "alvo": "Tem como descobrir o que eles sabem sobre nós?",
+  "text": " E tem como descobrir o que eles sabem sobre nós?",
+  "words": [
+   [
+    " E",
+    0.0,
+    0.0
+   ],
+   [
+    " tem",
+    0.0,
+    0.1
+   ],
+   [
+    " como",
+    0.1,
+    0.44
+   ],
+   [
+    " descobrir",
+    0.44,
+    1.1
+   ],
+   [
+    " o",
+    1.1,
+    1.34
+   ],
+   [
+    " que",
+    1.34,
+    1.46
+   ],
+   [
+    " eles",
+    1.46,
+    1.62
+   ],
+   [
+    " sabem",
+    1.62,
+    2.02
+   ],
+   [
+    " sobre",
+    2.02,
+    2.38
+   ],
+   [
+    " nós?",
+    2.38,
+    2.68
+   ]
+  ]
+ },
+ "07h_t1.wav": {
+  "alvo": "Tem como descobrir o que eles sabem sobre nós?",
+  "text": " Tem como descobrir o que eles sabem sobre nós?",
+  "words": [
+   [
+    " Tem",
+    0.0,
+    0.22
+   ],
+   [
+    " como",
+    0.22,
+    0.48
+   ],
+   [
+    " descobrir",
+    0.48,
+    1.08
+   ],
+   [
+    " o",
+    1.08,
+    1.32
+   ],
+   [
+    " que",
+    1.32,
+    1.46
+   ],
+   [
+    " eles",
+    1.46,
+    1.6
+   ],
+   [
+    " sabem",
+    1.6,
+    1.94
+   ],
+   [
+    " sobre",
+    1.94,
+    2.3
+   ],
+   [
+    " nós?",
+    2.3,
+    2.64
+   ]
+  ]
+ },
+ "07h_t2.wav": {
+  "alvo": "Tem como descobrir o que eles sabem sobre nós?",
+  "text": " Tem como descobrir o que eles sabem sobre nós?",
+  "words": [
+   [
+    " Tem",
+    0.0,
+    0.26
+   ],
+   [
+    " como",
+    0.26,
+    0.56
+   ],
+   [
+    " descobrir",
+    0.56,
+    1.18
+   ],
+   [
+    " o",
+    1.18,
+    1.44
+   ],
+   [
+    " que",
+    1.44,
+    1.58
+   ],
+   [
+    " eles",
+    1.58,
+    1.7
+   ],
+   [
+    " sabem",
+    1.7,
+    2.06
+   ],
+   [
+    " sobre",
+    2.06,
+    2.44
+   ],
+   [
+    " nós?",
+    2.44,
+    2.74
+   ]
+  ]
+ }
+}
