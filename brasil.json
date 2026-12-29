@@ -1,0 +1,88 @@
+{
+ "davi": {
+  "falas": [
+   [
+    "Isso não foi erro! Foi feito!",
+    0.75,
+    0.35,
+    "angry, loud, indignant, speaking to a crowd"
+   ],
+   [
+    "Isso não foi erro, gente. Isso foi feito!",
+    0.7,
+    0.4,
+    "indignant, firm, emotional"
+   ]
+  ]
+ },
+ "nando": {
+  "falas": [
+   [
+    "Segura aí, segura!",
+    0.7,
+    0.4,
+    "urgent, tense, driving fast"
+   ],
+   [
+    "Segura aí que eu conheço um atalho!",
+    0.65,
+    0.4,
+    "urgent but confident, street-smart"
+   ]
+  ]
+ },
+ "vargas": {
+  "falas": [
+   [
+    "O que tem que ficar bem claro...",
+    0.45,
+    0.45,
+    "serious, low, controlled"
+   ],
+   [
+    "é que eu estava numa posição em que eu tinha que cumprir ordens.",
+    0.5,
+    0.45,
+    "ashamed, heavy, low"
+   ],
+   [
+    "Hoje eu tô do outro lado.",
+    0.5,
+    0.45,
+    "firm, quiet, decided"
+   ],
+   [
+    "E entendo um pouco melhor você.",
+    0.5,
+    0.45,
+    "sincere, low, humble"
+   ]
+  ]
+ },
+ "narrador_serie": {
+  "falas": [
+   [
+    "Uns esperaram voltar. Outros foram pra rua.",
+    0.45,
+    0.45,
+    "calm natural narration"
+   ],
+   [
+    "Um ano depois, cinco pessoas totalmente diferentes entraram na mesma lista.",
+    0.45,
+    0.45,
+    "calm natural narration"
+   ]
+  ]
+ },
+ "maira": {
+  "falas": [
+   [
+    "Desliga o celular agora. Eles tão ouvindo.",
+    0.65,
+    0.4,
+    "alarmed, quick, low voice"
+   ]
+  ]
+ }
+}
