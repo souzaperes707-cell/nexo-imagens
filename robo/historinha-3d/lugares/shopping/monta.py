@@ -64,7 +64,7 @@ def main(ii):
             if y>=700 and not fil:fil=True;frenteR(fr,IL,int(490*S),int(160*S),int(1262*S),int(770*S))
             sombra(fr,x,y,h);poe(fr,k,x,y,h)
         frenteR(fr,CAN,0,int(760*S),int(200*S),H);frenteR(fr,CAN,int(1400*S),int(760*S),W,H)
-        cv2.imwrite(f'fr/{i:04d}.jpg',fr,[1,95])
+        cv2.imwrite(f'fr3/{i:04d}.jpg',fr,[1,95])
         if i%48==0:print(i,flush=True)
 def esc_draw(fr,E,fs):
     import escada

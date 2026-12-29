@@ -54,6 +54,25 @@ reta('rosa',-480,694,1,.95,'neutro',{'1':'#8d6bd6'})
 reta('loira',-1010,774,1,1.0,'sorriso',{'1':'#e2403c'});reta('menina',-1125,766,1,1.0,'sorriso',{'-1':'#f5c52a'},.68)
 reta('teal',2700,690,-1,.95,'sorriso',{'-1':'#2f73d0'});reta('verde',2960,694,-1,1.0,'sorriso',{'1':'#f4f2ee'});reta('homemV',2150,775,-1,1.,'neutro',{'1':'#b98a4a'})
 reta('pretoB',1120,0,1,1.05,'sorriso',{'1':'#2f73d0'},1,1);reta('verde',330,0,1,.95,'sorriso',{'-1':'#e2403c'},1,1);reta('teal',560,0,1,1.1,'neutro',{},1,1)
+# ---- ROUPAS: ninguem repete. Cada figurante recebe camisa, calca, manga, estampa e cabelo proprios
+CAMISA=['#1f8a92','#f0c23a','#c8323a','#e85aa0','#2f63c8','#4aa565','#e9e4d8','#9a6bd0','#8a6a45','#f08a3c','#2b3550','#7fb8d8','#b5d06a','#7a2f45','#f4f2ee','#5a6b3a','#ef8f86','#3a3a42','#4fc0a8','#d9a441','#5b4a9c','#a8483a','#cfd6de','#e06a3a','#286a4a','#d78fc0','#93a7b8','#6b4a34','#f3dc8a','#1c4f7a']
+CALCA=['#27355f','#5b5650','#33404f','#8a7a5e','#4a5f8a','#2a2a30','#6b3f4a','#3f5a4a','#b9ae98','#51628f']
+CAB=['#4a3024','#1d1512','#c99a4b','#7a4c33','#c9c4bb','#2b1d16','#a0522d','#5a3a28','#8b8078']
+LIS=[None,None,'#ffffff',None,None,'#2b3550',None,'#f0c23a',None,None,'#c8323a',None]
+def veste():
+    usados=set()
+    for i,a in enumerate(A):
+        c=CAMISA[i%len(CAMISA)];k=dict(roupa=c,roupa2=c,calca=CALCA[(i*7+i//10)%10],curta=0 if i%4==2 else 1)
+        if a['n'] not in('negroA','negraR','pretoB','neto'):k['cabelo']='#c9c4bb' if a['n']=='senhorC' else CAB[(i*4+1)%9]
+        if a.get('k',1)<.9 and k.get('cabelo') in('#c9c4bb','#8b8078'):k['cabelo']='#5a3526'   # crianca nunca grisalha
+        l=LIS[(i*5)%12]
+        if l and l!=c:k['listra']=l
+        k={x:y for x,y in k.items() if y is not None};a['look']=k;t=(k['roupa'],k.get('listra'));assert t not in usados,t;usados.add(t)
+    # sacola tambem nao repete a cor da camisa
+    for a in A:
+        for s_,c in list(a['sac'].items()):
+            if c==a['look']['roupa']:a['sac'][s_]='#f4f2ee' if c!='#f4f2ee' else '#2f73d0'
+veste()
 def estado(a,t):
     if a['tipo']=='volta':x,y,h,g,modo,onde=volta(t,a['ini']);v=1.
     else:
@@ -81,7 +100,7 @@ def quadro_lista(i):
     for j,a in enumerate(A):
         e=estado(a,t)
         if e is None:continue
-        x,y,h,g,modo,onde,f=e;o=dict(ex=a['ex'],sac=a['sac'])
+        x,y,h,g,modo,onde,f=e;o=dict(ex=a['ex'],sac=a['sac'],look=a['look'])
         if modo=='para':o.update(passo=0,bal=0)
         if (t+j*.77)%3.1<.12:o['blink']=1
         L.append((onde,y,x,h,pede(a['n'],g,f,o,h)))

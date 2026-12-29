@@ -30,3 +30,10 @@ Pasta `robo/historinha-3d/lugares/shopping`. Ordem: `limpa.py` (tira as pessoas 
 - Na escada a pessoa fica parada e o pé anda junto com o degrau. Quem chega em cima segue pelo corredor, quem chega embaixo sai andando.
 - Tiara e outros acessórios precisam acompanhar o giro da cabeça (a primeira versão virou um risco vermelho).
 - Caminhos da sessão original: /home/claude/shop.
+
+## Regras de multidão (Peres aprovou em 28/12/2026: "ficou ótimo")
+1. **Lugar com gente tem gente andando:** shopping, rua, praça, terminal, hospital, escola, mercado. Coadjuvantes entram sempre que o lugar pedir.
+2. **Ninguém com roupa igual.** Cada figurante tem cor de camisa, calça, manga, estampa e cabelo próprios (`veste()` em `filme.py`, com trava que para a gravação se repetir). Atenção maior na fila da escada, onde um fica logo atrás do outro.
+3. **Criança nunca sai grisalha**, e a sacola não tem a mesma cor da camisa.
+4. **Som de fundo baixo:** motor de escada quase imperceptível (27 dB abaixo da música). Murmúrio de gente feito com falas gravadas e sobrepostas, nunca com ruído, que vira chiado. Se houver diálogo, baixar mais.
+5. Os protagonistas ficam no meio e nada cobre o rosto deles.
