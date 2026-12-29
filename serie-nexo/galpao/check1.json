@@ -1,0 +1,696 @@
+{
+ "02n_t0.wav": {
+  "alvo": "Conheço um lugar onde câmera não alcança. Dois minutos.",
+  "text": " Conheça um lugar onde a câmera não alcança. Dois minutos.",
+  "words": [
+   [
+    " Conheça",
+    0.0,
+    0.56
+   ],
+   [
+    " um",
+    0.56,
+    0.7
+   ],
+   [
+    " lugar",
+    0.7,
+    1.02
+   ],
+   [
+    " onde",
+    1.02,
+    1.26
+   ],
+   [
+    " a",
+    1.26,
+    1.36
+   ],
+   [
+    " câmera",
+    1.36,
+    1.64
+   ],
+   [
+    " não",
+    1.64,
+    1.86
+   ],
+   [
+    " alcança.",
+    1.86,
+    2.48
+   ],
+   [
+    " Dois",
+    2.8,
+    3.14
+   ],
+   [
+    " minutos.",
+    3.14,
+    3.42
+   ]
+  ]
+ },
+ "02n_t1.wav": {
+  "alvo": "Conheço um lugar onde câmera não alcança. Dois minutos.",
+  "text": " Conheça um lugar onde a câmera não alcança. Dois minutos.",
+  "words": [
+   [
+    " Conheça",
+    0.0,
+    0.5
+   ],
+   [
+    " um",
+    0.5,
+    0.6
+   ],
+   [
+    " lugar",
+    0.6,
+    0.88
+   ],
+   [
+    " onde",
+    0.88,
+    1.12
+   ],
+   [
+    " a",
+    1.12,
+    1.2
+   ],
+   [
+    " câmera",
+    1.2,
+    1.44
+   ],
+   [
+    " não",
+    1.44,
+    1.66
+   ],
+   [
+    " alcança.",
+    1.66,
+    2.22
+   ],
+   [
+    " Dois",
+    2.44,
+    2.74
+   ],
+   [
+    " minutos.",
+    2.74,
+    3.0
+   ]
+  ]
+ },
+ "02n_t2.wav": {
+  "alvo": "Conheço um lugar onde câmera não alcança. Dois minutos.",
+  "text": " Conheça um lugar onde câmera não alcança. 2 minutos.",
+  "words": [
+   [
+    " Conheça",
+    0.0,
+    0.54
+   ],
+   [
+    " um",
+    0.54,
+    0.62
+   ],
+   [
+    " lugar",
+    0.62,
+    0.92
+   ],
+   [
+    " onde",
+    0.92,
+    1.14
+   ],
+   [
+    " câmera",
+    1.14,
+    1.54
+   ],
+   [
+    " não",
+    1.54,
+    1.8
+   ],
+   [
+    " alcança.",
+    1.8,
+    2.42
+   ],
+   [
+    " 2",
+    2.64,
+    2.92
+   ],
+   [
+    " minutos.",
+    2.92,
+    3.3
+   ]
+  ]
+ },
+ "05r_t0.wav": {
+  "alvo": "Estávamos descobrindo que o chip não diz tudo que precisamos saber. E que o sistema sabe que temos o chip.",
+  "text": " estávamos descobrindo que o chip não diz tudo o que precisamos saber e que o sistema sabe que temos o chip.",
+  "words": [
+   [
+    " estávamos",
+    0.0,
+    0.5
+   ],
+   [
+    " descobrindo",
+    0.5,
+    1.2
+   ],
+   [
+    " que",
+    1.2,
+    1.38
+   ],
+   [
+    " o",
+    1.38,
+    1.5
+   ],
+   [
+    " chip",
+    1.5,
+    1.68
+   ],
+   [
+    " não",
+    1.68,
+    1.92
+   ],
+   [
+    " diz",
+    1.92,
+    2.16
+   ],
+   [
+    " tudo",
+    2.16,
+    2.44
+   ],
+   [
+    " o",
+    2.44,
+    2.6
+   ],
+   [
+    " que",
+    2.6,
+    2.66
+   ],
+   [
+    " precisamos",
+    2.66,
+    3.16
+   ],
+   [
+    " saber",
+    3.16,
+    3.58
+   ],
+   [
+    " e",
+    4.16,
+    4.4
+   ],
+   [
+    " que",
+    4.4,
+    4.52
+   ],
+   [
+    " o",
+    4.52,
+    4.6
+   ],
+   [
+    " sistema",
+    4.6,
+    4.92
+   ],
+   [
+    " sabe",
+    4.92,
+    5.32
+   ],
+   [
+    " que",
+    5.32,
+    5.48
+   ],
+   [
+    " temos",
+    5.48,
+    5.72
+   ],
+   [
+    " o",
+    5.72,
+    5.9
+   ],
+   [
+    " chip.",
+    5.9,
+    6.12
+   ]
+  ]
+ },
+ "05r_t1.wav": {
+  "alvo": "Estávamos descobrindo que o chip não diz tudo que precisamos saber. E que o sistema sabe que temos o chip.",
+  "text": " estávamos descobrindo que o chip não diz tudo o que precisamos saber e que o sistema sabe que temos o chip.",
+  "words": [
+   [
+    " estávamos",
+    0.0,
+    0.8
+   ],
+   [
+    " descobrindo",
+    0.8,
+    1.52
+   ],
+   [
+    " que",
+    1.52,
+    1.68
+   ],
+   [
+    " o",
+    1.68,
+    1.8
+   ],
+   [
+    " chip",
+    1.8,
+    2.04
+   ],
+   [
+    " não",
+    2.04,
+    2.34
+   ],
+   [
+    " diz",
+    2.34,
+    2.62
+   ],
+   [
+    " tudo",
+    2.62,
+    2.9
+   ],
+   [
+    " o",
+    2.9,
+    3.06
+   ],
+   [
+    " que",
+    3.06,
+    3.12
+   ],
+   [
+    " precisamos",
+    3.12,
+    3.72
+   ],
+   [
+    " saber",
+    3.72,
+    4.16
+   ],
+   [
+    " e",
+    4.7,
+    4.98
+   ],
+   [
+    " que",
+    4.98,
+    5.12
+   ],
+   [
+    " o",
+    5.12,
+    5.22
+   ],
+   [
+    " sistema",
+    5.22,
+    5.68
+   ],
+   [
+    " sabe",
+    5.68,
+    6.08
+   ],
+   [
+    " que",
+    6.08,
+    6.26
+   ],
+   [
+    " temos",
+    6.26,
+    6.54
+   ],
+   [
+    " o",
+    6.54,
+    6.72
+   ],
+   [
+    " chip.",
+    6.72,
+    6.94
+   ]
+  ]
+ },
+ "05r_t2.wav": {
+  "alvo": "Estávamos descobrindo que o chip não diz tudo que precisamos saber. E que o sistema sabe que temos o chip.",
+  "text": " estávamos descobrindo que o chip não diz tudo o que precisamos saber e que o sistema sabe que temos o chip.",
+  "words": [
+   [
+    " estávamos",
+    0.0,
+    0.72
+   ],
+   [
+    " descobrindo",
+    0.72,
+    1.5
+   ],
+   [
+    " que",
+    1.5,
+    1.68
+   ],
+   [
+    " o",
+    1.68,
+    1.82
+   ],
+   [
+    " chip",
+    1.82,
+    2.06
+   ],
+   [
+    " não",
+    2.06,
+    2.34
+   ],
+   [
+    " diz",
+    2.34,
+    2.62
+   ],
+   [
+    " tudo",
+    2.62,
+    3.06
+   ],
+   [
+    " o",
+    3.06,
+    3.24
+   ],
+   [
+    " que",
+    3.24,
+    3.28
+   ],
+   [
+    " precisamos",
+    3.28,
+    3.84
+   ],
+   [
+    " saber",
+    3.84,
+    4.28
+   ],
+   [
+    " e",
+    4.94,
+    5.22
+   ],
+   [
+    " que",
+    5.22,
+    5.34
+   ],
+   [
+    " o",
+    5.34,
+    5.42
+   ],
+   [
+    " sistema",
+    5.42,
+    5.82
+   ],
+   [
+    " sabe",
+    5.82,
+    6.24
+   ],
+   [
+    " que",
+    6.24,
+    6.42
+   ],
+   [
+    " temos",
+    6.42,
+    6.74
+   ],
+   [
+    " o",
+    6.74,
+    6.96
+   ],
+   [
+    " chip.",
+    6.96,
+    7.18
+   ]
+  ]
+ },
+ "08m_t0.wav": {
+  "alvo": "Não diretamente. Mas tem como inferir pela forma como eles estão respondendo.",
+  "text": " não diretamente, mas tem como inferir pela forma como eles estão respondendo.",
+  "words": [
+   [
+    " não",
+    0.0,
+    0.32
+   ],
+   [
+    " diretamente,",
+    0.32,
+    1.14
+   ],
+   [
+    " mas",
+    1.64,
+    1.92
+   ],
+   [
+    " tem",
+    1.92,
+    2.18
+   ],
+   [
+    " como",
+    2.18,
+    2.42
+   ],
+   [
+    " inferir",
+    2.42,
+    2.96
+   ],
+   [
+    " pela",
+    2.96,
+    3.16
+   ],
+   [
+    " forma",
+    3.16,
+    3.58
+   ],
+   [
+    " como",
+    3.58,
+    3.86
+   ],
+   [
+    " eles",
+    3.86,
+    4.12
+   ],
+   [
+    " estão",
+    4.12,
+    4.4
+   ],
+   [
+    " respondendo.",
+    4.4,
+    5.04
+   ]
+  ]
+ },
+ "08m_t1.wav": {
+  "alvo": "Não diretamente. Mas tem como inferir pela forma como eles estão respondendo.",
+  "text": " não diretamente, mas tem como inferir pela forma como eles estão respondendo.",
+  "words": [
+   [
+    " não",
+    0.0,
+    0.3
+   ],
+   [
+    " diretamente,",
+    0.3,
+    1.16
+   ],
+   [
+    " mas",
+    1.76,
+    2.02
+   ],
+   [
+    " tem",
+    2.02,
+    2.3
+   ],
+   [
+    " como",
+    2.3,
+    2.54
+   ],
+   [
+    " inferir",
+    2.54,
+    3.04
+   ],
+   [
+    " pela",
+    3.04,
+    3.24
+   ],
+   [
+    " forma",
+    3.24,
+    3.7
+   ],
+   [
+    " como",
+    3.7,
+    4.0
+   ],
+   [
+    " eles",
+    4.0,
+    4.32
+   ],
+   [
+    " estão",
+    4.32,
+    4.62
+   ],
+   [
+    " respondendo.",
+    4.62,
+    5.3
+   ]
+  ]
+ },
+ "08m_t2.wav": {
+  "alvo": "Não diretamente. Mas tem como inferir pela forma como eles estão respondendo.",
+  "text": " não diretamente. Mas tem como inferir pela forma como eles estão respondendo.",
+  "words": [
+   [
+    " não",
+    0.0,
+    0.36
+   ],
+   [
+    " diretamente.",
+    0.36,
+    1.22
+   ],
+   [
+    " Mas",
+    2.16,
+    2.46
+   ],
+   [
+    " tem",
+    2.46,
+    2.68
+   ],
+   [
+    " como",
+    2.68,
+    2.96
+   ],
+   [
+    " inferir",
+    2.96,
+    3.44
+   ],
+   [
+    " pela",
+    3.44,
+    3.7
+   ],
+   [
+    " forma",
+    3.7,
+    4.16
+   ],
+   [
+    " como",
+    4.16,
+    4.46
+   ],
+   [
+    " eles",
+    4.46,
+    4.78
+   ],
+   [
+    " estão",
+    4.78,
+    5.1
+   ],
+   [
+    " respondendo.",
+    5.1,
+    5.78
+   ]
+  ]
+ }
+}
